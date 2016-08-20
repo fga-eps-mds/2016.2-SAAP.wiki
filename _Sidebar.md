@@ -7,5 +7,4 @@
     * [[Termo de Abertura]]
 * **Manuais**
     * [[Configurar Ambiente]]
-    * [[Instruções SASS e CSS]]
-    * [[Popular Banco de Dados]]
+    * [[Políticas de Branchs]]
