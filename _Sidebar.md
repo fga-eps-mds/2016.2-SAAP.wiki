@@ -8,3 +8,5 @@
 * **Manuais**
     * [[Configurar Ambiente]]
     * [[Políticas de Branchs]]
+* **Relatórios, Atas e Pautas**
+    * [[Pauta 20-ago]]
