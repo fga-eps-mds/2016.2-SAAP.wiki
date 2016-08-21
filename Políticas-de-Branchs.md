@@ -2,7 +2,7 @@ Para ter uma melhor dinâmica de mudanças de codigo, é importante que tenhamos
 
 A idéia é que o que está na Master sempre está redondo e testado. A dev é identica à master logo após releases, e as branches de desenvolviemnto de cada feature e de cada coisa pontual são criadas a partir da dev.
 
-Para ir para a master, só é possível via requisição aqui na interface do gitlab. E a branch tem q estar "rebased", ou seja, sem conflitos, com os commits q estao (e os commits q entraram na master) e o acréscimo dos commits que foram feitos efetivamente pela sua branch.
+Para ir para a master, só é possível via requisição aqui na interface do github. E a branch tem q estar "rebased", ou seja, sem conflitos, com os commits q estao (e os commits q entraram na master) e o acréscimo dos commits que foram feitos efetivamente pela sua branch.
 
 ![Branches](https://backlogtool.com/git-guide/en/img/post/stepup/capture_stepup1_5_6.png)
 
@@ -180,6 +180,6 @@ para mergir direto, vá para a branch dev, e fazer um
 Já que os rebases foram feitos, nao haverá conflito, por padrão.
 
 
-Para efetuar um merge request, basta ir na interface do gitlab e apertar o botão, e mandar comparar as branchs (dev, e nova-func). e Assinar um revisor para aceitar ou não o merge request.
+Para efetuar um merge request, basta ir na interface do github e apertar o botão, e mandar comparar as branchs (dev, e nova-func). e Assinar um revisor para aceitar ou não o merge request.
 
 Para mandar da dev para a master só é possível via merge request, com branches rebased e sem conflitos. Nunca a pessoas que trabalhou na branch pode ser o própio revisor. Deve-se ter cuidado ao aceitar merge requests na master, pois por padrão ela é uma brach protejida e que não pode sofrer nenhum rebase.
