@@ -27,12 +27,15 @@ Isso envolve principalmente o gerenciamento das interações de parlamentares co
 # 5. Riscos do Projeto
 
 * Alguém da equipe de desenvolvimento, ou da equipe de gerência pode abandonar a disciplina:
+
 Plano de Ação: Manter equipe interessada por meio de incentivos, encontros e feedback positivo no trabalho. Manter também boa relação com a carga horária disponível da equipe. Se a prevenção não funcionar, distribuir as tarefas de quem sair de maneira a não sobrecarregar os restantes.
 
 * Ser demasiadamente difícil migrar a aplicação atual para o framework Django (ou ser impossível):
+
 Plano de ação: Organizar estudos a respeito do framework atual, e passar bastante o conhecimento por meio de cursos e tutoriais a respeito do Django.
 
 * A equipe ter dificuldade de manter um ambiente homogêneo, e sem diferenças entre si:
+
 Plano de Ação: Utilizar de Gerencia de configuração de ambientes para ter ambientes idênticos e automatizados entre os integrantes.
 
 # 6. Custos do Projeto
