@@ -7,7 +7,7 @@
 
 # 1. Introdução
 
-No contexto das disciplinas de Metodologias de Desenvolvimento de Software e de Gestão de Portfólios e Projetos, juntamente com o programa de modernização do Legislativo Brasileiro (Interlegis), esse documento formaliza o início do projeto de adaptação do SAAP (Sistema de Apoio a Atividade Parlamentar).
+No contexto das disciplinas de Metodologias de Desenvolvimento de Software e de Gestão de Portfólios e Projetos, juntamente com o programa de modernização do Legislativo Brasileiro (Interlegis), esse documento formaliza o início do projeto de adaptação do Sistema de Apoio a Atividade Parlamentar (SAAP) de modo que atribua responsabilidades, descreva os requisitos iniciais, principais entregas, premissas e restrições.
 
 # 2. Descrição do Projeto
 
@@ -17,12 +17,13 @@ Isso envolve principalmente o gerenciamento das interações de parlamentares co
 
 # 3. Propósito e justificativa do Projeto
 
+O Sistema de Apoio à Atividade Parlamentar é um software que integra funcionalidades diversas, tais como serviços de mala direta, gerenciador de tarefas, grupos e organizações das casas legislativas do país. Atualmente esse software é mantido em Python/Plone, entretanto o Interlegis especializou-se em desenvolvimento com python/Django. Esta diferença fez com que as despesas, tanto por tempo ou dinheiro, fossem demasiadamente grandes para que os Desenvolvedores pudessem realizar a manutenção.
 
 # 4. Restrições do Projeto
 
 * Deve ter seu código final em python com framework web Django
-* 
-* 
+* O sistema deve funcionar no Sistema Operacional Ubuntu. 
+* O sistema deve ser construído utilizando ferramentas de software livre. 
 
 # 5. Riscos do Projeto
 
