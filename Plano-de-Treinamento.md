@@ -18,10 +18,15 @@ Seguindo a mesma lógica, indicamos o [tutorial oficial do Django](https://docs.
 
 ### Treinamento Presencial e em Conjunto
 
-Teremos todas as semanas, aos sábados, encontros com toda a equipe de GPP e MDS. Nesses encontros iremos oferecer suporte presencial a todo o grupo. Além disso planejamos ministrar pequenos seminários a respeito das linguagens, e Dojos, para rotacionar o treinamento
-
+Teremos todas as semanas, aos sábados, encontros com toda a equipe de GPP e MDS. Nesses encontros iremos oferecer suporte presencial a todo o grupo. Além disso planejamos ministrar pequenos seminários a respeito das linguagens, e Dojos, para rotacionar o treinamento.
 
 ## Treinamento de git (GCS em geral)
+
+A maioria da equipe já possui experiência, pelo menos básica, de como utilizar gerencia de configuração e mudanças através do git e github. Mas pretendemos chegar em um nível de maturidade suficiente para usar políticas de Branchs que maximizem o desenvolvimento.
+
+Dessa forma, iremos redigir manuais de utilização, e workflows para que todos sigam um padrão ao fazer modificações no código, e para que haja revisão efetiva das mudanças.
+
+Um workflow preliminar se encontra [nesse](https://github.com/fga-gpp-mds/2016.2-Time09/wiki/Pol%C3%ADticas-de-Branchs) link da wiki.
 
 ## Treinamento de Metodologia
 
