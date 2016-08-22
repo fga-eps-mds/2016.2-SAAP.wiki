@@ -4,6 +4,9 @@
     * [[Licença]]
 * **MDS**
     * [[Documento de Visão]]
+    * [[Documento de Arquitetura]]
+    * [[Modelo de Casos de Uso]]
+    * [[Especificação de Casos de Uso]]
 * **GPP**
     * [[Termo de Abertura]]
     * [[Plano de Treinamento]]
