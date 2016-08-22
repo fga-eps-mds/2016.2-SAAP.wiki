@@ -2,9 +2,11 @@
     * [[Equipe]]
     * [[Ferramentas]]
     * [[Licença]]
-* **Documentos de Negócio**
+* **MDS**
     * [[Documento de Visão]]
+* **GPP**
     * [[Termo de Abertura]]
+    * [[Plano de Gerenciamento do Projeto]]
 * **Manuais**
     * [[Configurar Ambiente]]
     * [[Políticas de Branchs]]
