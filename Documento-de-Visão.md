@@ -4,14 +4,17 @@
 
 **Versão 1.0**
 
-**Histórico da Revisão**
+**Histórico Prévio da Revisão (Google Drive)**
 
-  Data                   Versão   Descrição                                                                Autor
-  ---------------------- -------- ------------------------------------------------------------------------ --------------------
+
   20 de Agosto de 2016   0.0      Template                                                                 André
+
   21 de Agosto de 2016   0.1      Introdução / Resumo dos Envolvidos                                       Vinícius Rodrigues
+
   22 de Agosto de 2016   0.2      Sentença de Posiçao do Produto                                           Renata
+
   22 de Agosto de 2016   0.3      Revisando sentença e adicionando informações do último campo.            André
+
   22 de Agosto de 2016   0.4      Adicionando informações corretas nos campos de "Descrição do Problema"   André
 
 **Índice Analítico**
