@@ -10,7 +10,7 @@ A primeira iniciativa que ja foi tomada para o treinamento da linguagem python d
 
 Essas tarefas são bem atômicas e desenvolvem conceitos importantes e com incrementos pequenos.
 
-Dessa maneira criamos um {repositório](https://github.com/Rapifire/python-git) para que a equipe faça commits de suas tarefas, cada um em sua [branch](https://github.com/Rapifire/python-git/tree/Renata), para que possamos seguir o progresso de cada integrante.
+Dessa maneira criamos um [repositório](https://github.com/Rapifire/python-git) para que a equipe faça commits de suas tarefas, cada um em sua [branch](https://github.com/Rapifire/python-git/tree/Renata), para que possamos seguir o progresso de cada integrante.
 
 #### Django
 
