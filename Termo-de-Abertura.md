@@ -1,9 +1,9 @@
 ### Histórico de Revisão
 
-| Data | Versão | Descrição | Autor(es) |
-| :---:  | :---: | --- | :---: |
-|        | 1     |     |       |
-|        | 1.1   |     |       |
+|Versão | Descrição | Autor(es) |
+| :---: | --- | :---: |
+| 1     |  Estrutura Inicial   |   Lucas Severo    |
+| 1.1   |     |       |
 
 # 1. Introdução
 
