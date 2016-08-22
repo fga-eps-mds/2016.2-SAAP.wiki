@@ -7,17 +7,17 @@
 **Histórico Prévio da Revisão (Google Drive)**
 
 
-  20 de Agosto de 2016   0.0      Template                                                                 André
+  20 de Agosto de 2016   0.0      Template                                                                 **André**
 
-  21 de Agosto de 2016   0.1      Introdução / Resumo dos Envolvidos                                       Vinícius Rodrigues
+  21 de Agosto de 2016   0.1      Introdução / Resumo dos Envolvidos                                       **Vinícius Rodrigues**
 
-  22 de Agosto de 2016   0.2      Sentença de Posiçao do Produto                                           Renata
+  22 de Agosto de 2016   0.2      Sentença de Posiçao do Produto                                           **Renata**
 
-  22 de Agosto de 2016   0.3      Revisando sentença e adicionando informações do último campo.            André
+  22 de Agosto de 2016   0.3      Revisando sentença e adicionando informações do último campo.            **André**
 
-  22 de Agosto de 2016   0.4      Adicionando informações corretas nos campos de "Descrição do Problema"   André
+  22 de Agosto de 2016   0.4      Adicionando informações corretas nos campos de "Descrição do Problema"   **André**
 
-  22 de Agosto de 2016   0.5      Adicionando documento à Wiki do github e corrigindo problemas de markdown    André
+  22 de Agosto de 2016   0.5      Adicionando documento à Wiki do github e corrigindo problemas de markdown    **André**
 
 **Índice Analítico**
 
