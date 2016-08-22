@@ -2,7 +2,7 @@
 
 **Documento de Visão**
 
-**Versão 1.0**
+**Versão 0.5**
 
 **Histórico Prévio da Revisão (Google Drive)**
 
@@ -16,6 +16,8 @@
   22 de Agosto de 2016   0.3      Revisando sentença e adicionando informações do último campo.            André
 
   22 de Agosto de 2016   0.4      Adicionando informações corretas nos campos de "Descrição do Problema"   André
+
+  22 de Agosto de 2016   0.5      Adicionando documento à Wiki do github e corrigindo problemas de markdown    André
 
 **Índice Analítico**
 
