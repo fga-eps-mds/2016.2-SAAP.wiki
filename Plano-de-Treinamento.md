@@ -16,7 +16,7 @@ Dessa maneira criamos um [repositório](https://github.com/Rapifire/python-git) 
 
 Seguindo a mesma lógica, indicamos o [tutorial oficial do Django](https://docs.djangoproject.com/pt-br/1.10/intro/tutorial01/) para que os integrantes commitem seu progresso em um [repositório](https://github.com/Treinamento-MDS/DjangoTuto/tree/master), e dessa forma possamos acompanhar o desempenho e necessidades de cada um.
 
-### Treinamento Presencial e em Conjunto
+### Treinamento Presencial e em Conjunto (Linguagens)
 
 Teremos todas as semanas, aos sábados, encontros com toda a equipe de GPP e MDS. Nesses encontros iremos oferecer suporte presencial a todo o grupo. Além disso planejamos ministrar pequenos seminários a respeito das linguagens, e Dojos, para rotacionar o treinamento.
 
@@ -28,6 +28,15 @@ Dessa forma, iremos redigir manuais de utilização, e workflows para que todos 
 
 Um workflow preliminar se encontra [nesse](https://github.com/fga-gpp-mds/2016.2-Time09/wiki/Pol%C3%ADticas-de-Branchs) link da wiki.
 
+### Treinamento Presencial e em Conjunto (Git - GCS)
+
+Assim como o treinamento em conjunto das linguagens, pretendemos promover Dojos de git mais avançado, fortalecendo conhecimentos referentes a squash de commits, boas práticas, rebases etc.
+
+Além de gerencia de mudanças, pretendemos aplicar técnicas de GCS referentes a automatização de configuração de ambientes, tanto de desenvolvimento local, quanto de desenvolvimento em Homologação e em Produção.
+
+Para isso utilizaremos Vagrant, para orquestrar ambientes locais, openbox para levantar os ambientes virtualizados, Cehf, para automatizar a configuração dos ambientes, e Digital Ocean para ambientes de Homologação e produção. Isso requere que façamos manuais de utilização, e suporte presencial em nossas reuniões.
+
 ## Treinamento de Metodologia
+
 
 ## Treinamento de Testes
