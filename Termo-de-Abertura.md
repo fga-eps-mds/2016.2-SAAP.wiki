@@ -34,8 +34,9 @@ O Sistema de Apoio à Atividade Parlamentar é um software que integra funcional
 |------------|--------|
 | Recursos Humanos | R$ 28.886,40   | 
 | Equipamento | R$ 39.398,00    | 
-| Material | 1000   | 
-| Total | 10000    |
+| Espaço Imobiliário | R$ 3.750,00   | 
+| Internet | R$ 800,40   | 
+| Total | R$ 72.834,80   |
 
 
 
