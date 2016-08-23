@@ -82,6 +82,8 @@ Professor das matérias de GPP e MDS que tem a responsabilidade de avaliar os al
 
 ## 7.4. Usuários
 
+Marcio Mazza <mazza@interlegis.leg.br>
+
 
 # 8. Produto do Projeto
 
