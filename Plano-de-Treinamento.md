@@ -44,7 +44,6 @@ Inicialmente pensamos em estipular os seguintes papéis:
 
 * Desenvolvedor (Todos sempre serão)
 * Designer de Testes e Tester (pensamos em colocar uma só pessoa para esse papel)
-* Gerente de Configuração (a pessoa que terá mais responsabilidades de GCS)
 * Designer (arte, interação, views)
 * Updater (algumas revisoes de mudanças e responsavel por passar informações para canais oficiais)
 * Especificador de Requisitos
