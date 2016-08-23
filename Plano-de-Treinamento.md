@@ -38,5 +38,21 @@ Para isso utilizaremos Vagrant, para orquestrar ambientes locais, openbox para l
 
 ## Treinamento de Metodologia
 
+Para forçar alguns aspectos de cada metodologia estudada por MDS, inicialmente iremos estipular Papéis para que eles executem, e entendam, dessa forma, o workflow de diversas perspectivas.
+
+Inicialmente pensamos em estipular os seguintes papéis:
+
+* Desenvolvedor (Todos sempre serão)
+* Designer de Testes e Tester (pensamos em colocar uma só pessoa para esse papel)
+* Gerente de Configuração (a pessoa que terá mais responsabilidades de GCS)
+* Designer (arte, interação, views)
+* Updater (Gerente de mudanças e responsavel por passar informações para canais oficiais)
+* Especificador de Requisitos
+
+Fazer com que MDS rotacione nesses papéis, sempre forçando que cada um sempre tenha tarefas de sua áera irá forçar o exercício da metodologia.
 
 ## Treinamento de Testes
+
+Os testes iniciais serão feitos por GPP, até que se obtenha 20% de cobertura de uma boa porção de código. Após essa marca, iremos passar o desenvolvimento de testes para a equipe de MDS.
+
+Para preparar MDS para fazer testes, realizaremos dojos em horário de reunião, aos sábados. Também passaremos material para estudo, direto dos tutoriais do django.
