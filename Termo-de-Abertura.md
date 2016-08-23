@@ -24,7 +24,8 @@ O Sistema de Apoio à Atividade Parlamentar é um software que integra funcional
 | :---: | --- | :---: |
 | Abandono por parte de um membro da equipe |  Desestabilizar o progresso do time e aumentar o número de tarefas para cada membro   |  Manter a equipe interessada por meio de desafios, encontros, FeddBacks positivos, além de manter boa relação com a equipe.    |
 | Migrar a aplicação ser demasiadamente difícil | Atraso na entrega do produto e aumento dos custos | Organizar estudos a respeito do Framework Django e nivelar o conhecimento entre os membros. Caso necessário os desenvolvedores com melhor desempenho realizarão Workshops para os demais.|
-|  A equipe ter dificuldade de manter um ambiente homogêneo e sem diferenças entre si  |  Aumento no custos, retrabalho e atraso no desenvolvimento | Utilizar de Gerencia de configuração de ambientes para ter ambientes idênticos e automatizados entre os integrantes, tais como Chef, Vagrant. |
+|  A equipe ter dificuldade de manter um ambiente de desenvolvimento homogêneo |  Aumento no custos, retrabalho e atraso no desenvolvimento | Utilizar de Gerencia de configuração para ter ambientes idênticos e automatizados entre os integrantes. Uso de ferramentas tais como Chef, Vagrant. |
+| Reunião Semanal ser cancelada | Atraso no Desenvolvimento, Queda na produtividade. Atrapalhar o nivelamento do conhecimento |
 
 
 # 6. Custos do Projeto
