@@ -1,10 +1,3 @@
-### Histórico de Revisão
-
-|Versão | Descrição | Autor(es) |
-| :---: | --- | :---: |
-| 1     |  Estrutura Inicial   |   Lucas Severo    |
-| 1.1   |     |       |
-
 # 1. Introdução
 
 No contexto das disciplinas de Metodologias de Desenvolvimento de Software e de Gestão de Portfólios e Projetos, juntamente com o programa de modernização do Legislativo Brasileiro (Interlegis), esse documento formaliza o início do projeto de adaptação do Sistema de Apoio a Atividade Parlamentar (SAAP) de modo que atribua responsabilidades, descreva os requisitos iniciais, principais entregas, premissas e restrições.
@@ -27,13 +20,12 @@ O Sistema de Apoio à Atividade Parlamentar é um software que integra funcional
 
 # 5. Riscos do Projeto
 
-* Alguém da equipe de desenvolvimento, ou da equipe de gerência pode abandonar a disciplina:
+|Risco | Impacto | Ação |
+| :---: | --- | :---: |
+| Abandono por parte de um membro da equipe |  Desestabilizar o progresso do time e aumentar o número de tarefas para cada membro   |  Manter a equipe interessada por meio de desafios, encontros, FeddBacks positivos, além de manter boa relação com a equipe.    |
+| Migrar a aplicação ser demasiadamente difícil | Atraso na entrega do produto e aumento dos custos | Organizar estudos a respeito do Framework Django e nivelar o conhecimento entre os membros. Caso necessário os desenvolvedores com melhor desempenho realizarão Workshops para os demais.|
 
-Plano de Ação: Manter equipe interessada por meio de incentivos, encontros e feedback positivo no trabalho. Manter também boa relação com a carga horária disponível da equipe. Se a prevenção não funcionar, distribuir as tarefas de quem sair de maneira a não sobrecarregar os restantes.
 
-* Ser demasiadamente difícil migrar a aplicação atual para o framework Django (ou ser impossível):
-
-Plano de ação: Organizar estudos a respeito do framework atual, e passar bastante o conhecimento por meio de cursos e tutoriais a respeito do Django.
 
 * A equipe ter dificuldade de manter um ambiente homogêneo, e sem diferenças entre si:
 
