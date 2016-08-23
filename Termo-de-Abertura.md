@@ -48,25 +48,24 @@ O Sistema de Apoio à Atividade Parlamentar é um software que integra funcional
 ## 7.1. Gestão de Portfólios e Projetos - Equipe
 
 
-| Nome                  | Disciplina | E-mail                     | Github              |
-|-----------------------|:----------:|----------------------------|---------------------|
-|||||
-|||||
-|||||
-||||| 
-||||| 
+| Nome                   | E-mail                     | Github              |
+|-----------------------|----------------------------|---------------------|
+|Gustavo Sabino |gustavo.sabino@hotmail.com|[@Rapifire](https://github.com/Rapifire)|
+|Anna Larissa | | |
+|Lucas Severo |lucassalves65@gmail.com| [@aldarionsevero](http://github.com/aldarionsevero) |
+|Halê Valente | | | 
 
-## 7.1. Metodologias de Desenvilvimento de Software - Equipe
-
+## 7.1. Metodologias de Desenvolvimento de Software - Equipe
 
 
-| Nome                  | Disciplina | E-mail                     | Github              |
-|-----------------------|:----------:|----------------------------|---------------------|
-|||||
-|||||
-|||||
-||||| 
-||||| 
+
+| Nome                  | E-mail                     | Github              |
+|-----------------------|----------------------------|---------------------|
+|André Bedran|||
+|Matheus de Morais |||
+|Renata F. Souza |||
+|Gabriela Gama||| 
+|Vinícius ||| 
 
 ## 7.2. Monitores
 
