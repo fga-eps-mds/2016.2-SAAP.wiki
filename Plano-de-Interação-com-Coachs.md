@@ -12,7 +12,7 @@ Para GPP teremos reuniões semanais via hangout com a participação dos coachs 
 
 ## Avaliação de documentos
 
-Será requisitado dos coachs a avaliação dos documentos com intervalo semanal também. Eles sempre estarão na Wiki disponíveis para conferência.
+Será requisitado dos coachs a avaliação dos documentos com intervalo semanal também. Os documentos sempre estarão na Wiki disponíveis para conferência.
 
 ## Acompanhamento
 
