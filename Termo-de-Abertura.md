@@ -84,5 +84,7 @@ Professor das matérias de GPP e MDS que tem a responsabilidade de avaliar os al
 
 # 8. Produto do Projeto
 
+Software com funcionalidades que se assemelhem as do produto atual. 
+
 
 ## 8.1 Requisitos de alto nível
