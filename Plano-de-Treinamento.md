@@ -46,7 +46,7 @@ Inicialmente pensamos em estipular os seguintes papéis:
 * Designer de Testes e Tester (pensamos em colocar uma só pessoa para esse papel)
 * Gerente de Configuração (a pessoa que terá mais responsabilidades de GCS)
 * Designer (arte, interação, views)
-* Updater (Gerente de mudanças e responsavel por passar informações para canais oficiais)
+* Updater (algumas revisoes de mudanças e responsavel por passar informações para canais oficiais)
 * Especificador de Requisitos
 
 Fazer com que MDS rotacione nesses papéis, sempre forçando que cada um sempre tenha tarefas de sua áera irá forçar o exercício da metodologia.
