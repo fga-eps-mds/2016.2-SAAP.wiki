@@ -47,7 +47,7 @@ O Sistema de Apoio à Atividade Parlamentar é um software que integra funcional
 | Nome                   | E-mail                     | Github              |
 |-----------------------|----------------------------|---------------------|
 |Gustavo Sabino |gustavo.sabino@hotmail.com|[@Rapifire](https://github.com/Rapifire)|
-|Anna Larissa | | |
+|Anna Larissa |annalarissa.mmm@gmail.com |[@annalari] (https://github.com/annalari) |
 |Lucas Severo |lucassalves65@gmail.com| [@aldarionsevero](http://github.com/aldarionsevero) |
 |Halê Valente | | | 
 
