@@ -4,7 +4,7 @@ No contexto das disciplinas de Metodologias de Desenvolvimento de Software e de 
 
 # 2. Descrição do Projeto
 
-O projeto trata-se, inicialmente, de migrar uma aplicação existente para um outro framework de desenvolvimento web (atualmente em python/zope será migrado para python/django). Após migração para um framework que facilia manutenibilidade e evolução, o projeto irá seguir para desenvolvimento de novas funcionalidades. O objetivo do SAAP - Sistema de Apoio a Atividade Parlamentar é prover um conjunto de funcionalidades integradas que permite a otimização das tarefas relativas à atividade parlamentar.
+O projeto consiste, inicialmente, de migrar uma aplicação existente para um outro framework de desenvolvimento web (atualmente em python/zope será migrado para python/django). Após migração para um framework que facilia manutenibilidade e evolução, o projeto irá seguir para desenvolvimento de novas funcionalidades. O objetivo do SAAP - Sistema de Apoio a Atividade Parlamentar é prover um conjunto de funcionalidades integradas que permite a otimização das tarefas relativas à atividade parlamentar.
 
 Isso envolve principalmente o gerenciamento das interações de parlamentares com pessoas, grupos e organizações, nas diversas Casas Legislativas do país, além de prover serviços de escritório como emissão de mala direta, para correspondências, cadastro de demandas, acompanhamento de projetos, entre outros.
 
