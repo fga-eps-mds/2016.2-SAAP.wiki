@@ -30,16 +30,12 @@ O Sistema de Apoio à Atividade Parlamentar é um software que integra funcional
 
 # 6. Custos do Projeto
 
-## 6.1. Recursos Humanos
-
-
-
-
-## 6.2. Equipamentos e Serviços
-
-
-
-## 6.3. Custo Total
+| Serviço      | Custo | 
+|------------|--------|
+| Recursos Humanos | 1000   | 
+| Equipamento | 1000    | 
+| Material | 1000   | 
+| Total | 10000    |
 
 
 
