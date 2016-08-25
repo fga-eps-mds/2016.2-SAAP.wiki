@@ -62,7 +62,7 @@ O Sistema de Apoio à Atividade Parlamentar é um software que integra funcional
 |Matheus de Morais |||
 |Renata F. Souza |||
 |Gabriela Gama||| 
-|Vinícius ||| 
+|Vinícius Rodrigues|vinifladf@gmail.com|[vinicinolivera](https://github.com/vinicinolivera)| 
 
 ## 7.2. Monitores
 
