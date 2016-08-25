@@ -75,10 +75,9 @@ necessidades.
 
 |**Nome** |**Descrição**  | **Responsabilidades**|
 | :---: | --- |---| 
-  |Cliente|Requerente do produto|Oferecer dados e informações relevantes para melhor obtenção das condições, exigências e restrições do software a fim de resolver o problema proposto.|
-
-|  Equipe de desenvolvedores |  Estudantes da disciplina de Métodos de Desenvolvimento de Software na Universidade de Brasília| Desenvolvimento do projeto para entrega do produto descrito neste documento.|
-|  Equipe de Gestão do Projeto |  Estudantes de disciplina de Gestão de Portifólios e Projetos de Software na Universidade de Brasília | Auxiliar o desenvolvimento do projeto, fazendo com que os erros sejam minimizados.|
+|Cliente|Requerente do produto|Oferecer dados e informações relevantes para melhor obtenção das condições, exigências e restrições do software a fim de resolver o problema proposto.|
+|Equipe de desenvolvedores |  Estudantes da disciplina de Métodos de Desenvolvimento de Software na Universidade de Brasília| Desenvolvimento do projeto para entrega do produto descrito neste documento.|
+|Equipe de Gestão do Projeto|  Estudantes de disciplina de Gestão de Portifólios e Projetos de Software na Universidade de Brasília| Auxiliar o desenvolvimento do projeto, fazendo com que os erros sejam minimizados.|
 |  Coachs     |                   Monitores das disciplinas de Métodos de Desenvolvimento de Software e Gestão de Portifólio e Projetos de Software  | Monitora as equipes de Desenvolvimento e de gestão do projeto.|
 |  Professores    |               Professores da disciplina e convidados. |                                                                            Acompanhar a evolução do software e das equipes envolvidas.|
 
