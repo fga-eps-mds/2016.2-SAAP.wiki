@@ -44,7 +44,9 @@ necessidades.
 
 ## Referências
 >
-> http://www.wthreex.com/rup/
+> https://app.assembla.com/spaces/modelo_projeto_uml/wiki/Documento_de_Vis%C3%A3o_
+>
+>
 
 # Posicionamento
 
