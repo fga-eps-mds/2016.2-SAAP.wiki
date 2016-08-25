@@ -19,6 +19,22 @@
 
   22 de Agosto de 2016   0.5      Adicionando documento à Wiki do github e corrigindo problemas de markdown    **André**
 
+  22 de Agosto de 2016   0.6      Revisando Sentença de Posiçao do Produto   **Renata**
+
+  22 de Agosto de 2016   0.7      Resumo dos Usuários   **Mateus**
+
+  23 de Agosto de 2016   0.8      Complementando Resumo dos Usuários   **Gabriela**
+
+  24 de Agosto de 2016   0.9      Ambiente do Usuário   **Vinícius**
+
+  24 de Agosto de 2016   1.0      Adicionando informações sobre os requisitos do sistema   **André**
+
+  24 de Agosto de 2016   1.1      Perspectiva do produto adicionada   **Gabriela**
+
+  24 de Agosto de 2016   1.2      Recursos do Produto   **Mateus**
+
+  25 de Agosto de 2016   1.3      Atualizando a Wiki, utilizando Markdown   **Vinícius**
+
 **Índice Analítico**
 
 [*1. Introdução*](http://www.wthreex.com/rup/webtmpl/templates/req/#1.)
@@ -128,10 +144,7 @@ necessidades.
 
 > **3.3 Ambiente do Usuário**
 
-A recepcionista cadastrará o paciente no sistema e agendará a consulta.
-O oftalmologista cadastrará as consultas e poderá gerar diversos
-relatórios clínicos do paciente, além de consultar todo o histórico do
-mesmo.
+A proposta do produto é oferecer ao usuário a melhor experiência de uso possível. Para que isso ocorra sem muitos problemas, haverá disponibilidade de um pequeno tutorial inicial para conhecer as ferramentas SAAP. Deseja-se, também, desenvolver uma interface limpa, objetiva e de facil interação com o usuário, assim tentando ao máximo propor clareza às funcionalidades da aplicação. O SAAP estará disponível na plataforma digital, e será necessário uma instalação da aplicação a partir do sitio do Interlegis (http://www.interlegis.leg.br/) assim como um navegador, como o Google Chrome ou o Mozilla Firefox.  
 
 > **3.4 Principais Necessidades dos Usuários ou dos Envolvidos**
 
@@ -142,41 +155,37 @@ mesmo.
 
 > **3.5 Alternativas e Concorrência**
 
-Os envolvidos vêem como alternativa a compra de um produto genérico para
-suprir as suas necessidades, o ponto forte desse produto é o preço, mas
-deixa a desejar no suporte e manutenção eficaz, além de ser um produto
-genérico, que não atende em sua totalidade os *problemas dos
-envolvidos.*
+Atualmente não há produtos especificamente voltados para a gerência de necessidades parlamentares como o SAAP. Devido à falta de concorrência direta, e também ao fato de o SAAP ser um software livre, o produto está estrategicamente posicionado no mercado.
 
 > **4. Visão Geral do Produto**
 >
 > **4.1 Perspectiva do Produto**
 
-Uma Clínica Oftalmológica é composta por diversos profissionais com suas
-respectivas especialidades. A quantidade e importância das informações
-coletadas em uma consulta são cada vez maiores, o que dificulta seu
-gerenciamento e consequentemente o compartilhamento das informações
-entre os diversos consultórios. Desta forma o software de controle de
-Clínica Oftalmológica vem a suprir esta falta de padrão e dinamizar a
-administração e consulta dessas informações que podem ser cruciais para
-o melhor diagnóstico.
+A atividade parlamentar abrange inumeras interações entre pessoas, grupos e organizações com parlamentares, nas diversas Casas Legislativas do país. Além disso, inclui também serviços de escritório como emissão de mala direta, correspondências, cadastro de demandas, acompanhamento de projetos e entre outros serviços. Faz-se necessário, portanto, um sistema que gerêncie essas interações e serviços e o SAAP - Serviço de Apoio a Atividade Parlamentar supre justamente essa necessidade.
+O objetivo do SAAP é fornecer um conjunto de funcionalidades integradas que facilite e melhore as tarefas realizada pelos parlamentares. 
 
 > **4.2 Suposições e Dependências**
 
-     O hardware mínimo para rodar o sistema:
+ Requisitos mínimos do sistema:
 
-Servidor do sistema: Pentium III, 512Mb de Ram e 100Mb de espaço livre,
-com plataforma Windows ou Linux.
+>*Máquina com sistema operacional Linux;
+>*Servidor baseado em nuvem com suporte a REST/SOAP API;
+>*Conexão a internet de banda-larga;
 
-Maquinas Clientes: Pentium II, 128Mb de Ram e 100Mb de espaço livre, com
-plataforma Windows ou Linux
 
 > **5. Recursos do Produto**
 
--   Capacidade de fornecer diversos relatórios e estatísticas sobre
-    um paciente.
+>*Manipulação de Processos (C.R.U.D.);
+>*Gerenciamento de Contatos;
+>*Mala Direta;
+>*Manipulação de Vistas (C.R.U.D.);
+>*Manipulação de Agenda (C.R.U.D.);
+>*Manipulação de Tarefas (C.R.U.D.);
+>*Impressão de relatórios;
+>*Boletim (e­-mails enviados a grupos de pessoas);
+>*Importação de Dados;
+>*Exportação de Dados;
+>*Configuração de Layout e Personalização;
+>*Gerenciamento de Áreas de Trabalho (espaços onde cada parlamentar pode gerir seus conteúdos - processos, agendas, documentos etc.);
+>*Importação e Exportação das Áreas de Trabalho.
 
--   Capacidade de fornecer diversos relatórios e estatísticas sobre um
-    consultório (médico).
-
--   Capacidade de centralizar e padronizar as informações clínicas.
