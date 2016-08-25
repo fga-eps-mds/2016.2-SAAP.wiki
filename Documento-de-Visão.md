@@ -168,9 +168,9 @@ O objetivo do SAAP é fornecer um conjunto de funcionalidades integradas que fac
 
  Requisitos mínimos do sistema:
 
-*Máquina com sistema operacional Linux;
-*Servidor baseado em nuvem com suporte a REST/SOAP API;
-*Conexão a internet de banda-larga;
+* Máquina com sistema operacional Linux;
+* Servidor baseado em nuvem com suporte a REST/SOAP API;
+* Conexão a internet de banda-larga;
 
 
 > **5. Recursos do Produto**
