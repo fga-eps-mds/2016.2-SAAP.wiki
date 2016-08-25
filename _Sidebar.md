@@ -28,5 +28,10 @@
 * **Manuais**
     * [[Configurar Ambiente]]
     * [[Políticas de Branchs]]
+* **Planilhas de acompanhamento**
+    * [[Horas de Trabalho]]
+    * [[Horários Livres]]
+    * [[Quadro de Conhecimento]]
+    * [[Presença em Encontros]]
 * **Relatórios, Atas e Pautas**
     * [[Pauta 20-ago]]
