@@ -175,17 +175,17 @@ O objetivo do SAAP é fornecer um conjunto de funcionalidades integradas que fac
 
 > **5. Recursos do Produto**
 
-*Manipulação de Processos (C.R.U.D.);
-*Gerenciamento de Contatos;
-*Mala Direta;
-*Manipulação de Vistas (C.R.U.D.);
-*Manipulação de Agenda (C.R.U.D.);
-*Manipulação de Tarefas (C.R.U.D.);
-*Impressão de relatórios;
-*Boletim (e­-mails enviados a grupos de pessoas);
-*Importação de Dados;
-*Exportação de Dados;
-*Configuração de Layout e Personalização;
-*Gerenciamento de Áreas de Trabalho (espaços onde cada parlamentar pode gerir seus conteúdos - processos, agendas, documentos etc.);
-*Importação e Exportação das Áreas de Trabalho.
+* Manipulação de Processos (C.R.U.D.);
+* Gerenciamento de Contatos;
+* Mala Direta;
+* Manipulação de Vistas (C.R.U.D.);
+* Manipulação de Agenda (C.R.U.D.);
+* Manipulação de Tarefas (C.R.U.D.);
+* Impressão de relatórios;
+* Boletim (e­-mails enviados a grupos de pessoas);
+* Importação de Dados;
+* Exportação de Dados;
+* Configuração de Layout e Personalização;
+* Gerenciamento de Áreas de Trabalho (espaços onde cada parlamentar pode gerir seus conteúdos - processos, agendas, documentos etc.);
+* Importação e Exportação das Áreas de Trabalho.
 
