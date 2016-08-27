@@ -36,3 +36,4 @@
     * [[Presença em Encontros]]
 * **Relatórios, Atas e Pautas**
     * [[Pauta 20-ago]]
+    * [[Pauta 27-ago]]
