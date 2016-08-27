@@ -102,6 +102,11 @@ A proposta do produto é oferecer ao usuário a melhor experiência de uso poss�
 
 ## Principais Necessidades dos Usuários ou dos Envolvidos
 
+|Necessidades|Problema|Solução Atual|Solução Proposta|
+|---|---|---|---|
+|Facilitar interação dos parlamentares com pessoas, grupos e orgs.|||
+|Organizar as atividades diárias dos parlamentares||||
+
 ## Alternativas e Concorrência
 
 |Funcionalidades|**Gespar** | **SAAP**  | 
