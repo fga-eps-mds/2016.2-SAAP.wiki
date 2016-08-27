@@ -96,7 +96,7 @@ necessidades.
 ## Ambiente do Usuário
 
 
-A proposta do produto é oferecer ao usuário a melhor experiência de uso possível. Para que isso ocorra sem muitos problemas, haverá disponibilidade de um pequeno tutorial inicial para conhecer as ferramentas SAAP. Deseja-se, também, desenvolver uma interface limpa, objetiva e de facil interação com o usuário, assim tentando ao máximo propor clareza às funcionalidades da aplicação. O SAAP estará disponível na plataforma digital, e será necessário um navegador, como o Google Chrome ou o Mozilla Firefox para acessá-lo.  
+A proposta do produto é oferecer ao usuário a melhor experiência de uso possível. Deseja-se desenvolver uma interface limpa, objetiva e de fácil interação com o usuário, assim tentando ao máximo propor clareza às funcionalidades da aplicação. O SAAP estará disponível na plataforma digital, e será necessário um navegador, como o Google Chrome ou o Mozilla Firefox para acessá-lo.  
 
 ## Principais Necessidades dos Usuários ou dos Envolvidos
 
