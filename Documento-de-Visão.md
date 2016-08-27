@@ -52,11 +52,11 @@ necessidades.
 
 ## Descrição do Problema
 
-|**O problema de** |Sistema legado, que utiliza tecnologia ultrapassada, com interface de usuário desagradável e pouco intuitiva.|
+|**O problema de** |Falta de organização das atividades realizadas pelos parlamentares.|
 | :---: | --- |
-|**Afeta**|Tanto administradores quanto os outros papéis de usuário do sistema SAAP.|
-|**Cujo impacto é** | Má utilização do sistema, desuso da ferramenta e perda de efetividade das soluções previamente apresentadas pelo mesmo.|
-|**Uma boa solução seria**|Refazer o sistema, utilizando ferramentas de desenvolvimento, bem como frameworks e linguagens, mais novas, facilitando a evolução do código e possibilitando a criação de uma interface de usuário mais amigável. |
+|**Afeta**|Parlamentares e partes que interagem com eles.|
+|**Cujo impacto é** | Dificuldade de interação entre parlamentares, pessoas, grupos e organizações.|
+|**Uma boa solução seria**|Construir um software que gerencie essas interações de forma eficaz.|
 
 ## Sentença de Posição do Produto
 
