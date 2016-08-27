@@ -32,6 +32,8 @@
 >  24 de Agosto de 2016   1.2      Recursos do Produto   **Mateus**
 >
 >  25 de Agosto de 2016   1.3      Atualizando a Wiki, utilizando Markdown   **Vinícius**
+>
+>  27 de Agosto de 2016   1.4      Corrigindo erros no documento   **Gabriela**
 
 
 # Introdução
@@ -65,7 +67,7 @@ necessidades.
 |**Que**|Quiserem gerenciar as informações com facilidade e eficácia|
 |**O Sistema de Apoio à Atividade Parlamentar**|É um software|
 |**Que**|Gerencia interações de atividades entre parlamentares e pessoas, grupos e organizações.|
-|**Ao contrário de**|O estado atual que requer um esforço para gerenciar as informações sem padrão lógico, assim como o trabalho manual para encontrar informações sobre o histórico clínico do paciente.|
+|**Ao contrário de**|O estado atual que requer um esforço para gerenciar as informações sem padrão lógico,|
 |**Nosso produto**|Controla as informações de maneira fácil e eficaz, gerando diversos relatórios padronizados, o que mantém os envolvidos com acesso seguro e fiel às informações coletadas.|
 
 
