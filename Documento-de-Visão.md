@@ -34,6 +34,8 @@
 >  25 de Agosto de 2016   1.3      Atualizando a Wiki, utilizando Markdown   **Vinícius**
 >
 >  27 de Agosto de 2016   1.4      Corrigindo erros no documento   **Gabriela**
+>
+>  27 de Agosto de 2016   1.5      Tabela de alternativas e concorrência **Gabriela**
 
 
 # Introdução
