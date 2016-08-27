@@ -102,7 +102,18 @@ A proposta do produto é oferecer ao usuário a melhor experiência de uso poss�
 
 ## Alternativas e Concorrência
 
-Atualmente não há produtos especificamente voltados para a gerência de necessidades parlamentares como o SAAP. Devido à falta de concorrência direta, e também ao fato de o SAAP ser um software livre, o produto está estrategicamente posicionado no mercado.
+|Funcionalidades|**Gespar** | **SAAP**  | 
+| --- |---| --- |
+| Sistema Web | x | x |
+| Controle de Acesso | x | x | 
+| Diferentes perfis de usuário | x | x | 
+| Cadastro de Pessoal | x | x |
+| Cadastro Institucional | x | x |
+| Mala Direta | x | x |
+| Gerenciamento de Usuários | x | x | 
+| Ferramenta de acompanhamento de demandas | x | x | 
+| Software Livre |  | x |
+ 
 
 # Visão Geral do Produto
 
