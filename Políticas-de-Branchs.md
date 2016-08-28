@@ -2,11 +2,35 @@ Para ter uma melhor dinâmica de mudanças de codigo, é importante que tenhamos
 
 A idéia é que o que está na Master sempre está redondo e testado. A dev é identica à master logo após releases, e as branches de desenvolviemnto de cada feature e de cada coisa pontual são criadas a partir da dev.
 
-Para ir para a master, só é possível via requisição aqui na interface do github. E a branch tem q estar "rebased", ou seja, sem conflitos, com os commits q estao (e os commits q entraram na master) e o acréscimo dos commits que foram feitos efetivamente pela sua branch.
+Para ir para a master, só é possível via requisição aqui na interface do github. E a branch tem q estar "rebased", ou seja, sem conflitos, com os commits que estão na master (e os commits q entraram na master) e o acréscimo dos commits que foram feitos efetivamente pela sua branch.
 
 ![Branches](https://backlogtool.com/git-guide/en/img/post/stepup/capture_stepup1_5_6.png)
 
-Para exemplifcar vejamos um exemplo:
+Para exemplificar vejamos um exemplo:
+
+Antes de mais nada, iremos clonar o fork que está na org. de MDS. Esse fork será o origin de MDS, e o repo em que MDS irá realmente commitar.
+
+    git clone git@github.com:Treinamento-MDS/2016.2-Time09.git # se você tem chave ssh configurada
+
+ou
+
+    git clone https://github.com/Treinamento-MDS/2016.2-Time09.git # se você não tem chave ssh configurada
+
+executanto um 
+
+    remote -v
+
+É possível ver que o remote padrão origin é o repo na org de MDS. Mas para mandar as modificações para o repo official, precisamos ter o remote da org que a professora criou.
+
+Adicionamos o repo da org da Disciplina como gpp (ou algum outro nome que preferir):
+
+    remote add gpp git@github.com:fga-gpp-mds/2016.2-Time09.git # se você tem chave ssh configurada
+
+ou
+
+    remote add https://github.com/fga-gpp-mds/2016.2-Time09.git # se você não tem chave ssh configurada
+
+O git remote -v agora mostrará os dois remotes, gpp e origin.
 
 Estando na master, sempre tentamos mantê-la atualizada, primeiro atualizando quais branches foram criadas ou deletadas no remoto, e dps dando pull na master:
 
@@ -18,7 +42,7 @@ a opção -p, ou --prune serve pra tbm deletar localmente as branchs q foram del
 
 isso atualiza a master, e por padrão não deve haver conflito.
 
-origin é o remoto padrão, o primeiro cadastrado. é a url do repositório. git remote -v lista seus remotos.
+origin é o remoto padrão, o primeiro cadastrado. é a url do repositório.
 
 Para ter certeza de que estamos na master:
 
@@ -63,7 +87,7 @@ ou
 
 isso atualiza a branch dev.
 
-é interessante olhar os commits que estao acrescentados à dev por outras pessoas:
+É interessante olhar os commits que estão acrescentados à dev por outras pessoas:
 
     git log
 
@@ -136,9 +160,9 @@ Exemplo acima mostra os 5 commits e as opções de manipulação dos commits. Qu
     22 #                                                                               
     23 # Note that empty commits are commented out
 
-Fazemos então o squash dos commits em um commit só (tem q ter pelo menos um pick). e então salvamos esse arquivo.
+Fazemos então o squash dos commits em um commit só (tem q ter pelo menos um pick). E então salvamos esse arquivo.
 
-Agora ua mensagem de commits customizada é mostrada, com todas as mensagens dos commits squashados juntos. Escolha uma só mensagem, ou apague todas e escreva uma nova que sintetize tudo o que foi feito e salve.
+Agora uma mensagem de commits customizada é mostrada, com todas as mensagens dos commits squashados juntos. Escolha uma só mensagem, ou apague todas e escreva uma nova que sintetize tudo o que foi feito e salve.
 
 o git então dá mensagem de sucesso, ou de erro caso haja conflito.
 
@@ -174,7 +198,7 @@ Assim que a branch nova fun estiver "rebased" podemos, ou fazer um merge request
 
 para mergir direto, vá para a branch dev, e fazer um 
 
-    git merge nova-func
+    git merge nova-func # ou rebase
     git push  origin dev # de maneira geral nao precia de -f, ja q a dev nao foi ""rebased""
 
 Já que os rebases foram feitos, nao haverá conflito, por padrão.
@@ -182,4 +206,4 @@ Já que os rebases foram feitos, nao haverá conflito, por padrão.
 
 Para efetuar um merge request, basta ir na interface do github e apertar o botão, e mandar comparar as branchs (dev, e nova-func). e Assinar um revisor para aceitar ou não o merge request.
 
-Para mandar da dev para a master só é possível via merge request, com branches rebased e sem conflitos. Nunca a pessoas que trabalhou na branch pode ser o própio revisor. Deve-se ter cuidado ao aceitar merge requests na master, pois por padrão ela é uma brach protejida e que não pode sofrer nenhum rebase.
+Para mandar da dev para a master da org oficial só é possível via merge request, com branches rebased e sem conflitos. Nunca a pessoa que trabalhou na branch pode ser o próprio revisor. Deve-se ter cuidado ao aceitar merge requests na master, pois por padrão ela é uma brach protegida e que não pode sofrer nenhum rebase.
