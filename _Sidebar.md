@@ -28,9 +28,9 @@
         * [[Controle dos Custos]] 
 * **Manuais**
     * [[Políticas de Branchs]]
-    * **Configurar Ambiente**
-            * [[Configurar Ambiente]]
-            * [[Configurar Ambiente Virtualenv]]
+        * **Configurar Ambiente**
+        * [[Configurar Ambiente]]
+        * [[Configurar Ambiente Virtualenv]]
 * **Planilhas de acompanhamento**
     * [[Horas de Trabalho]]
     * [[Horários Livres]]
