@@ -24,10 +24,12 @@
     * [[Plano de Gerenciamento de Qualidade]]
     * [[Plano de Gerenciamento de Configuração de Software]]
         * **Gerenciamento de Custo**
-            * [[Plano de Gerenciamento de Custo]] 
-            * [[Controle dos Custos]] 
+        * [[Plano de Gerenciamento de Custo]] 
+        * [[Controle dos Custos]] 
 * **Manuais**
-    * [[Configurar Ambiente]]
+        * **Configurar Ambiente**
+        * [[Configurar Ambiente Vagrant]]
+        * [[Configurar Ambiente Virtualenv]]
     * [[Políticas de Branchs]]
 * **Planilhas de acompanhamento**
     * [[Horas de Trabalho]]
