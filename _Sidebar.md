@@ -27,10 +27,10 @@
         * [[Plano de Gerenciamento de Custo]] 
         * [[Controle dos Custos]] 
 * **Manuais**
-        * **Configurar Ambiente**
+    * [[Políticas de Branchs]]
+    * **Configurar Ambiente**
             * [[Configurar Ambiente]]
             * [[Configurar Ambiente Virtualenv]]
-    * [[Políticas de Branchs]]
 * **Planilhas de acompanhamento**
     * [[Horas de Trabalho]]
     * [[Horários Livres]]
