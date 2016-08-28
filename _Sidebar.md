@@ -28,7 +28,7 @@
         * [[Controle dos Custos]] 
 * **Manuais**
         * **Configurar Ambiente**
-        * [[Configurar Ambiente Vagrant]]
+        * [[Configurar Ambiente]]
         * [[Configurar Ambiente Virtualenv]]
     * [[Políticas de Branchs]]
 * **Planilhas de acompanhamento**
