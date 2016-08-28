@@ -10,11 +10,11 @@ Para exemplificar vejamos um exemplo:
 
 Antes de mais nada, iremos clonar o fork que está na org. de MDS. Esse fork será o origin de MDS, e o repo em que MDS irá realmente commitar.
 
-    git clone git@github.com:Treinamento-MDS/2016.2-Time09.git # se você tem chave ssh configurada
+    git clone git@github.com:Treinamento-MDS/Sistema-de-Apoio-Atividade-Parlamentar.git # se você tem chave ssh configurada
 
 ou
 
-    git clone https://github.com/Treinamento-MDS/2016.2-Time09.git # se você não tem chave ssh configurada
+    git clone https://github.com/Treinamento-MDS/Sistema-de-Apoio-Atividade-Parlamentar.git # se você não tem chave ssh configurada
 
 executanto um 
 
