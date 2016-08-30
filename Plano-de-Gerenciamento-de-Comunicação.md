@@ -16,7 +16,7 @@ Todos as pessoas, grupos ou entidades que influem para o sucesso do projeto.
 | Halê Valente | Gerente de Implantação | planeja a transição do produto para a comunidade de usuários e registra este processo em vários documentos associados. |
 | André Bedran | Design de Teste | tem a responsabilidade geral pelo êxito do esforço de teste |
 | Renata Souza | Implementadora |  responsável por desenvolver e testar componentes de acordo com os padrões adotados para o projeto, para fins de integração com subsistemas maiores. |
-| Vinícius  | Implementador |  responsável por desenvolver e testar componentes de acordo com os padrões adotados para o projeto, para fins de integração com subsistemas maiores. |
+| Vinícius Rodrigues | Implementador |  responsável por desenvolver e testar componentes de acordo com os padrões adotados para o projeto, para fins de integração com subsistemas maiores. |
 | Gabriela Gama | Designer | define as responsabilidades, as operações, os atributos e os relacionamentos de uma ou de várias classes e determina como eles serão ajustados para o ambiente de implementação. |
 | Matheus | Testador | Conduz e registra o resultado dos testes |
 
@@ -25,6 +25,9 @@ Todos as pessoas, grupos ou entidades que influem para o sucesso do projeto.
 
 ## Informações a serem comunicadas 
 
+| Informação | Criticidade de Notificação |
+| --- | --- |
+|    |    |
 
 # Ferramentas utilizadas para a comunicação 
 
