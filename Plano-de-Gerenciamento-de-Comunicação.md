@@ -23,6 +23,12 @@ Todos as pessoas, grupos ou entidades que influem para o sucesso do projeto.
 
 # Ferramentas utilizadas para a comunicação 
 
+### Telegram - Principal ferramenta de comunicação entre o grupo de Gerência e de Desenvolvimento. Promove comunicação rápida e direta com gerência de documentos e links 
+
+### Github - Central de comunicação e notificação entre os responsáveis do projeto e as partes interessadas. 
+
+### Email - Responsável por comunicação direta, que não precisa ser pública, com os principais stakeholders.
+
 # Gerência de Reuniões 
 
 Toda reunião do projeto SAAP deve ser previamente planejada e então executada e monitorada seguindo boas práticas e definições abaixo: 
