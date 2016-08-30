@@ -20,22 +20,28 @@ Todos as pessoas, grupos ou entidades que influem para o sucesso do projeto.
 | Gabriela Gama | Designer | define as responsabilidades, as operações, os atributos e os relacionamentos de uma ou de várias classes e determina como eles serão ajustados para o ambiente de implementação. |
 | Matheus | Testador | Conduz e registra o resultado dos testes |
 
-## Requisitos de Comunicação das Partes Interessadas
-
-
 ## Informações a serem comunicadas 
 
 | Informação | Criticidade de Notificação |
 | --- | --- |
-|    |    |
+|  Mudanças de Requisitos  |  Alta   |
+|  Decisões de Arquitetura | Alta |
+|  Mudanças no Escopo | Alta |
+|  Desistência dos Membros da Equipe | Média |
 
 # Ferramentas utilizadas para a comunicação 
 
-### Telegram - Principal ferramenta de comunicação entre o grupo de Gerência e de Desenvolvimento. Promove comunicação rápida e direta com gerência de documentos e links 
+### Telegram
 
-### Github - Central de comunicação e notificação entre os responsáveis do projeto e as partes interessadas. 
+Principal ferramenta de comunicação entre o grupo de Gerência e de Desenvolvimento. Promove comunicação rápida e direta com gerência de documentos e links 
 
-### Email - Responsável por comunicação direta, que não precisa ser pública, com os principais stakeholders.
+### Github 
+
+Central de comunicação e notificação entre os responsáveis do projeto e as partes interessadas. 
+
+### Email 
+
+Responsável por comunicação direta, que não precisa ser pública, com os principais stakeholders.
 
 # Gerência de Reuniões 
 
