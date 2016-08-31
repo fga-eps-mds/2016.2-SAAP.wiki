@@ -151,8 +151,8 @@ Aqui são abordadas brevemente descrições acerca dos recursos do software
 | RF05 | O sistema deverá permitir que o usuário faça login | RF01 | Alta |
 | RF06 | O sistema deverá permitir que o usuário crie documentos | RF05 | Alta |
 | RF07 | O sistema deverá permitir que o usuário exclua documentos | RF06 | Alta |
-| RF08 | O sistema deverá permitir que o usuário visualize os documentos | RF06 | Útil |
-| RF09 | O sistema deverá permitir que o usuário edite os documentos | RF06 | Útil |
+| RF08 | O sistema deverá permitir que o usuário visualize os documentos | RF06 | Alta |
+| RF09 | O sistema deverá permitir que o usuário edite os documentos | RF06 | Alta |
 | RF10 | O sistema deverá permitir que o usuário crie tarefas na agenda | RF05 | Alta |
 | RF11 | O sistema deverá permitir que o usuário exclua tarefas | RF10 | Alta |
 | RF12 | O sistema deverá permitir que o usuário visualize as tarefas | RF10 | Alta |
@@ -161,6 +161,11 @@ Aqui são abordadas brevemente descrições acerca dos recursos do software
 | RF15 | O sistema deverá permitir que o usuário exclua os contatos | RF14 | Alta |
 | RF16 | O sistema deverá permitir que o usuário visualize os contatos | RF14 | Alta |
 | RF17 | O sistema deverá permitir que o usuário edite os contatos | RF14 | Alta |
+| RF18 | O sistema deverá permitir que o usuário crie boletins | RF05 | Alta |
+| RF19 | O sistema deverá permitir que o usuário exclua boletins | RF18 | Alta |
+| RF20 | O sistema deverá permitir que o usuário visualize boletins | RF18 | Alta |
+| RF21 | O sistema deverá permitir que o usuário edite os contatos | RF18 | Alta |
+
 
 
 # Recursos do Produto
