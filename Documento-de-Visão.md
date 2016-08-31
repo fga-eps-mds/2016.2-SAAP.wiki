@@ -144,16 +144,23 @@ Aqui são abordadas brevemente descrições acerca dos recursos do software
 
 |**Identificador**|**Requisito**|**Depende de**|**Prioridade**| 
 | :---: | --- | --- | --- |
-| RF01 | O sistema deve permitir que o usuário se cadastre | - | Alta |
+| RF01 | O sistema deve permitir que a criação de um usuário | - | Alta |
 | RF02 | O sistema deverá permitir que o usuário altere seus dados cadastrais | RF01 | Alta |
 | RF03 | O sistema deverá permitir que o usuário delete sua conta | RF01 | Alta |
 | RF04 | O sistema deverá permitir que o usuário visualize seus próprios dados | RF01 | Alta |
 | RF05 | O sistema deverá permitir que o usuário faça login | RF01 | Alta |
-| RF06 | O sistema deverá permitir que o usuário adicione documentos | RF05 | Alta |
-| RF07 | O sistema deverá permitir que o usuário exclua documentos | RF06 |  |
-| RF08 | O sistema deverá permitir que o usuário renomear os documentos | RF06 | Útil |
-| RF09 | O sistema deverá permitir que o usuário edite o documento | RF06 | Útil |
-
+| RF06 | O sistema deverá permitir que o usuário crie documentos | RF05 | Alta |
+| RF07 | O sistema deverá permitir que o usuário exclua documentos | RF06 | Alta |
+| RF08 | O sistema deverá permitir que o usuário visualize os documentos | RF06 | Útil |
+| RF09 | O sistema deverá permitir que o usuário edite os documentos | RF06 | Útil |
+| RF10 | O sistema deverá permitir que o usuário crie tarefas na agenda | RF05 | Alta |
+| RF11 | O sistema deverá permitir que o usuário exclua tarefas | RF10 | Alta |
+| RF12 | O sistema deverá permitir que o usuário visualize as tarefas | RF10 | Alta |
+| RF13 | O sistema deverá permitir que o usuário edite as tarefas | RF10 | Alta |
+| RF14 | O sistema deverá permitir que o usuário crie os contatos | RF05 | Alta |
+| RF15 | O sistema deverá permitir que o usuário exclua os contatos | RF14 | Alta |
+| RF16 | O sistema deverá permitir que o usuário visualize os contatos | RF14 | Alta |
+| RF17 | O sistema deverá permitir que o usuário edite os contatos | RF14 | Alta |
 
 
 # Recursos do Produto
