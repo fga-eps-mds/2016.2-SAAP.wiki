@@ -18,6 +18,7 @@
     * [[Plano de Gerenciamento de Riscos]]
     * [[Plano de Gerenciamento de Escopo]]
     * [[Plano de Gerenciamento de Tempo]]
+        * [[Cronograma]] 
     * [[Plano de Gerenciamento de Recursos Humanos]]
     * [[Plano de Gerenciamento de Comunicação]]
     * [[Plano de Gerenciamento de Aquisição]]
