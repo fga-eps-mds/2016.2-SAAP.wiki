@@ -28,11 +28,11 @@ Dessa forma, iremos redigir manuais de utilização, e workflows para que todos 
 
 Um workflow preliminar se encontra [nesse](https://github.com/fga-gpp-mds/2016.2-Time09/wiki/Pol%C3%ADticas-de-Branchs) link da wiki.
 
-Para fixar a prática de utilização do git, uma situação típica de conflito e rebase será mostrada na primeira reunião de treinamento.
-
 ### Treinamento Presencial e em Conjunto (Git - GCS)
 
 Assim como o treinamento em conjunto das linguagens, pretendemos promover Dojos de git mais avançado, fortalecendo conhecimentos referentes a squash de commits, boas práticas, rebases etc.
+
+Para fixar a prática de utilização do git, uma situação típica de conflito e rebase será mostrada na primeira reunião de treinamento.
 
 Além de gerencia de mudanças, pretendemos aplicar técnicas de GCS referentes a automatização de configuração de ambientes, tanto de desenvolvimento local, quanto de desenvolvimento em Homologação e em Produção.
 
@@ -47,10 +47,9 @@ Inicialmente pensamos em estipular os seguintes papéis:
 * Desenvolvedor (Todos sempre serão)
 * Designer de Testes e Tester (pensamos em colocar uma só pessoa para esse papel)
 * Designer (arte, interação, views)
-* Updater (algumas revisoes de mudanças e responsavel por passar informações para canais oficiais)
+* Updater (algumas revisões de mudanças e responsável por passar informações para canais oficiais)
 * Especificador de Requisitos
 
-Fazer com que MDS rotacione nesses papéis, sempre forçando que cada um sempre tenha tarefas de sua áera irá forçar o exercício da metodologia.
 
 ## Treinamento de Testes
 
