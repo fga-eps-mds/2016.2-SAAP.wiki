@@ -60,7 +60,7 @@ O Sistema de Apoio à Atividade Parlamentar é um software que integra funcional
 |-----------------------|----------------------------|---------------------|
 |André Bedran|||
 |Matheus de Morais |mateusmorais@hotmail.com.br|[@mateusdemorais](https://github.com/mateusdemorais)|
-|Renata F. Souza |||
+|Renata F. Souza |renata.rfsouza@gmail.com|[@Renatafsouza](https://github.com/Renatafsouza)|
 |Gabriela Gama||| 
 |Vinícius Rodrigues|vinifladf@gmail.com|[@vinicinolivera](https://github.com/vinicinolivera)| 
 
