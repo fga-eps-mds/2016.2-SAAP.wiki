@@ -4,9 +4,9 @@ No contexto das disciplinas de Metodologias de Desenvolvimento de Software e de 
 
 # 2. Descrição do Projeto
 
-O projeto consiste, inicialmente, de migrar uma aplicação existente para um outro framework de desenvolvimento web (atualmente em python/zope será migrado para python/django). Após migração para um framework que facilia manutenibilidade e evolução, o projeto irá seguir para desenvolvimento de novas funcionalidades. O objetivo do SAAP - Sistema de Apoio a Atividade Parlamentar é prover um conjunto de funcionalidades integradas que permite a otimização das tarefas relativas à atividade parlamentar.
+O projeto consiste, inicialmente, em migrar uma aplicação existente para outro framework de desenvolvimento web (atualmente em python/zope será migrado para python/django). Após migração para um framework que facilita manutenibilidade e evolução, o projeto irá seguir para desenvolvimento de novas funcionalidades. 
 
-Isso envolve principalmente o gerenciamento das interações de parlamentares com pessoas, grupos e organizações, nas diversas Casas Legislativas do país, além de prover serviços de escritório como emissão de mala direta, para correspondências, cadastro de demandas, acompanhamento de projetos, entre outros.
+O objetivo do SAAP - Sistema de Apoio a Atividade Parlamentar é prover um conjunto de funcionalidades integradas que permite a otimização das tarefas relativas à atividade parlamentar. Isso envolve principalmente o gerenciamento das interações de parlamentares com pessoas, grupos e organizações, nas diversas Casas Legislativas do país, além de prover serviços de escritório como emissão de mala direta, para correspondências, cadastro de demandas, acompanhamento de projetos, entre outros.
 
 # 3. Propósito e justificativa do Projeto
 
@@ -22,7 +22,7 @@ O Sistema de Apoio à Atividade Parlamentar é um software que integra funcional
 
 |Risco | Impacto | Ação |
 | :---: | --- | :---: |
-| Abandono por parte de um membro da equipe |  Desestabilizar o progresso do time e aumentar o número de tarefas para cada membro   |  Manter a equipe interessada por meio de desafios, encontros, FeddBacks positivos, além de manter boa relação com a equipe.    |
+| Abandono por parte de um membro da equipe |  Desestabilizar o progresso do time e aumentar o número de tarefas para cada membro   |  Manter a equipe interessada por meio de desafios, encontros, FeedBacks positivos, além de manter boa relação com a equipe.    |
 | Migrar a aplicação ser demasiadamente difícil | Atraso na entrega do produto e aumento dos custos | Organizar estudos a respeito do Framework Django e nivelar o conhecimento entre os membros. Caso necessário os desenvolvedores com melhor desempenho realizarão Workshops para os demais.|
 |  A equipe ter dificuldade de manter um ambiente de desenvolvimento homogêneo |  Aumento no custos, retrabalho e atraso no desenvolvimento | Utilizar de Gerencia de configuração para ter ambientes idênticos e automatizados entre os integrantes. Uso de ferramentas tais como Chef, Vagrant. |
 | Reunião Semanal ser cancelada | Atraso no Desenvolvimento, Queda na produtividade. Atrapalhar o nivelamento do conhecimento | Definir previamente um cronograma e sempre estar atento às mudanças e possíveis variações de volume de trabalho da equipe. |
@@ -40,7 +40,7 @@ O Sistema de Apoio à Atividade Parlamentar é um software que integra funcional
 
 
 
-# 7. Steakholders (Partes interessadas)
+# 7. Stakholders (Partes interessadas)
 
 ## 7.1. Gestão de Portfólios e Projetos - Equipe
 
