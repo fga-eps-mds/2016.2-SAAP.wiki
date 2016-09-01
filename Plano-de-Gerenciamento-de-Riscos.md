@@ -6,7 +6,7 @@ Gerir os riscos é necessário para que eventos, ameaças e oportunidades, inter
 ## Matriz de Impacto
 
 | Atividades Impactantes \ Nível |Impacto 1 a 3 | Controle | Eficácia do Controle 1 a 5 | Probabilidade de concretização do Risco | Risco (Impacto X Probabilidade)  |
-|--- | ---| --- | --- | --- |--- |
+|---|---|---|---|---|---|
 |Pouco entendimento da linguagem de programação utilizada por 1 ou 2 membros do grupo de desenvolvedores|2| Realizar Treinamento utilizando cursos online, workshops e instituir desafios baseados em competições|3|20%|1.2|
 |Atraso na entrega de funcionalidades|1| | | | | |
 |Mudanças em requisitos Funcionais e não-Funcionais|1| | | | | |
