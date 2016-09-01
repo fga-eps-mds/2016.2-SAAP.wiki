@@ -11,7 +11,7 @@ Este plano fornece os métodos e ferramentas necessárias para assegurar que o p
 
 Para assegurar a qualidade deste projeto as seguintes métricas foram definidas com base na ferramenta de Análise estática de código Code Climate. Esta ferramenta aponta erros diversos no código analisado, dando uma nota sobre o código num geral.
 
-Parâmetros de comparação sobre a nota do Code Climete ( GPA ) 
+Parâmetros de comparação sobre a nota do Code Climate ( GPA ) 
 
 | Valor | Descrição |
 | --- | --- |
@@ -22,21 +22,24 @@ Parâmetros de comparação sobre a nota do Code Climete ( GPA )
 
 
 ### Percentual de Cobertura de Código
-A cobertura de código permite que os desenvolvedores identifiquem as partes do código que estão testadas. 
+A cobertura de código permite que os desenvolvedores identifiquem as partes do código que estão testadas. É ideal que a cobertura de testes esteja sempre alta a cada incremento de código. Para efeitos de medição, tem-se os seguintes valores
 
 
-| Valor | Descrição |
+| Percentual de Cobertura | Descrição |
 | --- | --- |
-|    |      |
-
+|  Cobertura maior que 90%  |  Ótimo    |
+|  Cobertura entre 70% e 89% | Bom |
+| Cobertura 51% e 69% | Mediano |
+| Cobertura menor que 50%  | Péssimo |
 
 ### Replicação de código
-Replicação de código dificulta o entendimento do software assim como sua manutenibilidade. Para a qualidade ser assegurada a duplicação de código deve ser corrigida imediatamente.
+Replicação de código dificulta o entendimento do software assim como sua manutenibilidade. Para a qualidade ser assegurada a duplicação de código deve ser corrigida imediatamente. Para efeitos de qualidade tem-se as seguintes regras:
 
-
-| Valor | Descrição |
+| Tipo | Descrição |
 | --- | --- |
-|    |      |
+| Replicação de Código em  _Views_* | Código duplicado em Views são mais críticos devido ao fator de manutenibilidade e devem ser refatorados pela equipe de desenvolvimento dentro do período de 2 dias após sua descoberta.  |
+| Replicação de código em _Models_* | Código duplicado em Models apresentam criticidade alta, pois essas mostram relações de entidades que podem ser melhoradas. Após sua descoberta deve-se sofrer uma ação de correção dentro do período de 2 dias.  |
+| Replicação de código de _Templates_*  | Código duplicado em Templates tem criticidade mediana. É ideal que pedaços de template que apareçam em mais de um local sejam abstraídos para evitar a complexidade de implementação e facilidade de reuso  |
 
 
 ### Complexidade Ciclomática
