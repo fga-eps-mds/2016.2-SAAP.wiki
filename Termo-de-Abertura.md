@@ -30,13 +30,15 @@ O Sistema de Apoio à Atividade Parlamentar é um software que integra funcional
 
 # 6. Custos do Projeto
 
-| Serviço      | Custo | 
+De acordo com o relatório de gestão da Universidade de Brasília (UnB), um aluno de Engenharia de Software gera a despesa de R$ 11.020,00 por ano e, em média, um aluno cursa por volta de 6 matérias de 4 créditos por semestre, totalizando 48 créditos por ano. Levando em consideração o Guia do Calouro da Universidade de Brasília, um semestre letivo é de 17 semanas e uma disciplina de 4 créditos tem a carga equivalente de 60 horas, portanto, cada crédito se equivale a 15 horas com o custo de aproximadamente R$ 15,30 por hora. A tabela abaixo demonstra o custo estimado do projeto para a carga de trabalho de 10 horas semanais para todos os 9 integrantes da equipe durante o período de um semestre.
+
+| Recurso      | Custo (R$) | 
 |------------|--------|
-| Recursos Humanos | R$ 28.886,40   | 
-| Equipamento | R$ 39.398,00    | 
-| Espaço Imobiliário | R$ 3.750,00   | 
-| Internet | R$ 800,40   | 
-| Total | R$ 72.834,80   |
+| Recursos Humanos | 23409,40   | 
+| Laptops | 43500,00    | 
+| Espaço Imobiliário | 3.750,00   | 
+| Internet | 800,40   | 
+| Total | 72409,40   |
 
 
 
