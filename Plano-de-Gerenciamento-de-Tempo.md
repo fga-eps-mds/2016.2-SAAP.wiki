@@ -43,3 +43,4 @@ Duração = (1xTO + 4xTR + 1xTP)/6
 A equipe de gerenciamento manterá constante monitoramento nas mudanças que podem ocorrer durante a realização do projeto, de forma a avaliar o custo, o cronograma e o escopo, para que os impactos causados sejam minimizados.
 
 # Buffer de Contingência
+Para a realização das atividades, foi definido um buffer de 1 dia de antecedência na entrega dos artefatos, para que pudessem ser validados e corrigidos eventuais erros. O buffer de tempo de 1 dia foi decidido para que a duração do projeto não fique acima e nem abaixo do esperado, mantendo assim o custo do projeto dentro do previsto.
