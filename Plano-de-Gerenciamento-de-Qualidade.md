@@ -42,10 +42,18 @@ Replicação de código dificulta o entendimento do software assim como sua manu
 | Replicação de código de _Templates_*  | Código duplicado em Templates tem criticidade mediana. É ideal que pedaços de template que apareçam em mais de um local sejam abstraídos para evitar a complexidade de implementação e facilidade de reuso  |
 
 
-### Complexidade Ciclomática
-Mede a quantidade de caminhos de execução independentes a partir de um código fonte. 
 
+### Complexidade Ciclomática
+Mede a quantidade de caminhos de execução independentes a partir de um código fonte. Quanto maior seu valor, mais complexo é a implementação de modo que a manutenibilidade e possibilidade de evolução são afetados negativamente. 
 
 | Valor | Descrição |
 | --- | --- |
-|    |      |
+| Maior que 6  |  Péssimo    |
+| 4 e 5 | Ruim |
+| 2 e 3 | Bom |
+| Menor que 2 | Ótimo |
+
+*A Arquitetura padrão do Framework Django faz uso do modelo Model-View-Template onde:
+- Model é estruturado para a manipulação de dados da aplicação. Análogo à "Model" do clássico MVC
+- View é onde a lógica de processamento das requisições do usuário são feitas. Análogo à "Controller" do clássico MVC
+- Template é onde a informação é apresentada para o usuário . Análogo à "View" do clássico MVC
