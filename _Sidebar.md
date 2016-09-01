@@ -14,7 +14,6 @@
     * [[Plano de Treinamento]]
     * [[Plano de Interação com Coachs]]
     * [[EAP]]
-    * [[Plano de Gerenciamento do Projeto]]
     * [[Plano de Gerenciamento de Riscos]]
     * [[Plano de Gerenciamento de Escopo]]
     * [[Plano de Gerenciamento de Tempo]]
