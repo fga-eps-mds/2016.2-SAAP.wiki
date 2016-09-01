@@ -36,6 +36,10 @@
 >  27 de Agosto de 2016   1.4      Corrigindo erros no documento   **Gabriela**
 >
 >  27 de Agosto de 2016   1.5      Tabela de alternativas e concorrência **Gabriela**
+>
+>  27 de Agosto de 2016   1.6      Tabela de Requisitos Funcionais   **Vinícius**
+>
+>  01 de Setembro de 2016   1.7      Glossário   **Vinícius**
 
 
 # Introdução
