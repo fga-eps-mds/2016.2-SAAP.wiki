@@ -53,7 +53,7 @@ Mede a quantidade de caminhos de execução independentes a partir de um código
 | 2 e 3 | Bom |
 | Menor que 2 | Ótimo |
 
-*A Arquitetura padrão do Framework Django faz uso do modelo Model-View-Template onde:
+*A Arquitetura padrão do Framework [Django](https://docs.djangoproject.com/en/1.10/) faz uso do modelo Model-View-Template onde:
 - Model é estruturado para a manipulação de dados da aplicação. Análogo à "Model" do clássico MVC
 - View é onde a lógica de processamento das requisições do usuário são feitas. Análogo à "Controller" do clássico MVC
 - Template é onde a informação é apresentada para o usuário . Análogo à "View" do clássico MVC
