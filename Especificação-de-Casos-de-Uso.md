@@ -1,12 +1,14 @@
 # Especificação de Casos de Uso
 
-**Versão atual: 1.0**
+**Versão atual: 1.2**
 
 ## Histórico de Revisão
 
 >02 de Setembro de 2016 | 1.0 | Abertura do documento | **Mateus de Morais**
 >
 >02 de Setembro de 2016 | 1.1 | Adição do UC01 | **Mateus de Morais**
+>
+>02 de Setembro de 2016 | 1.2 | Adição do UC02 e edição do UC01 | **Mateus de Morais**
 
 # Índice
 
@@ -41,7 +43,7 @@
 
 **Descrição sucinta:** Permite que gabinetes sejam criados, visualizados, editados e removidos.
 
-**Ator(es):** Administrador do Sistema
+**Ator(es):** Administrador do Sistema.
 
 **Pré-condições:** Para a criação de novos gabinetes não há pré-condições, porém para que um gabinete seja visualizado, editado ou removido, é necessário que se crie um gabinete antes.
 
@@ -49,7 +51,7 @@
 
 **Regras de Negócio:**
 
-**[RE01]** - Para que um gabinete seja visualizado, editado ou removido, é necessário que se crie um gabinete antes.
+**[RN01]** - Para que um gabinete seja visualizado, editado ou removido, é necessário que se crie um gabinete antes.
 
 **Fluxo básico FB01:**
 
@@ -84,7 +86,7 @@
 
 **Fluxo de exceção FE01:**
 
-Caso não exista nenhum gabinete cadastrado [RE01]:
+Caso não exista nenhum gabinete cadastrado [RN01]:
 
     1. O sistema informa ao usuário que não existe nenhum gabinete cadastrado.
     2. O sistema vai para o último passo do Fluxo Básico que estava (somente FB02, FB03 e FB04).
@@ -93,30 +95,41 @@ Caso não exista nenhum gabinete cadastrado [RE01]:
 
 [Clique aqui para voltar ao índice](#Índice)
 
-**Descrição sucinta:** 
+**Descrição sucinta:** Permite que sejam designados Administradores de Gabinete.
 
-**Ator(es):** 
+**Ator(es):** Administrador do Sistema.
 
-**Pré-condições:** 
+**Pré-condições:** Existência de um gabinete sem administrador.
 
-**Pós-condições:** 
+**Pós-condições:** O gabinete selecionado com o administrador selecionado.
 
-**Regras de Negócio:** 
+**Regras de Negócio:**
+
+**[RN01]** - Deve existir pelo menos um gabinete.
+
+**[RN02]** - Somente pode existir um administrador por gabinete.
 
 **Fluxo básico:**
 
-    1. 
-    2. 
+    1. O sistema exibe os gabinetes existentes [FE01] [FE02]
+    2. O usuário seleciona um dos gabinetes existentes.
+    3. O usuário seleciona um administrador.
+    4. O sistema define a pessoa selecionada como administrador do gabinete.
+    5. O caso de uso é encerrado.
 
-**Fluxo alternativo:**
+**Fluxo de exceção FE01:**
 
-    1. 
-    2. 
+Caso não exista nenhum gabinete [RN01]:
 
-**Fluxo de exceção:**
+    1. O sistema informa que não existe nenhum gabinete.
+    2. O sistema vai para o passo 4 do fluxo básico.
 
-    1. 
-    2. 
+**Fluxo de exceção FE02:**
+
+Caso todos os gabinetes já possuam administrador [RN02]:
+
+    1. O sistema informa que todos os gabinetes já possuem administrador.
+    2. O sistema vai para o passo 4 do fluxo básico.
 
 # UC03 - Enviar Boletim Eletrônico
 
