@@ -7,18 +7,18 @@
 
 > 29 de Agosto de 2016   0.0      Criando Markdown, Introdução   **Vinícius**
 >
-> 01 de Agosto de 2016   0.1      Finalidade   **Vinícius**
+> 01 de Setembro de 2016   0.1      Finalidade   **Vinícius**
 >
-> 02 de Agosto de 2016   0.2      Escopo   **Gabriela**   
+> 02 de Setembro de 2016   0.2      Escopo   **Gabriela**   
 >
-> 02 de Agosto de 2016   0.3      Definições, Acrônimos e Abreviações **Gabriela**
+> 02 de Setembro de 2016   0.3      Definições, Acrônimos e Abreviações **Gabriela**
 >
-> 02 de Agosto de 2016   0.4      Referências e Visão Geral **Gabriela** 
+> 02 de Setembro de 2016   0.4      Referências e Visão Geral **Gabriela** 
 >
-> 02 de Agosto de 2016   0.5      Representação e Restrições de Arquitetura e Bibliografia **Gabriela**
+> 02 de Setembro de 2016   0.5      Representação e Restrições de Arquitetura e Bibliografia **Gabriela**
 >
-> 02 de Agosto de 2016   0.6      Metas e Restrições de Arquitetura **Renata** 
-
+> 02 de Setembro de 2016   0.6      Metas e Restrições de Arquitetura e Visão de Casos de Uso **Renata** 
+       
 
 #Introdução
 
@@ -80,7 +80,31 @@ A aplicação do padrão de arquitetura para esse projeto possui algumas metas e
 
 Os atores do sistema estão representados na figura abaixo. A seguir, haverá a descrição das ações de cada um.
 
+![imagemAtores](https://mypage606.files.wordpress.com/2016/09/imagematores.png?w=1140) 
 
+O ator Administrador do Sistema terá funções de:
+
+* Designar administrador de gabinete;
+* Manter gabinete;
+* Excluir gabinete.
+
+O ator Administrador do gabinete pode ter as seguintes ações no sistema:
+
+* Enviar e buscar boletim eletrônico;
+* Designar organizadores;
+* Enviar e buscar documentos;
+* Enviar mala direta, ofícios, cartas e etiquetas;
+* Gerenciar tickets, que envolve buscar e responder tickets;
+* Importar e exportar dados.
+
+As ações do Organizador de agenda abrange gerenciar agenda, podendo manter tarefas e manter eventos.
+O Organizador de contatos tem função de manter os contato, importar e exportar dados.
+O Cidadão é o ator que pode acessar gabinete, podendo enviar ticket e ainda envolve a função de manter cidadão.
+
+Os atores de maior foco do sistema são o Administrador do sistema e o Administrador do gabinete, já que realizam a maioria das atividades parlamentares, propostas a serem atendidas pelo software.
+
+**Diagrama de caso de uso**
+![Diagrama de Casos de uso](https://docs.google.com/uc?authuser=0&id=0B0uzJNhWz_wtRjY5ZDZNRzhuQU0&export=download)
 
 ##Realizações de Casos de Uso
 
