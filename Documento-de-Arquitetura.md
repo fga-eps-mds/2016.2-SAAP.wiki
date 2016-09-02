@@ -17,7 +17,7 @@ Neste documento iremos detalhar as principais partes da arquitetura proposta par
 
 ##Finalidade
 
-[Esta seção define a finalidade do Documento de Arquitetura de Software, na documentação geral do projeto, e contém uma breve descrição da estrutura do documento. Os públicos específicos do documento devem ser identificados, com uma indicação de como devem usá-lo.]
+A finalidade do Documento de Arquitetura de Software do Sistema de Apoio a Atividade Parlamentar é definir um modelo arquitetural para ser aplicado ao desenvolvimento do software.
 
 ##Escopo
 
