@@ -1,6 +1,6 @@
 # Especificação de Casos de Uso
 
-**Versão atual: 1.5**
+**Versão atual: 1.6**
 
 ## Histórico de Revisão
 
@@ -15,6 +15,8 @@
 >02 de Setembro de 2016 | 1.4 | Adição do UC04 | **Mateus de Morais**
 >
 >02 de Setembro de 2016 | 1.5 | Adição do UC05 e edição do UC02 | **Mateus de Morais**
+>
+>02 de Setembro de 2016 | 1.6 | Adição do UC06 e edição do UC03 | **Mateus de Morais**
 
 # Índice
 
@@ -147,7 +149,7 @@ Caso todos os gabinetes já possuam administrador [RN02]:
 
 **Pré-condições:** Ter contato(s) cadastrados.
 
-**Pós-condições:** Não há.
+**Pós-condições:** Boletim eletrônico enviado.
 
 **Regras de Negócio:**
 
@@ -216,30 +218,26 @@ Caso não haja algum boletim eletrônico enviado anteriormente [RN01]:
 
 [Clique aqui para voltar ao índice](#Índice)
 
-**Descrição sucinta:** 
+**Descrição sucinta:** Este caso de uso é extendido por outros quatro casos de uso, e permite enviar documentos ([Mala Direta](#uc07---enviar-mala-direta), [Ofício](#uc08---enviar-ofício), [Carta](#uc09---enviar-carta) e [Etiqueta](#uc10---enviar-etiqueta)) para os contatos cadastrados nos contatos.
 
-**Ator(es):** 
+**Ator(es):** Administrador de Gabinete.
 
-**Pré-condições:** 
+**Pré-condições:** Ter contato(s) cadastrados.
 
-**Pós-condições:** 
+**Pós-condições:** Documento enviado.
 
 **Regras de Negócio:** 
 
+**[RN01]** - Deve existir um documento para enviar ([Mala Direta](#uc07---enviar-mala-direta), [Ofício](#uc08---enviar-ofício), [Carta](#uc09---enviar-carta) ou [Etiqueta](#uc10---enviar-etiqueta)).
+
+**[RN02]** - Deve-se haver algum contato cadastrado para enviar o documento.
+
 **Fluxo básico:**
 
-    1. 
-    2. 
-
-**Fluxo alternativo:**
-
-    1. 
-    2. 
-
-**Fluxo de exceção:**
-
-    1. 
-    2. 
+    1. O usuário digita o texto do documento [RN01].
+    2. O usuário seleciona o(s) contato(s) que receberão o documento [RN02].
+    4. O sistema envia o documento para o(s) contato(s) selecionado(s).
+    5. O caso de uso é encerrado.
 
 # UC07 - Enviar Mala Direta
 
