@@ -1,6 +1,6 @@
 # Especificação de Casos de Uso
 
-**Versão atual: 1.6**
+**Versão atual: 1.7**
 
 ## Histórico de Revisão
 
@@ -17,6 +17,8 @@
 >02 de Setembro de 2016 | 1.5 | Adição do UC05 e edição do UC02 | **Mateus de Morais**
 >
 >02 de Setembro de 2016 | 1.6 | Adição do UC06 e edição do UC03 | **Mateus de Morais**
+>
+>02 de Setembro de 2016 | 1.7 | Adição do UC07, UC08, UC09 e UC10; e edição do UC06 | **Mateus de Morais**
 
 # Índice
 
@@ -228,161 +230,140 @@ Caso não haja algum boletim eletrônico enviado anteriormente [RN01]:
 
 **Regras de Negócio:** 
 
-**[RN01]** - Deve existir um documento para enviar ([Mala Direta](#uc07---enviar-mala-direta), [Ofício](#uc08---enviar-ofício), [Carta](#uc09---enviar-carta) ou [Etiqueta](#uc10---enviar-etiqueta)).
-
-**[RN02]** - Deve-se haver algum contato cadastrado para enviar o documento.
+**[RN01]** - Um documento deve ter um tipo ([Mala Direta](#uc07---enviar-mala-direta), [Ofício](#uc08---enviar-ofício), [Carta](#uc09---enviar-carta) ou [Etiqueta](#uc10---enviar-etiqueta)).
 
 **Fluxo básico:**
 
-    1. O usuário digita o texto do documento [RN01].
-    2. O usuário seleciona o(s) contato(s) que receberão o documento [RN02].
-    4. O sistema envia o documento para o(s) contato(s) selecionado(s).
-    5. O caso de uso é encerrado.
+Especificado em:
+
+1. [UC07 - Enviar Mala Direta](#uc07---enviar-mala-direta)
+2. [UC08 - Enviar Ofício](#uc08---enviar-ofício)
+3. [UC09 - Enviar Carta](#uc09---enviar-carta)
+4. [UC10 - Enviar Etiqueta](#uc10---enviar-etiqueta)
 
 # UC07 - Enviar Mala Direta
 
 [Clique aqui para voltar ao índice](#Índice)
 
-**Descrição sucinta:** 
+**Descrição sucinta:** Permite enviar uma Mala Direta para os contatos cadastrados nos contatos.
 
-**Ator(es):** 
+**Ator(es):** Administrador de Gabinete.
 
-**Pré-condições:** 
+**Pré-condições:** Ter contato(s) cadastrados.
 
-**Pós-condições:** 
+**Pós-condições:** Mala Direta enviada.
 
 **Regras de Negócio:** 
 
+**[RN01]** - Deve haver um título.
+
+**[RN02]** - O remetente deve ser especificado.
+
+**[RN03]** - Deve-se haver algum contato cadastrado.
+
+**[RN04]** - O documento deve ter corpo (não nulo).
+
 **Fluxo básico:**
 
-    1. 
-    2. 
-
-**Fluxo alternativo:**
-
-    1. 
-    2. 
-
-**Fluxo de exceção:**
-
-    1. 
-    2. 
+    1. O usuário especifica o título do documento [RN01].
+    2. O usuário especifica o remetente do documento [RN02].
+    2. O usuário seleciona o(s) contato(s) que receberão o documento [RN03].
+    4. O usuário digita o texto a compor o documento [RN04].
+    5. O sistema envia o documento para o(s) contato(s) selecionado(s).
+    6. O caso de uso é encerrado.
 
 # UC08 - Enviar Ofício
 
 [Clique aqui para voltar ao índice](#Índice)
 
-**Descrição sucinta:** 
+**Descrição sucinta:** Permite enviar um Ofício para os contatos cadastrados nos contatos.
 
-**Ator(es):** 
+**Ator(es):** Administrador de Gabinete.
 
-**Pré-condições:** 
+**Pré-condições:** Ter contato(s) cadastrados.
 
-**Pós-condições:** 
+**Pós-condições:** Ofício enviado.
 
 **Regras de Negócio:** 
 
+**[RN01]** - Deve haver um título.
+
+**[RN02]** - O remetente deve ser especificado.
+
+**[RN03]** - Deve-se haver algum contato cadastrado.
+
+**[RN04]** - O documento deve ter corpo (não nulo).
+
 **Fluxo básico:**
 
-    1. 
-    2. 
-
-**Fluxo alternativo:**
-
-    1. 
-    2. 
-
-**Fluxo de exceção:**
-
-    1. 
-    2. 
+    1. O usuário especifica o título do documento [RN01].
+    2. O usuário especifica o remetente do documento [RN02].
+    2. O usuário seleciona o(s) contato(s) que receberão o documento [RN03].
+    4. O usuário digita o texto a compor o documento [RN04].
+    5. O sistema envia o documento para o(s) contato(s) selecionado(s).
+    6. O caso de uso é encerrado.
 
 # UC09 - Enviar Carta
 
 [Clique aqui para voltar ao índice](#Índice)
 
-**Descrição sucinta:** 
+**Descrição sucinta:** Permite enviar uma Carta para os contatos cadastrados nos contatos.
 
-**Ator(es):** 
+**Ator(es):** Administrador de Gabinete.
 
-**Pré-condições:** 
+**Pré-condições:** Ter contato(s) cadastrados.
 
-**Pós-condições:** 
+**Pós-condições:** Carta enviada.
 
 **Regras de Negócio:** 
 
+**[RN01]** - Deve haver um título.
+
+**[RN02]** - O remetente deve ser especificado.
+
+**[RN03]** - Deve-se haver algum contato cadastrado.
+
+**[RN04]** - O documento deve ter corpo (não nulo).
+
 **Fluxo básico:**
 
-    1. 
-    2. 
-
-**Fluxo alternativo:**
-
-    1. 
-    2. 
-
-**Fluxo de exceção:**
-
-    1. 
-    2. 
+    1. O usuário especifica o título do documento [RN01].
+    2. O usuário especifica o remetente do documento [RN02].
+    2. O usuário seleciona o(s) contato(s) que receberão o documento [RN03].
+    4. O usuário digita o texto a compor o documento [RN04].
+    5. O sistema envia o documento para o(s) contato(s) selecionado(s).
+    6. O caso de uso é encerrado.
 
 # UC10 - Enviar Etiqueta
 
 [Clique aqui para voltar ao índice](#Índice)
 
-**Descrição sucinta:** 
+**Descrição sucinta:** Permite enviar uma Etiqueta para os contatos cadastrados nos contatos.
 
-**Ator(es):** 
+**Ator(es):** Administrador de Gabinete.
 
-**Pré-condições:** 
+**Pré-condições:** Ter contato(s) cadastrados.
 
-**Pós-condições:** 
-
-**Regras de Negócio:** 
-
-**Fluxo básico:**
-
-    1. 
-    2. 
-
-**Fluxo alternativo:**
-
-    1. 
-    2. 
-
-**Fluxo de exceção:**
-
-    1. 
-    2. 
-
-# UC11 - Buscar Documento
-
-[Clique aqui para voltar ao índice](#Índice)
-
-**Descrição sucinta:** 
-
-**Ator(es):** 
-
-**Pré-condições:** 
-
-**Pós-condições:** 
+**Pós-condições:** Etiqueta enviada.
 
 **Regras de Negócio:** 
 
+**[RN01]** - Deve haver um título.
+
+**[RN02]** - O remetente deve ser especificado.
+
+**[RN03]** - Deve-se haver algum contato cadastrado.
+
+**[RN04]** - O documento deve ter corpo (não nulo).
+
 **Fluxo básico:**
 
-    1. 
-    2. 
-
-**Fluxo alternativo:**
-
-    1. 
-    2. 
-
-**Fluxo de exceção:**
-
-    1. 
-    2. 
+    1. O usuário especifica o título do documento [RN01].
+    2. O usuário especifica o remetente do documento [RN02].
+    2. O usuário seleciona o(s) contato(s) que receberão o documento [RN03].
+    4. O usuário digita o texto a compor o documento [RN04].
+    5. O sistema envia o documento para o(s) contato(s) selecionado(s).
+    6. O caso de uso é encerrado.
 
 # UC12 - Gerenciar Tickets
 
