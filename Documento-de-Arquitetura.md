@@ -16,6 +16,8 @@
 > 02 de Agosto de 2016   0.4      Referências e Visão Geral **Gabriela** 
 >
 > 02 de Agosto de 2016   0.5      Representação e Restrições de Arquitetura e Bibliografia **Gabriela**
+>
+> 02 de Agosto de 2016   0.6      Metas e Restrições de Arquitetura **Renata** 
 
 
 #Introdução
@@ -61,11 +63,24 @@ Na utilização do Django, framework web de alto nível escrito em Python, o pad
 
 #Metas e Restrições de Arquitetura
 
-[Esta seção descreve os requisitos de software e os objetivos que têm um impacto significativo na arquitetura, como proteção, segurança, privacidade, uso de um produto desenvolvido internamente e adquirido pronto para ser usado, portabilidade, distribuição e reutilização. Ela também captura as restrições especiais que podem ser aplicáveis: estratégia de design e implementação, ferramentas de desenvolvimento, estrutura das equipes, cronograma, código-fonte legado e assim por diante.]
+A aplicação do padrão de arquitetura para esse projeto possui algumas metas e restrições:
+
+* Modularidade: O sistema deve seguir a arquitetura em camadas MVC (model, view, controller), em que um módulo define bem uma interação interna. 
+* Manutenibilidade: a estrutura arquiteturial em módulos facilita a manutenção do software e define as interfaces de interação entre elas.
+* Reusabilidade: a estrutura deve permitir a economia e o reuso de código, favorecendo a qualidade do software.
+* O framework utilizado será o django 1.10, compatível com a linguagem python3.
+* A base de dados relacionais do sistema será o PostgreSQL.
+* Será utilizada uma API (Interface de programação de aplicação), tendo como meta um software final RESTful.
+* Portabilidade: o sistema deve funcionar em navegadores como Google Chrome, Mozilla Firefox e Internet Explorer. 
+  
 
 #Visão de Casos de Uso
 
-[Esta seção lista os casos de uso ou cenários do modelo de casos de uso se eles representam uma funcionalidade central e significativa do sistema final ou se têm uma ampla cobertura de arquitetura, ou seja, se experimentam muitos elementos arquiteturais ou se enfatizam ou ilustram um determinado ponto frágil da arquitetura.]
+**Atores**
+
+Os atores do sistema estão representados na figura abaixo. A seguir, haverá a descrição das ações de cada um.
+
+
 
 ##Realizações de Casos de Uso
 
