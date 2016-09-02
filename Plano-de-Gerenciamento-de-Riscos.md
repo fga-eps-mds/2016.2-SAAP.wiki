@@ -2,9 +2,10 @@
 
 Gerir os riscos é necessário para que eventos, ameaças e oportunidades, internas ou externas,  que impactem no projeto sejam identificadas ou evitadas com antecedência. Tais impactos podem ter efeitos sobre custos, tempo, qualidade ou escopo. 
 
-## Identificação dos Riscos 
+## Estrutura Analítica de Risco
+A Estrutura Analítica de Risco (EAR) é um diagrama que considera os riscos em relação as suas categorias. De forma a considerar várias fontes das quais os riscos podem surgir. 
 
-### Estrutura Analítica de Risco
+
 
 
 ## Matriz de Impacto
