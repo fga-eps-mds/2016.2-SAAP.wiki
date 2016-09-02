@@ -5,6 +5,8 @@
 ## Histórico de Revisão
 
 >02 de Setembro de 2016 | 1.0 | Abertura do documento | **Mateus de Morais**
+>
+>02 de Setembro de 2016 | 1.1 | Adição do UC01 | **Mateus de Morais**
 
 # Índice
 
@@ -37,30 +39,55 @@
 
 [Clique aqui para voltar ao índice](#Índice)
 
-**Descrição sucinta:** 
+**Descrição sucinta:** Permite que gabinetes sejam criados, visualizados, editados e removidos.
 
-**Ator(es):** 
+**Ator(es):** Administrador do Sistema
 
-**Pré-condições:** 
+**Pré-condições:** Para a criação de novos gabinetes não há pré-condições, porém para que um gabinete seja visualizado, editado ou removido, é necessário que se crie um gabinete antes.
 
-**Pós-condições:** 
+**Pós-condições:** Gabinete criado, editado ou removido. Ou nenhuma, para a visualização de gabinete.
 
-**Regras de Negócio:** 
+**Regras de Negócio:**
 
-**Fluxo básico:**
+**[RE01]** - Para que um gabinete seja visualizado, editado ou removido, é necessário que se crie um gabinete antes.
 
-    1. 
-    2. 
+**Fluxo básico FB01:**
 
-**Fluxo alternativo:**
+    1. O usuário seleciona a opção de criar um gabinete.
+    2. O usuário preenche as informações requisitadas pelo sistema.
+    3. O caso de uso é encerrado.
 
-    1. 
-    2. 
+**Fluxo básico FB02:**
 
-**Fluxo de exceção:**
+    1. O usuário seleciona a opção de visualizar um gabinete [FE01].
+    2. O sistema exibe os gabinetes existentes.
+    3. O usuário escolhe um dos gabinetes para visualizar.
+    4. O sistema exibe as informações do gabinete selecionado.
+    5. O caso de uso é encerrado.
 
-    1. 
-    2. 
+**Fluxo básico FB03:**
+
+    1. O usuário seleciona a opção de editar um gabinete [FE01].
+    2. O sistema exibe os gabinetes existentes.
+    3. O usuário escolhe um dos gabinetes para editar.
+    4. O sistema exibe as informações do gabinete selecionado de forma editável.
+    5. O usuário realiza as alterações.
+    5. O caso de uso é encerrado.
+
+**Fluxo básico FB04:**
+
+    1. O usuário seleciona a opção de remover um gabinete [FE01].
+    2. O sistema exibe os gabinetes existentes.
+    3. O usuário escolhe um dos gabinetes para remover.
+    4. O gabinete é removido do sistema.
+    5. O caso de uso é encerrado.
+
+**Fluxo de exceção FE01:**
+
+Caso não exista nenhum gabinete cadastrado [RE01]:
+
+    1. O sistema informa ao usuário que não existe nenhum gabinete cadastrado.
+    2. O sistema vai para o último passo do Fluxo Básico que estava (somente FB02, FB03 e FB04).
 
 # UC02 - Designar Administrador de Gabinete
 
