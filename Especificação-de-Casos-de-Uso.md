@@ -1,0 +1,672 @@
+# Especificação de Casos de Uso
+
+**Versão atual: 1.0**
+
+## Histórico de Revisão
+
+>02 de Setembro de 2016 | 1.0 | Abertura do documento | **Mateus de Morais**
+
+# Índice
+
+1. [UC01 - Manter Gabinete](#uc01---manter-gabinete)
+2. [UC02 - Designar Administrador de Gabinete](#uc02---designar-administrador-de-gabinete)
+3. [UC03 - Enviar Boletim Eletrônico](#uc03---enviar-boletim-eletrônico)
+4. [UC04 - Buscar Boletim Eletrônico](#uc04---buscar-boletim-eletrônico)
+5. [UC05 - Designar Organizadores](#uc05---designar-organizadores)
+6. [UC06 - Enviar Documento](#uc06---enviar-documento)
+7. [UC07 - Enviar Mala Direta](#uc07---enviar-mala-direta)
+8. [UC08 - Enviar Ofício](#uc08---enviar-ofício)
+9. [UC09 - Enviar Carta](#uc09---enviar-carta)
+10. [UC10 - Enviar Etiqueta](#uc10---enviar-etiqueta)
+11. [UC11 - Buscar Documento](#uc11---buscar-documento)
+12. [UC12 - Gerenciar Tickets](#uc12---gerenciar-tickets)
+13. [UC13 - Buscar Tickets](#uc13---buscar-tickets)
+14. [UC14 - Responder Ticket](#uc14---responder-ticket)
+15. [UC15 - Importar/Exportar Dados](#uc15---importarexportar-dados)
+16. [UC16 - Gerenciar Agenda](#uc16---gerenciar-agenda)
+17. [UC17 - Manter Tarefas](#uc17---manter-tarefas)
+18. [UC18 - Manter Eventos](#uc18---manter-eventos)
+19. [UC19 - Manter Contatos](#uc19---manter-contatos)
+20. [UC20 - Manter Cidadão](#uc20---manter-cidadão)
+21. [UC21 - Acessar Gabinete](#uc21---acessar-gabinete)
+22. [UC22 - Enviar Ticket](#uc22---enviar-ticket)
+
+***
+
+# UC01 - Manter Gabinete
+
+[Clique aqui para voltar ao índice](#Índice)
+
+**Descrição sucinta:** 
+
+**Ator(es):** 
+
+**Pré-condições:** 
+
+**Pós-condições:** 
+
+**Regras de Negócio:** 
+
+**Fluxo básico:**
+
+    1. 
+    2. 
+
+**Fluxo alternativo:**
+
+    1. 
+    2. 
+
+**Fluxo de exceção:**
+
+    1. 
+    2. 
+
+# UC02 - Designar Administrador de Gabinete
+
+[Clique aqui para voltar ao índice](#Índice)
+
+**Descrição sucinta:** 
+
+**Ator(es):** 
+
+**Pré-condições:** 
+
+**Pós-condições:** 
+
+**Regras de Negócio:** 
+
+**Fluxo básico:**
+
+    1. 
+    2. 
+
+**Fluxo alternativo:**
+
+    1. 
+    2. 
+
+**Fluxo de exceção:**
+
+    1. 
+    2. 
+
+# UC03 - Enviar Boletim Eletrônico
+
+[Clique aqui para voltar ao índice](#Índice)
+
+**Descrição sucinta:** 
+
+**Ator(es):** 
+
+**Pré-condições:** 
+
+**Pós-condições:** 
+
+**Regras de Negócio:** 
+
+**Fluxo básico:**
+
+    1. 
+    2. 
+
+**Fluxo alternativo:**
+
+    1. 
+    2. 
+
+**Fluxo de exceção:**
+
+    1. 
+    2. 
+
+# UC04 - Buscar Boletim Eletrônico
+
+[Clique aqui para voltar ao índice](#Índice)
+
+**Descrição sucinta:** 
+
+**Ator(es):** 
+
+**Pré-condições:** 
+
+**Pós-condições:** 
+
+**Regras de Negócio:** 
+
+**Fluxo básico:**
+
+    1. 
+    2. 
+
+**Fluxo alternativo:**
+
+    1. 
+    2. 
+
+**Fluxo de exceção:**
+
+    1. 
+    2. 
+
+# UC05 - Designar Organizadores
+
+[Clique aqui para voltar ao índice](#Índice)
+
+**Descrição sucinta:** 
+
+**Ator(es):** 
+
+**Pré-condições:** 
+
+**Pós-condições:** 
+
+**Regras de Negócio:** 
+
+**Fluxo básico:**
+
+    1. 
+    2. 
+
+**Fluxo alternativo:**
+
+    1. 
+    2. 
+
+**Fluxo de exceção:**
+
+    1. 
+    2. 
+
+# UC06 - Enviar Documento
+
+[Clique aqui para voltar ao índice](#Índice)
+
+**Descrição sucinta:** 
+
+**Ator(es):** 
+
+**Pré-condições:** 
+
+**Pós-condições:** 
+
+**Regras de Negócio:** 
+
+**Fluxo básico:**
+
+    1. 
+    2. 
+
+**Fluxo alternativo:**
+
+    1. 
+    2. 
+
+**Fluxo de exceção:**
+
+    1. 
+    2. 
+
+# UC07 - Enviar Mala Direta
+
+[Clique aqui para voltar ao índice](#Índice)
+
+**Descrição sucinta:** 
+
+**Ator(es):** 
+
+**Pré-condições:** 
+
+**Pós-condições:** 
+
+**Regras de Negócio:** 
+
+**Fluxo básico:**
+
+    1. 
+    2. 
+
+**Fluxo alternativo:**
+
+    1. 
+    2. 
+
+**Fluxo de exceção:**
+
+    1. 
+    2. 
+
+# UC08 - Enviar Ofício
+
+[Clique aqui para voltar ao índice](#Índice)
+
+**Descrição sucinta:** 
+
+**Ator(es):** 
+
+**Pré-condições:** 
+
+**Pós-condições:** 
+
+**Regras de Negócio:** 
+
+**Fluxo básico:**
+
+    1. 
+    2. 
+
+**Fluxo alternativo:**
+
+    1. 
+    2. 
+
+**Fluxo de exceção:**
+
+    1. 
+    2. 
+
+# UC09 - Enviar Carta
+
+[Clique aqui para voltar ao índice](#Índice)
+
+**Descrição sucinta:** 
+
+**Ator(es):** 
+
+**Pré-condições:** 
+
+**Pós-condições:** 
+
+**Regras de Negócio:** 
+
+**Fluxo básico:**
+
+    1. 
+    2. 
+
+**Fluxo alternativo:**
+
+    1. 
+    2. 
+
+**Fluxo de exceção:**
+
+    1. 
+    2. 
+
+# UC10 - Enviar Etiqueta
+
+[Clique aqui para voltar ao índice](#Índice)
+
+**Descrição sucinta:** 
+
+**Ator(es):** 
+
+**Pré-condições:** 
+
+**Pós-condições:** 
+
+**Regras de Negócio:** 
+
+**Fluxo básico:**
+
+    1. 
+    2. 
+
+**Fluxo alternativo:**
+
+    1. 
+    2. 
+
+**Fluxo de exceção:**
+
+    1. 
+    2. 
+
+# UC11 - Buscar Documento
+
+[Clique aqui para voltar ao índice](#Índice)
+
+**Descrição sucinta:** 
+
+**Ator(es):** 
+
+**Pré-condições:** 
+
+**Pós-condições:** 
+
+**Regras de Negócio:** 
+
+**Fluxo básico:**
+
+    1. 
+    2. 
+
+**Fluxo alternativo:**
+
+    1. 
+    2. 
+
+**Fluxo de exceção:**
+
+    1. 
+    2. 
+
+# UC12 - Gerenciar Tickets
+
+[Clique aqui para voltar ao índice](#Índice)
+
+**Descrição sucinta:** 
+
+**Ator(es):** 
+
+**Pré-condições:** 
+
+**Pós-condições:** 
+
+**Regras de Negócio:** 
+
+**Fluxo básico:**
+
+    1. 
+    2. 
+
+**Fluxo alternativo:**
+
+    1. 
+    2. 
+
+**Fluxo de exceção:**
+
+    1. 
+    2. 
+
+# UC13 - Buscar Tickets
+
+[Clique aqui para voltar ao índice](#Índice)
+
+**Descrição sucinta:** 
+
+**Ator(es):** 
+
+**Pré-condições:** 
+
+**Pós-condições:** 
+
+**Regras de Negócio:** 
+
+**Fluxo básico:**
+
+    1. 
+    2. 
+
+**Fluxo alternativo:**
+
+    1. 
+    2. 
+
+**Fluxo de exceção:**
+
+    1. 
+    2. 
+
+# UC14 - Responder Ticket
+
+[Clique aqui para voltar ao índice](#Índice)
+
+**Descrição sucinta:** 
+
+**Ator(es):** 
+
+**Pré-condições:** 
+
+**Pós-condições:** 
+
+**Regras de Negócio:** 
+
+**Fluxo básico:**
+
+    1. 
+    2. 
+
+**Fluxo alternativo:**
+
+    1. 
+    2. 
+
+**Fluxo de exceção:**
+
+    1. 
+    2. 
+
+# UC15 - Importar/Exportar Dados
+
+[Clique aqui para voltar ao índice](#Índice)
+
+**Descrição sucinta:** 
+
+**Ator(es):** 
+
+**Pré-condições:** 
+
+**Pós-condições:** 
+
+**Regras de Negócio:** 
+
+**Fluxo básico:**
+
+    1. 
+    2. 
+
+**Fluxo alternativo:**
+
+    1. 
+    2. 
+
+**Fluxo de exceção:**
+
+    1. 
+    2. 
+
+# UC16 - Gerenciar Agenda
+
+[Clique aqui para voltar ao índice](#Índice)
+
+**Descrição sucinta:** 
+
+**Ator(es):** 
+
+**Pré-condições:** 
+
+**Pós-condições:** 
+
+**Regras de Negócio:** 
+
+**Fluxo básico:**
+
+    1. 
+    2. 
+
+**Fluxo alternativo:**
+
+    1. 
+    2. 
+
+**Fluxo de exceção:**
+
+    1. 
+    2. 
+
+# UC17 - Manter Tarefas
+
+[Clique aqui para voltar ao índice](#Índice)
+
+**Descrição sucinta:** 
+
+**Ator(es):** 
+
+**Pré-condições:** 
+
+**Pós-condições:** 
+
+**Regras de Negócio:** 
+
+**Fluxo básico:**
+
+    1. 
+    2. 
+
+**Fluxo alternativo:**
+
+    1. 
+    2. 
+
+**Fluxo de exceção:**
+
+    1. 
+    2. 
+
+# UC18 - Manter Eventos
+
+[Clique aqui para voltar ao índice](#Índice)
+
+**Descrição sucinta:** 
+
+**Ator(es):** 
+
+**Pré-condições:** 
+
+**Pós-condições:** 
+
+**Regras de Negócio:** 
+
+**Fluxo básico:**
+
+    1. 
+    2. 
+
+**Fluxo alternativo:**
+
+    1. 
+    2. 
+
+**Fluxo de exceção:**
+
+    1. 
+    2. 
+
+# UC19 - Manter Contatos
+
+[Clique aqui para voltar ao índice](#Índice)
+
+**Descrição sucinta:** 
+
+**Ator(es):** 
+
+**Pré-condições:** 
+
+**Pós-condições:** 
+
+**Regras de Negócio:** 
+
+**Fluxo básico:**
+
+    1. 
+    2. 
+
+**Fluxo alternativo:**
+
+    1. 
+    2. 
+
+**Fluxo de exceção:**
+
+    1. 
+    2. 
+
+# UC20 - Manter Cidadão
+
+[Clique aqui para voltar ao índice](#Índice)
+
+**Descrição sucinta:** 
+
+**Ator(es):** 
+
+**Pré-condições:** 
+
+**Pós-condições:** 
+
+**Regras de Negócio:** 
+
+**Fluxo básico:**
+
+    1. 
+    2. 
+
+**Fluxo alternativo:**
+
+    1. 
+    2. 
+
+**Fluxo de exceção:**
+
+    1. 
+    2. 
+
+# UC21 - Acessar Gabinete
+
+[Clique aqui para voltar ao índice](#Índice)
+
+**Descrição sucinta:** 
+
+**Ator(es):** 
+
+**Pré-condições:** 
+
+**Pós-condições:** 
+
+**Regras de Negócio:** 
+
+**Fluxo básico:**
+
+    1. 
+    2. 
+
+**Fluxo alternativo:**
+
+    1. 
+    2. 
+
+**Fluxo de exceção:**
+
+    1. 
+    2. 
+
+# UC22 - Enviar Ticket
+
+[Clique aqui para voltar ao índice](#Índice)
+
+**Descrição sucinta:** 
+
+**Ator(es):** 
+
+**Pré-condições:** 
+
+**Pós-condições:** 
+
+**Regras de Negócio:** 
+
+**Fluxo básico:**
+
+    1. 
+    2. 
+
+**Fluxo alternativo:**
+
+    1. 
+    2. 
+
+**Fluxo de exceção:**
+
+    1. 
+    2. 
