@@ -7,7 +7,7 @@
 
 > 29 de Agosto de 2016   0.0      Criando Markdown, Introdução   **Vinícius**
 >
->
+> 01 de Agosto de 2016   0.1      Finalidade   **Vinícius**
 >
 
 
