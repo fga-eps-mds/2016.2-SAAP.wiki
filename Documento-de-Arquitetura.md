@@ -9,6 +9,13 @@
 >
 > 01 de Agosto de 2016   0.1      Finalidade   **Vinícius**
 >
+> 02 de Agosto de 2016   0.2      Escopo   **Gabriela**   
+>
+> 02 de Agosto de 2016   0.3      Definições, Acrônimos e Abreviações **Gabriela**
+>
+> 02 de Agosto de 2016   0.4      Referências e Visão Geral **Gabriela** 
+>
+> 02 de Agosto de 2016   0.5      Representação e Restrições de Arquitetura e Bibliografia **Gabriela**
 
 
 #Introdução
@@ -21,23 +28,36 @@ A finalidade do Documento de Arquitetura de Software do Sistema de Apoio a Ativi
 
 ##Escopo
 
-[Faça uma breve descrição da aplicação do Documento de Arquitetura de Software; o que é afetado ou influenciado por este documento.]
+Este Documento de Arquitetura explica detalhadamente o modelo de arquitetura utilizado no desenvolvimento do software SAAP. A implementação dos casos de uso do sistema a ser desenvolvido fará uso dessa arquitetura.
 
 ##Definições, Acrônimos e Abreviações
 
-[Esta subseção deve apresentar as definições de todos os termos, acrônimos e abreviações necessários para a correta interpretação do Documento de Arquitetura de Software.  Essas informações podem ser fornecidas mediante referência ao Glossário do projeto.]
+Consultar o documento de Glossário.
 
 ##Referências
 
-[Esta subseção deve apresentar uma lista completa de todos os documentos mencionados no Documento de Arquitetura de Software. Cada documento deve ser identificado por título, número de relatório (se aplicável), data e organização responsável pela publicação. Especifique as fontes das quais é possível obter referências. Essas informações podem ser fornecidas por um anexo ou outro documento.]
+|**ID**|**Artefato**|**Versão**|**Nome do documento**|
+| :---: | --- | --- | --- |
+|REF01|Documento de visão|1.7|[Documento de Visão](https://github.com/fga-gpp-mds/2016.2-Time09/wiki/Documento-de-Vis%C3%A3o)|
+|REF02|Glossário|0.1|[Glossário](https://github.com/fga-gpp-mds/2016.2-Time09/wiki/Gloss%C3%A1rio)|
 
 ##Visão Geral
 
-[Esta subseção deve descrever o conteúdo restante do Documento de Arquitetura de Software e explicar como o Documento de Arquitetura de Software está organizado.]
+* Introdução
+* Representação e restrições de Arquitetura
+* Metas e Restrições de Arquitetura
+* Visão de Casos de Uso
+* Visão Lógica
 
 #Representação e Restrições de Arquitetura
 
-[Esta seção descreve qual é a arquitetura de software do sistema atual e como ela é representada. Nas Visões de Casos de Uso, Lógica, do Processo, de Implantação e de Implementação, este documento enumera as visões necessárias e, para cada uma delas, explica os tipos de elementos do modelo que contém.]
+O padrão arquitetural utilizado no desenvolvimento do sistema SAAP será o MVC(Model-View_Controller). Esse padrão de arquitetura divide a aplicação em camadas: Controladores (Controller) que tratam as entradas dos usuários e interação entre View e Model, a camada Modelo (Model) que provê as principais funcionalidades do sistema e a camada Visão (View) que mostra ao usuário as informações. O objetivo é separar dados ou lógica de negócios (Model) da interface do usuário (View) e do fluxo da aplicação (Controller).
+
+![MVC](http://www.dsc.ufcg.edu.br/~jacques/cursos/map/html/arqu/mvc/_mvc.gif)
+
+Na utilização do Django, framework web de alto nível escrito em Python, o padrão arquitetural MVC será respeitado, porém o nome dado ás camadas sofrem modestas alterações. A camada de Controle chama-se View, a camada de Visão chama-se Template e a camada de Modelo chama-se Model. A interação entre as camadas permanece a mesma, apesar da mudança nominal.  
+
+![MVC-Django](http://scipion.cnb.csic.es/old-docs/pub/TWiki/IntroductionDjango/DjangoGeneral.png)
 
 #Metas e Restrições de Arquitetura
 
@@ -91,3 +111,7 @@ Para cada classe significativa no pacote, inclua o respectivo nome, uma breve de
 #Qualidade
 
 [Uma descrição de como a arquitetura do software contribui para todos os recursos (exceto a funcionalidade) do sistema: extensibilidade, confiabilidade, portabilidade e assim por diante. Se essas características tiverem significado especial, como, por exemplo, implicações de proteção, segurança ou privacidade, elas devem ser claramente delineadas.]
+
+#Bibliografia 
+* Resumo sobre padrões de projeto. 19 de Junho de 2007. Disponível em: < www.cin.ufpe.br/~ggc/dotreply/arquivos/2007.06.19%20padroes.doc
+* Fábrica de Software: As camadas MVC. 16 de Junho de 2013. Disponível em: < http://fabrica.ms.senac.br/2013/06/as-camadas-mvc/
