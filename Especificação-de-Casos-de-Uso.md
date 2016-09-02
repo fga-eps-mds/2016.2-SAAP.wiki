@@ -1,6 +1,6 @@
 # Especificação de Casos de Uso
 
-**Versão atual: 1.4**
+**Versão atual: 1.5**
 
 ## Histórico de Revisão
 
@@ -13,6 +13,8 @@
 >02 de Setembro de 2016 | 1.3 | Adição do UC03 | **Mateus de Morais**
 >
 >02 de Setembro de 2016 | 1.4 | Adição do UC04 | **Mateus de Morais**
+>
+>02 de Setembro de 2016 | 1.5 | Adição do UC05 e edição do UC02 | **Mateus de Morais**
 
 # Índice
 
@@ -117,7 +119,7 @@ Caso não exista nenhum gabinete cadastrado [RN01]:
 
     1. O sistema exibe os gabinetes existentes [FE01] [FE02]
     2. O usuário seleciona um dos gabinetes existentes.
-    3. O usuário seleciona um administrador.
+    3. O usuário seleciona o novo administrador.
     4. O sistema define a pessoa selecionada como administrador do gabinete.
     5. O caso de uso é encerrado.
 
@@ -195,30 +197,20 @@ Caso não haja algum boletim eletrônico enviado anteriormente [RN01]:
 
 [Clique aqui para voltar ao índice](#Índice)
 
-**Descrição sucinta:** 
+**Descrição sucinta:** Permite que sejam designados Organizadores (de Agenda e de Contatos).
 
-**Ator(es):** 
+**Ator(es):** Administrador de Gabinete.
 
-**Pré-condições:** 
+**Pré-condições:** Não há.
 
-**Pós-condições:** 
-
-**Regras de Negócio:** 
+**Pós-condições:** O usuário selecionado como Organizador de Agenda ou Organizador de Contatos.
 
 **Fluxo básico:**
 
-    1. 
-    2. 
-
-**Fluxo alternativo:**
-
-    1. 
-    2. 
-
-**Fluxo de exceção:**
-
-    1. 
-    2. 
+    1. O usuário seleciona o novo organizador.
+    2. O usuário seleciona a opção de Organizador de Agenda ou Organizador de Contatos.
+    3. O sistema define a pessoa selecionada como Organizador de Agenda ou Organizador de Contatos.
+    4. O caso de uso é encerrado.
 
 # UC06 - Enviar Documento
 
