@@ -1,6 +1,6 @@
 # Especificação de Casos de Uso
 
-**Versão atual: 1.2**
+**Versão atual: 1.3**
 
 ## Histórico de Revisão
 
@@ -9,6 +9,8 @@
 >02 de Setembro de 2016 | 1.1 | Adição do UC01 | **Mateus de Morais**
 >
 >02 de Setembro de 2016 | 1.2 | Adição do UC02 e edição do UC01 | **Mateus de Morais**
+>
+>02 de Setembro de 2016 | 1.3 | Adição do UC03 | **Mateus de Morais**
 
 # Índice
 
@@ -135,30 +137,27 @@ Caso todos os gabinetes já possuam administrador [RN02]:
 
 [Clique aqui para voltar ao índice](#Índice)
 
-**Descrição sucinta:** 
+**Descrição sucinta:** Permite enviar boletins eletrônicos para os contatos cadastrados nos contatos.
 
-**Ator(es):** 
+**Ator(es):** Administrador de Gabinete
 
-**Pré-condições:** 
+**Pré-condições:** Ter contato(s) cadastrados.
 
-**Pós-condições:** 
+**Pós-condições:** Não há.
 
-**Regras de Negócio:** 
+**Regras de Negócio:**
+
+**[RN01]** - O boletim eletrônico deve ter um título.
+
+**[RN02]** - Deve-se haver algum contato cadastrado para enviar o boletim eletrônico.
 
 **Fluxo básico:**
 
-    1. 
-    2. 
-
-**Fluxo alternativo:**
-
-    1. 
-    2. 
-
-**Fluxo de exceção:**
-
-    1. 
-    2. 
+    1. O usuário digita o título do boletim eletrônico [RN01].
+    2. O usuário seleciona o(s) contato(s) que receberão o boletim eletrônico [RN02].
+    3. O usuário digita o texto do boletim eletrônico.
+    4. O sistema envia o boletim eletrônico para o(s) contato(s) selecionado(s).
+    5. O caso de uso é encerrado.
 
 # UC04 - Buscar Boletim Eletrônico
 
