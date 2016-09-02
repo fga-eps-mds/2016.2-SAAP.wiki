@@ -1,6 +1,6 @@
 # Especificação de Casos de Uso
 
-**Versão atual: 1.3**
+**Versão atual: 1.4**
 
 ## Histórico de Revisão
 
@@ -11,6 +11,8 @@
 >02 de Setembro de 2016 | 1.2 | Adição do UC02 e edição do UC01 | **Mateus de Morais**
 >
 >02 de Setembro de 2016 | 1.3 | Adição do UC03 | **Mateus de Morais**
+>
+>02 de Setembro de 2016 | 1.4 | Adição do UC04 | **Mateus de Morais**
 
 # Índice
 
@@ -139,7 +141,7 @@ Caso todos os gabinetes já possuam administrador [RN02]:
 
 **Descrição sucinta:** Permite enviar boletins eletrônicos para os contatos cadastrados nos contatos.
 
-**Ator(es):** Administrador de Gabinete
+**Ator(es):** Administrador de Gabinete.
 
 **Pré-condições:** Ter contato(s) cadastrados.
 
@@ -163,30 +165,31 @@ Caso todos os gabinetes já possuam administrador [RN02]:
 
 [Clique aqui para voltar ao índice](#Índice)
 
-**Descrição sucinta:** 
+**Descrição sucinta:** Permite visualizar boletins eletrônicos enviados anteriormente.
 
-**Ator(es):** 
+**Ator(es):** Administrador de Gabinete.
 
-**Pré-condições:** 
+**Pré-condições:** Boletim eletrônico enviado anteriormente.
 
-**Pós-condições:** 
+**Pós-condições:** Não há.
 
-**Regras de Negócio:** 
+**Regras de Negócio:**
+
+**[RN01]** - É necessário que haja algum boletim eletrônico enviado anteriormente.
 
 **Fluxo básico:**
 
-    1. 
-    2. 
+    1. O sistema exibe os boletins eletrônicos enviados anteriormente [FE01].
+    2. O usuário seleciona um boletim eletrônico.
+    3. O sistema exibe o boletim eletrônico para o usuário.
+    4. O caso de uso é encerrado.
 
-**Fluxo alternativo:**
+**Fluxo de exceção FE01:**
 
-    1. 
-    2. 
+Caso não haja algum boletim eletrônico enviado anteriormente [RN01]:
 
-**Fluxo de exceção:**
-
-    1. 
-    2. 
+    1. O sistema informa que não há nenhum boletim eletrônico enviado anteriormente.
+    2. O sistema vai para o passo 4 do fluxo básico.
 
 # UC05 - Designar Organizadores
 
