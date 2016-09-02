@@ -1,6 +1,6 @@
 # Especificação de Casos de Uso
 
-**Versão atual: 1.7**
+**Versão atual: 1.8**
 
 ## Histórico de Revisão
 
@@ -19,6 +19,8 @@
 >02 de Setembro de 2016 | 1.6 | Adição do UC06 e edição do UC03 | **Mateus de Morais**
 >
 >02 de Setembro de 2016 | 1.7 | Adição do UC07, UC08, UC09 e UC10; e edição do UC06 | **Mateus de Morais**
+>
+>02 de Setembro de 2016 | 1.8 | Adição do UC11 | **Mateus de Morais**
 
 # Índice
 
@@ -364,6 +366,36 @@ Especificado em:
     4. O usuário digita o texto a compor o documento [RN04].
     5. O sistema envia o documento para o(s) contato(s) selecionado(s).
     6. O caso de uso é encerrado.
+
+# UC11 - Buscar Documento
+
+[Clique aqui para voltar ao índice](#Índice)
+
+**Descrição sucinta:** Permite visualizar documentos enviados anteriormente.
+
+**Ator(es):** Administrador de Gabinete.
+
+**Pré-condições:** Documento enviado anteriormente.
+
+**Pós-condições:** Não há.
+
+**Regras de Negócio:**
+
+**[RN01]** - É necessário que haja algum documento enviado anteriormente.
+
+**Fluxo básico:**
+
+    1. O sistema exibe os documentos enviados anteriormente [FE01].
+    2. O usuário seleciona um documento.
+    3. O sistema exibe o documento para o usuário.
+    4. O caso de uso é encerrado.
+
+**Fluxo de exceção FE01:**
+
+Caso não haja algum documento enviado anteriormente [RN01]:
+
+    1. O sistema informa que não há nenhum documento enviado anteriormente.
+    2. O sistema vai para o passo 4 do fluxo básico.
 
 # UC12 - Gerenciar Tickets
 
