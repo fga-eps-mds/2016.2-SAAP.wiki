@@ -10,3 +10,8 @@
 |Hale Valente Silva|GPP|halevalente@gmail.com|github.com/halevalente|
 |Anna Larissa|GPP|annalarissa.mmm@gmail.com|github.com/annalari|
 |Gustavo Sabino|GPP|gustavo.sabino@hotmail.com|github.com/Rapifire| 
+
+| Nome                  | Disciplina | E-mail                     | Github              |
+|-----------------------|:----------:|----------------------------|---------------------|
+|Marcelo Cristiano| MDS|||
+|Jônnatas|GPP|jonatas_lenon@hotmail.com |@jonnatas|
