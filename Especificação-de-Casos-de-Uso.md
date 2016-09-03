@@ -1,6 +1,6 @@
 # Especificação de Casos de Uso
 
-**Versão atual: 2.2**
+**Versão atual: 2.3**
 
 ## Histórico de Revisão
 
@@ -29,6 +29,8 @@
 >03 de Setembro de 2016 | 2.1 | Editando atores, UC13 vira UC15, adição do UC13 e UC14 | **Mateus de Morais**
 >
 >03 de Setembro de 2016 | 2.2 | Adicionando escopo negativo de fluxos alternativos | **André Bedran**
+>
+>03 de Setembro de 2016 | 2.3 | Corrigindo especificação de atores dentro do escopo dos Casos de Uso | **André Bedran**
 
 # Índice
 
@@ -70,41 +72,41 @@
 
 **Fluxo básico:**
 
-O fluxo básico é iniciado quando o usuário seleciona a opção de criar um novo gabinete:
+O fluxo básico é iniciado quando o ator seleciona a opção de criar um novo gabinete:
 
-    1. O usuário seleciona a opção de criar um gabinete.
-    2. O usuário preenche as informações requisitadas pelo sistema.
+    1. O ator seleciona a opção de criar um gabinete.
+    2. O ator preenche as informações requisitadas pelo sistema.
     3. O gabinete é criado pelo sistema.
     4. O caso de uso é encerrado.
 
 **Fluxo alternativo FA01:**
 
-O fluxo alternativo FA01 é iniciado quando o usuário seleciona a opção de visualizar um gabinete:
+O fluxo alternativo FA01 é iniciado quando o ator seleciona a opção de visualizar um gabinete:
 
-    1. O usuário seleciona a opção de visualizar um gabinete [FE01].
+    1. O ator seleciona a opção de visualizar um gabinete [FE01].
     2. O sistema exibe os gabinetes existentes.
-    3. O usuário escolhe um dos gabinetes para visualizar.
+    3. O ator escolhe um dos gabinetes para visualizar.
     4. O sistema exibe as informações do gabinete selecionado.
     5. O caso de uso é encerrado.
 
 **Fluxo alternativo FA02:**
 
-O fluxo alternativo FA02 é iniciado quando o usuário seleciona a opção de editar um gabinete:
+O fluxo alternativo FA02 é iniciado quando o ator seleciona a opção de editar um gabinete:
 
-    1. O usuário seleciona a opção de editar um gabinete [FE01].
+    1. O ator seleciona a opção de editar um gabinete [FE01].
     2. O sistema exibe os gabinetes existentes.
-    3. O usuário escolhe um dos gabinetes para editar.
+    3. O ator escolhe um dos gabinetes para editar.
     4. O sistema exibe as informações do gabinete selecionado de forma editável.
-    5. O usuário realiza as alterações.
+    5. O ator realiza as alterações.
     6. O caso de uso é encerrado.
 
 **Fluxo alternativo FA03:**
 
-O fluxo alternativo FA03 é iniciado quando o usuário seleciona a opção de remover um gabinete:
+O fluxo alternativo FA03 é iniciado quando o ator seleciona a opção de remover um gabinete:
 
-    1. O usuário seleciona a opção de remover um gabinete [FE01].
+    1. O ator seleciona a opção de remover um gabinete [FE01].
     2. O sistema exibe os gabinetes existentes.
-    3. O usuário escolhe um dos gabinetes para remover.
+    3. O ator escolhe um dos gabinetes para remover.
     4. O gabinete é removido do sistema.
     5. O caso de uso é encerrado.
 
@@ -112,7 +114,7 @@ O fluxo alternativo FA03 é iniciado quando o usuário seleciona a opção de re
 
 Caso não exista nenhum gabinete cadastrado [RN01]:
 
-    1. O sistema informa ao usuário que não existe nenhum gabinete cadastrado.
+    1. O sistema informa ao ator que não existe nenhum gabinete cadastrado.
     2. O sistema vai para o último passo do fluxo alternativo que estava (somente FA01, FA02 e FA03).
 
 # UC02 - Designar Administrador de Gabinete
@@ -138,8 +140,8 @@ Caso não exista nenhum gabinete cadastrado [RN01]:
 **Fluxo básico:**
 
     1. O sistema exibe os gabinetes existentes [FE01] [FE02]
-    2. O usuário seleciona um dos gabinetes existentes.
-    3. O usuário seleciona o novo administrador.
+    2. O ator seleciona um dos gabinetes existentes.
+    3. O ator seleciona o novo administrador.
     4. O sistema define a pessoa selecionada como administrador do gabinete.
     5. O caso de uso é encerrado.
 
@@ -181,9 +183,9 @@ Caso todos os gabinetes já possuam administrador [RN02]:
 
 **Fluxo básico:**
 
-    1. O usuário digita o título do boletim eletrônico [RN01].
-    2. O usuário seleciona o(s) contato(s) que receberão o boletim eletrônico [RN02].
-    3. O usuário digita o texto do boletim eletrônico.
+    1. O ator digita o título do boletim eletrônico [RN01].
+    2. O ator seleciona o(s) contato(s) que receberão o boletim eletrônico [RN02].
+    3. O ator digita o texto do boletim eletrônico.
     4. O sistema envia o boletim eletrônico para o(s) contato(s) selecionado(s).
     5. O caso de uso é encerrado.
 
@@ -210,8 +212,8 @@ Caso todos os gabinetes já possuam administrador [RN02]:
 **Fluxo básico:**
 
     1. O sistema exibe os boletins eletrônicos enviados anteriormente [FE01].
-    2. O usuário seleciona um boletim eletrônico.
-    3. O sistema exibe o boletim eletrônico para o usuário.
+    2. O ator seleciona um boletim eletrônico.
+    3. O sistema exibe o boletim eletrônico para o ator.
     4. O caso de uso é encerrado.
 
 **Fluxo Alternativo:** Não existem fluxos alternativos para este caso de uso.
@@ -235,12 +237,12 @@ Caso não haja algum boletim eletrônico enviado anteriormente [RN01]:
 
 **Pré-condições:** Não há.
 
-**Pós-condições:** O usuário selecionado como Organizador de Agenda ou Organizador de Contatos.
+**Pós-condições:** O ator selecionado como Organizador de Agenda ou Organizador de Contatos.
 
 **Fluxo básico:**
 
-    1. O usuário seleciona o novo organizador.
-    2. O usuário seleciona a opção de Organizador de Agenda ou Organizador de Contatos.
+    1. O ator seleciona o novo organizador.
+    2. O ator seleciona a opção de Organizador de Agenda ou Organizador de Contatos.
     3. O sistema define a pessoa selecionada como Organizador de Agenda ou Organizador de Contatos.
     4. O caso de uso é encerrado.
 
@@ -260,7 +262,7 @@ Caso não haja algum boletim eletrônico enviado anteriormente [RN01]:
 
 **Pós-condições:** Documento enviado.
 
-**Regras de Negócio:** 
+**Regras de Negócio:**
 
 **[RN01]** - Um documento deve ter um tipo ([Mala Direta](#uc07---enviar-mala-direta), [Ofício](#uc08---enviar-ofício), [Carta](#uc09---enviar-carta) ou [Etiqueta](#uc10---enviar-etiqueta)).
 
@@ -289,7 +291,7 @@ Especificado em:
 
 **Pós-condições:** Mala Direta enviada.
 
-**Regras de Negócio:** 
+**Regras de Negócio:**
 
 **[RN01]** - Deve haver um título.
 
@@ -301,10 +303,10 @@ Especificado em:
 
 **Fluxo básico:**
 
-    1. O usuário especifica o título do documento [RN01].
-    2. O usuário especifica o remetente do documento [RN02].
-    2. O usuário seleciona o(s) contato(s) que receberão o documento [RN03].
-    4. O usuário digita o texto a compor o documento [RN04].
+    1. O ator especifica o título do documento [RN01].
+    2. O ator especifica o remetente do documento [RN02].
+    2. O ator seleciona o(s) contato(s) que receberão o documento [RN03].
+    4. O ator digita o texto a compor o documento [RN04].
     5. O sistema envia o documento para o(s) contato(s) selecionado(s).
     6. O caso de uso é encerrado.
 
@@ -324,7 +326,7 @@ Especificado em:
 
 **Pós-condições:** Ofício enviado.
 
-**Regras de Negócio:** 
+**Regras de Negócio:**
 
 **[RN01]** - Deve haver um título.
 
@@ -336,10 +338,10 @@ Especificado em:
 
 **Fluxo básico:**
 
-    1. O usuário especifica o título do documento [RN01].
-    2. O usuário especifica o remetente do documento [RN02].
-    2. O usuário seleciona o(s) contato(s) que receberão o documento [RN03].
-    4. O usuário digita o texto a compor o documento [RN04].
+    1. O ator especifica o título do documento [RN01].
+    2. O ator especifica o remetente do documento [RN02].
+    2. O ator seleciona o(s) contato(s) que receberão o documento [RN03].
+    4. O ator digita o texto a compor o documento [RN04].
     5. O sistema envia o documento para o(s) contato(s) selecionado(s).
     6. O caso de uso é encerrado.
 
@@ -359,7 +361,7 @@ Especificado em:
 
 **Pós-condições:** Carta enviada.
 
-**Regras de Negócio:** 
+**Regras de Negócio:**
 
 **[RN01]** - Deve haver um título.
 
@@ -371,10 +373,10 @@ Especificado em:
 
 **Fluxo básico:**
 
-    1. O usuário especifica o título do documento [RN01].
-    2. O usuário especifica o remetente do documento [RN02].
-    2. O usuário seleciona o(s) contato(s) que receberão o documento [RN03].
-    4. O usuário digita o texto a compor o documento [RN04].
+    1. O ator especifica o título do documento [RN01].
+    2. O ator especifica o remetente do documento [RN02].
+    2. O ator seleciona o(s) contato(s) que receberão o documento [RN03].
+    4. O ator digita o texto a compor o documento [RN04].
     5. O sistema envia o documento para o(s) contato(s) selecionado(s).
     6. O caso de uso é encerrado.
 
@@ -394,7 +396,7 @@ Especificado em:
 
 **Pós-condições:** Etiqueta enviada.
 
-**Regras de Negócio:** 
+**Regras de Negócio:**
 
 **[RN01]** - Deve haver um título.
 
@@ -406,10 +408,10 @@ Especificado em:
 
 **Fluxo básico:**
 
-    1. O usuário especifica o título do documento [RN01].
-    2. O usuário especifica o remetente do documento [RN02].
-    2. O usuário seleciona o(s) contato(s) que receberão o documento [RN03].
-    4. O usuário digita o texto a compor o documento [RN04].
+    1. O ator especifica o título do documento [RN01].
+    2. O ator especifica o remetente do documento [RN02].
+    2. O ator seleciona o(s) contato(s) que receberão o documento [RN03].
+    4. O ator digita o texto a compor o documento [RN04].
     5. O sistema envia o documento para o(s) contato(s) selecionado(s).
     6. O caso de uso é encerrado.
 
@@ -436,8 +438,8 @@ Especificado em:
 **Fluxo básico:**
 
     1. O sistema exibe os documentos enviados anteriormente [FE01].
-    2. O usuário seleciona um documento.
-    3. O sistema exibe o documento para o usuário.
+    2. O ator seleciona um documento.
+    3. O sistema exibe o documento para o ator.
     4. O caso de uso é encerrado.
 
 **Fluxo Alternativo:** Não existem fluxos alternativos para este caso de uso.
@@ -463,7 +465,7 @@ Caso não haja algum documento enviado anteriormente [RN01]:
 
 **Pós-condições:** Ticket respondido, quando se responde um ticket.
 
-**Regras de Negócio:** 
+**Regras de Negócio:**
 
 **[RN01]** - É necessário que haja algum ticket enviado anteriormente.
 
@@ -497,8 +499,8 @@ Especificado em:
 **Fluxo básico:**
 
     1. O sistema exibe os tickets enviados anteriormente [FE01].
-    2. O usuário seleciona um ticket.
-    3. O sistema exibe o ticket para o usuário.
+    2. O ator seleciona um ticket.
+    3. O sistema exibe o ticket para o ator.
     4. O caso de uso é encerrado.
 
 **Fluxo Alternativo:** Não existem fluxos alternativos para este caso de uso.
@@ -531,8 +533,8 @@ Caso não haja algum ticket enviado anteriormente [RN01]:
 **Fluxo básico:**
 
     1. O sistema exibe os tickets enviados anteriormente [FE01].
-    2. O usuário seleciona um ticket.
-    3. O usuário responde o ticket.
+    2. O ator seleciona um ticket.
+    3. O ator responde o ticket.
     4. O sistema registra a resposta do ticket.
     5. O caso de uso é encerrado.
 
@@ -557,14 +559,14 @@ Caso não haja algum ticket enviado anteriormente [RN01]:
 
 **Pré-condições:** Deve haver pelo menos um contato cadastrado no sistema.
 
-**Pós-condições:** O sistema deve apresentar um grupo de contatos segundo as especificações dadas pelo usuário.
+**Pós-condições:** O sistema deve apresentar um grupo de contatos segundo as especificações dadas pelo ator.
 
-**Regras de Negócio:** 
+**Regras de Negócio:**
 
 **[RN01]** - É necessário que haja algum contato cadastrado no sistema.
 **[RN02]** - O grupo de contatos deve possuir uma identificação.
 
-**Fluxo básico:** 
+**Fluxo básico:**
 
 O fluxo básico é iniciado quando o ator seleciona a opção de criar um grupo de contatos.
 
@@ -599,20 +601,20 @@ O fluxo alternativo FA03 é iniciado quando o ator escolhe a opção de deletar 
 
     1. O sistema mostra os grupos de contatos existentes no sistema.
     2. O ator escolhe os grupos que deseja deletar.
-    3. O sistema confirma que o usuário deseja deletar os grupos selecionados.
+    3. O sistema confirma que o ator deseja deletar os grupos selecionados.
     4. O sistema deleta os grupos selecionados.
     5. O sistema vai para o passo 4 do fluxo básico.
 
 **Fluxo de exceção FE01:**
 
-O fluxo de exceção é iniciado quando o usuário tenta realizar o fluxo básico sem que haja contatos previamente cadastrados no sistema [RN01].
+O fluxo de exceção é iniciado quando o ator tenta realizar o fluxo básico sem que haja contatos previamente cadastrados no sistema [RN01].
 
     1. O sistema informa que não há contatos cadastrados no sistema.
     2. O sistema vai para o passo 4 do fluxo básico.
 
 **Fluxo de exceção FE02:**
 
-O fluxo de exceção é iniciado quando o usuário tenta realizar os fluxos descritos em [FA01], [FA02] e [FA03] sem que haja grupos de contatos previamente cadastrados no sistema.
+O fluxo de exceção é iniciado quando o ator tenta realizar os fluxos descritos em [FA01], [FA02] e [FA03] sem que haja grupos de contatos previamente cadastrados no sistema.
 
     1. O sistema informa que não há grupos de contatos cadastrados no sistema.
     2. O sistema vai para o passo 4 do fluxo básico.
