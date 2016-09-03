@@ -1,6 +1,6 @@
 # Especificação de Casos de Uso
 
-**Versão atual: 2.7**
+**Versão atual: 2.8**
 
 ## Histórico de Revisão
 
@@ -38,7 +38,9 @@
 >
 >03 de Setembro de 2016 | 2.6 | Adicionando UC17 | **André Bedran**
 >
->03 de Setembro de 2016 | 2.7 | Atualizando casos de uso | **André Bedran**
+>03 de Setembro de 2016 | 2.7 | Atualizando casos de uso, remoção do UC16 e UC17 vira UC16 | **André Bedran**
+>
+>03 de Setembro de 2016 | 2.8 | Adição do UC17 e UC18 | **Mateus de Morais**
 
 # Índice
 
@@ -58,6 +60,8 @@
 14. [UC14 - Responder Ticket](#uc14---responder-ticket)
 15. [UC15 - Manter Grupo de Contatos](#uc15---manter-grupo-de-contatos)
 16. [UC16 - Manter Cidadão](#uc16---manter-cidadão)
+17. [UC17 - Manter Organizador](#uc17---manter-organizador)
+18. [UC18 - Enviar Ticket](#uc18---enviar-ticket)
 
 ***
 
@@ -672,7 +676,7 @@ O fluxo de exceção é iniciado quando o ator tenta realizar os fluxos descrito
 
 [Clique aqui para voltar ao índice](#Índice)
 
-**Descrição sucinta:** 
+**Descrição sucinta:** Permite que cidadãos sejam criados, visualizados, editados e removidos.
 
 **Ator Primário:** Cidadão.
 
@@ -736,3 +740,111 @@ Ocorre caso a **[RN02]** não seja cumprida no **[FA03]**.
 
     1. O sistema informa que o ator não possui as permissões necessárias para realizar esse tipo de ação.
     2. O sistema pula para o passo 4 do fluxo básico.
+
+# UC17 - Manter Organizador
+
+[Clique aqui para voltar ao índice](#Índice)
+
+**Descrição sucinta:** Permite que organizadores sejam criados, visualizados, editados e removidos.
+
+**Ator Primário:** Administrador de Gabinete.
+
+**Ator(es) Secundário(s):** Não existe(m).
+
+**Pré-condições:** O ator deve estar logado no sistema.
+
+**Pós-condições:** Organizador criado, editado ou removido. Ou nenhuma, para a visualização de gabinete.
+
+**Regras de Negócio:**
+
+**[RN01]** - Para que um organizador seja visualizado, editado ou removido, é necessário que se crie um organizador antes.
+
+**Fluxo básico:**
+
+O fluxo básico é iniciado quando o ator seleciona a opção de criar um novo organizador:
+
+    1. O ator seleciona a opção de criar um organizador.
+    2. O ator preenche as informações requisitadas pelo sistema, inclusive escolhendo o tipo de organizador (de Agenda ou de Contatos).
+    3. O organizador é criado pelo sistema.
+    4. O caso de uso é encerrado.
+
+**Fluxo alternativo FA01:**
+
+O fluxo alternativo FA01 é iniciado quando o ator seleciona a opção de visualizar um organizador:
+
+    1. O ator seleciona a opção de visualizar um organizador [FE01].
+    2. O sistema exibe os organizadores existentes.
+    3. O ator escolhe um dos organizadores para visualizar.
+    4. O sistema exibe as informações do organizador selecionado.
+    5. O caso de uso é encerrado.
+
+**Fluxo alternativo FA02:**
+
+O fluxo alternativo FA02 é iniciado quando o ator seleciona a opção de editar um organizador:
+
+    1. O ator seleciona a opção de editar um organizador [FE01].
+    2. O sistema exibe os organizadores existentes.
+    3. O ator escolhe um dos organizadores para editar.
+    4. O sistema exibe as informações do organizador selecionado de forma editável.
+    5. O ator realiza as alterações.
+    6. As alterações são registradas pelo sistema.
+    7. O caso de uso é encerrado.
+
+**Fluxo alternativo FA03:**
+
+O fluxo alternativo FA03 é iniciado quando o ator seleciona a opção de remover um organizador:
+
+    1. O ator seleciona a opção de remover um organizador [FE01].
+    2. O sistema exibe os organizadores existentes.
+    3. O ator escolhe um dos organizadores para remover.
+    4. O organizador é removido do sistema.
+    5. O caso de uso é encerrado.
+
+**Fluxo de exceção FE01:**
+
+Caso não exista nenhum organizador cadastrado [RN01]:
+
+    1. O sistema informa ao ator que não existe nenhum organizador cadastrado.
+    2. O sistema vai para o último passo do fluxo alternativo que estava (somente FA01, FA02 e FA03).
+
+# UC18 - Enviar Ticket
+
+[Clique aqui para voltar ao índice](#Índice)
+
+**Descrição sucinta:** Permite enviar um ticket para um dos gabinetes disponíveis.
+
+**Ator Primário:** Cidadão.
+
+**Ator(es) Secundário(s):** Não existe(m).
+
+**Pré-condições:** O ator deve estar logado no sistema.
+
+**Pós-condições:** Ticket enviado.
+
+**Regras de Negócio:**
+
+**[RN01]** - Deve existir algum gabinete.
+
+**[RN02]** - O ticket deve ter um título.
+
+**[RN03]** - O ticket deve ter corpo (não nulo).
+
+**Fluxo básico:**
+
+O fluxo básico é iniciado quando o ator seleciona a opção de enviar um novo ticket:
+
+    1. O ator seleciona a opção de enviar um novo ticket.
+    2. O ator seleciona um dos gabinetes para enviar o ticket [FE01].
+    3. O ator especifica o título do ticker [RN02].
+    4. O ator digita o texto a compor o ticket [RN03].
+    5. O sistema envia o documento para o gabinete selecionado.
+    6. O caso de uso é encerrado.
+
+**Fluxo alternativo:** Não existem fluxos alternativos para este caso de uso.
+
+**Fluxo de exceção FE01:**
+
+Caso não exista nenhum gabinete cadastrado [RN01]:
+
+    1. O sistema informa ao ator que não existe nenhum gabinete cadastrado.
+    2. O sistema vai para o último passo do fluxo alternativo que estava (somente FA01, FA02 e FA03).
