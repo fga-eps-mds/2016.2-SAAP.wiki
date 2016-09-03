@@ -61,7 +61,7 @@ O padrão arquitetural utilizado no desenvolvimento do sistema SAAP será o MVC(
 
 Na utilização do Django, framework web de alto nível escrito em Python, o padrão arquitetural MVC será respeitado, porém o nome dado ás camadas sofrem modestas alterações. A camada de Controle chama-se View, a camada de Visão chama-se Template e a camada de Modelo chama-se Model. A interação entre as camadas permanece a mesma, apesar da mudança nominal.  
 
-![MVC-Django](http://scipion.cnb.csic.es/old-docs/pub/TWiki/IntroductionDjango/DjangoGeneral.png)
+![MVC-Django](https://2.bp.blogspot.com/-Q0ERCQLUfdU/V8r7RUQLryI/AAAAAAAABaE/oaQo_TmYfW4sYHjEx2P-WCrnZNOcm_wEwCLcB/s640/DjangoGeneral.png)
 
 #Metas e Restrições de Arquitetura
 
