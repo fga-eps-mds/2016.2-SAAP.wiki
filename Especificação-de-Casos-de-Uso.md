@@ -59,9 +59,9 @@
 13. [UC13 - Buscar Tickets](#uc13---buscar-tickets)
 14. [UC14 - Responder Ticket](#uc14---responder-ticket)
 15. [UC15 - Manter Grupo de Contatos](#uc15---manter-grupo-de-contatos)
-16. [UC16 - Manter Cidadão](#uc16---manter-cidadão)
-17. [UC17 - Manter Organizador](#uc17---manter-organizador)
-18. [UC18 - Enviar Ticket](#uc18---enviar-ticket)
+16. [**UC16 - Manter Cidadão***](#uc16---manter-cidadão)
+17. [**UC17 - Manter Organizador***](#uc17---manter-organizador)
+18. [**UC18 - Enviar Ticket***](#uc18---enviar-ticket)
 
 ***
 
