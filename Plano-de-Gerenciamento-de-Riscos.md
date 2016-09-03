@@ -70,4 +70,5 @@ A matriz abaixo mostra a probabilidade de ocorrência de determinado risco
 ### Responsáveis: Hale Valente e Anna Martins 
 |Atividades Impactantes|Impacto|Ação preventiva|Probabilidade de concretização do Risco|Ação reativa|Risco*|
 |:---|:---|:---|:---|:---|:---|
-
+|Atividades requererem mais tempo que o previsto|Alto|Identificar o nível de conhecimento do grupo para estimar corretamente as atividades|Baixo|Adiar o término da atividade e redigir um relatório explicando os motivos|Médio|
+|Custo real ser 20% ou maior o Custo Estimado|Alto|Analisar as atividades propostas, custos de recursos humanos e materiais|Médio| **** |Alto| 
