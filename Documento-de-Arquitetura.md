@@ -111,16 +111,16 @@ Os atores de maior foco do sistema são o Administrador do sistema e o Administr
 ##Realizações de Casos de Uso
 
 1.**Designar administradores do gabinete**
-*O ator Administrador de sistema pode gerenciar quem é o administrador do gabinete.
+* O ator Administrador de sistema pode gerenciar quem é o administrador do gabinete.
 
 2.**Enviar mala direta**
-*O ator Administrador de gabinete, após ser aceito no sistema pelo Administrador de sistema, entrará no sistema por meio de login. Entre várias funções, pode enviar mala direta a vários contatos ao mesmo tempo.
+* O ator Administrador de gabinete, após ser aceito no sistema pelo Administrador de sistema, entrará no sistema por meio de login. Entre várias funções, pode enviar mala direta a vários contatos ao mesmo tempo.
 
 3.**Manter contatos**
-*O ator Organizador de contatos mantém os contatos, o que envolvem ações de inserir novos contatos, vazer alterações de dados cadastrais de cada um, permitir consulta e busca de cada um.
+* O ator Organizador de contatos mantém os contatos, o que envolvem ações de inserir novos contatos, vazer alterações de dados cadastrais de cada um, permitir consulta e busca de cada um.
 
 4.**Enviar tickets**
-*O ator Cidadão pode ter acesso ao gabinete cadastrado e saber de algumas atividades desenvolvidas por ele. Também pode fazer o envio de tickets e estabelecer uma interação. 
+* O ator Cidadão pode ter acesso ao gabinete cadastrado e saber de algumas atividades desenvolvidas por ele. Também pode fazer o envio de tickets e estabelecer uma interação. 
 
 #Visão Lógica
 
