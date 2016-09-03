@@ -17,18 +17,26 @@ A Estrutura Analítica de Risco (EAR) é um diagrama que considera os riscos em 
 
 ### 2.1.2 Projeto
 - Priorização - Relacionado a complexidade das atividades priorizadas tanto pela equipe quanto pelo cliente.
-- Disponibilidade - Relacionado
+- Disponibilidade - Relacionado a disponibilidade das pessoas e infraestrutura do projeto. 
 - Recursos - Relacionado aos Recursos financeiros, materiais e humanos do projeto. Tais como 
 
 ### 2.1.3 Organização 
-- Estimativa
-- Planejamento 
-- Comunicação 
+- Estimativa - Relacionada a falha de estimativa de tempo e custos das atividades.
+- Planejamento - Relacionado ao planejamento do projeto por parte dos Gerentes responsáveis.  
+- Comunicação - Relacionado a Comunicação entre os diversos Stakeholders do projeto. 
 
 ### 2.1.4 Cliente
-- Conflito de Interesses
+- Conflito de Interesses - Relacionado as expectativas 
+
+## Matriz de Probabilidade X Impacto 
+A matriz abaixo mostra a probabilidade de ocorrência de determinado risco 
 
 
+||Pouco Provavel|Provavel|Muito provavel|
+|---|---|---|---|
+|Alta|MEDIA|ALTO|ALTO|
+|Média|BAIXA|MEDIA|ALTO|
+|Baixa|BAIXA|BAIXA|MEDIA| 
 
 ## Matriz de Impacto
 
