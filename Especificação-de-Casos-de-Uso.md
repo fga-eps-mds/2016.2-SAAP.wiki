@@ -482,7 +482,7 @@ O fluxo de exceção é iniciado quando o usuário tenta realizar o fluxo básic
 
 **Fluxo de exceção FE02:**
 
-O fluxo de exceção é iniciado quando o usuário tenta realizar os fluxos descritos em FA01, FA02 e FA03 sem que haja grupos de contatos previamente cadastrados no sistema.
+O fluxo de exceção é iniciado quando o usuário tenta realizar os fluxos descritos em [FA01], [FA02] e [FA03] sem que haja grupos de contatos previamente cadastrados no sistema.
 
     1. O sistema informa que não há grupos de contatos cadastrados no sistema.
     2. O sistema vai para o passo 4 do fluxo básico.
