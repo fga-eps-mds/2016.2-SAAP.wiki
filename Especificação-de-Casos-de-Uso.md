@@ -1,6 +1,6 @@
 # Especificação de Casos de Uso
 
-**Versão atual: 1.8**
+**Versão atual: 1.9**
 
 ## Histórico de Revisão
 
@@ -21,6 +21,8 @@
 >02 de Setembro de 2016 | 1.7 | Adição do UC07, UC08, UC09 e UC10; e edição do UC06 | **Mateus de Morais**
 >
 >02 de Setembro de 2016 | 1.8 | Adição do UC11 | **Mateus de Morais**
+>
+>03 de Setembro de 2016 | 1.9 | Adição do UC12 | **Mateus de Morais**
 
 # Índice
 
@@ -401,30 +403,24 @@ Caso não haja algum documento enviado anteriormente [RN01]:
 
 [Clique aqui para voltar ao índice](#Índice)
 
-**Descrição sucinta:** 
+**Descrição sucinta:** Este caso de uso é extendido por outros dois casos de uso, e permite gerenciar tickets ([Buscar Tickets](#uc13---buscar-tickets) e [Responder Ticket](#uc14---responder-ticket)).
 
-**Ator(es):** 
+**Ator(es):** Administrador de Gabinete.
 
-**Pré-condições:** 
+**Pré-condições:** Ticket enviado anteriormente.
 
-**Pós-condições:** 
+**Pós-condições:** Ticket respondido, quando se responde um ticket.
 
 **Regras de Negócio:** 
 
+**[RN01]** - É necessário que haja algum ticket enviado anteriormente.
+
 **Fluxo básico:**
 
-    1. 
-    2. 
+Especificado em:
 
-**Fluxo alternativo:**
-
-    1. 
-    2. 
-
-**Fluxo de exceção:**
-
-    1. 
-    2. 
+1. [UC13 - Buscar Tickets](#uc13---buscar-tickets)
+2. [UC14 - Responder Ticket](#uc14---responder-ticket)
 
 # UC13 - Buscar Tickets
 
