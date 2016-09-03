@@ -30,5 +30,4 @@ A EAP do projeto pode ser encontrada no link:
 * [EAP](https://github.com/fga-gpp-mds/2016.2-Time09/wiki/EAP)
 
 # 4. Validação de escopo
-
-# 5. Controle de Escopo
+Segundo a política do repositório, a cada vez que a equipe de desenvolvimento solicitar um _Pull Request_, ocorrerá uma validação de escopo. Caso a funcionalidade desenvolvida atenda às validações da equipe de gerenciamento e do dono do produto, as mudanças serão incorporadas ao projeto.
