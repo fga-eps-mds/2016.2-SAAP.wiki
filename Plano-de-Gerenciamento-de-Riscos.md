@@ -10,15 +10,15 @@ A Estrutura Analítica de Risco (EAR) é um diagrama que considera os riscos em 
 ## 2.1 Descrição dos Itens da Estrutura analítica de Risco
 
 ### 2.1.1 Técnico
-- Qualidade
-- Desempenho
-- Requisitos
-- Tecnologia
+- Qualidade - Riscos relacionados a qualidade do projeto como Manutenibilidade.
+- Desempenho - Relacionado a desempenho do produto em geral. 
+- Requisitos - Relacionado aos requisitos levantados. Ex: Mutabilidade, rastreabilidade.
+- Tecnologia - Relacionados as ferramentas e frameworks utilizados .
 
 ### 2.1.2 Projeto
-- Priorização 
-- Disponibilidade 
-- Recursos 
+- Priorização - Relacionado a complexidade das atividades priorizadas tanto pela equipe quanto pelo cliente.
+- Disponibilidade - Relacionado
+- Recursos - Relacionado aos Recursos financeiros, materiais e humanos do projeto. Tais como 
 
 ### 2.1.3 Organização 
 - Estimativa
@@ -38,8 +38,8 @@ A Estrutura Analítica de Risco (EAR) é um diagrama que considera os riscos em 
 |Atraso na entrega de funcionalidades|Alto|Medir o nível de satisfação da equipe ao longo do tempo, instituir desafios baseados em competições, incentivo ao grupo de desenvolvimento por meio de gratificações|3|Médio|Alto|
 |Mudanças em requisitos Funcionais e não-Funcionais|Alto|Reuniões frequentes com o cliente para validação e verificação dos requisitos elicitados.|3|Médio|Alto|
 
-## Definição dos riscos 
+## Respostas aos riscos 
 
-| Risco |
-| --- |
-| |
+| Risco | Respostas |
+| --- | --- |
+| | |
