@@ -31,6 +31,7 @@
     * [[Políticas de Branchs]]
         * **Configurar Ambiente**
         * [[Configurar Ambiente]]
+        * [[Troubleshoot/Problemas de pasta compartilhada (Vagrant)]]
         * [[Configurar Ambiente Virtualenv]]
 * **Planilhas de acompanhamento**
     * [[Horas de Trabalho]]
