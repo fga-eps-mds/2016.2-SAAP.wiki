@@ -58,7 +58,10 @@ A matriz abaixo mostra a probabilidade de ocorrência de determinado risco
 ### Responsáveis: Lucas Severo 
 |Atividades Impactantes|Impacto|Ação preventiva|Probabilidade de concretização do Risco|Ação reativa|Risco*|
 |:---|:---|:---|:---|:---|:---|
-|Priorização de Casos de uso/Features 
+|Priorização de Casos de uso/Features muito complexas|Alto|Conversar com os Stakeholders para negociação de prazos relativos a implementação|Média|Implementar o caso de uso|Alta|
+|Não haver imóveis disponíveis para realizar as reuniões semanais|Alto|Planejar reuniões e definir outros locais de reunião|Baixa|Realizar a reunião via Internet|Média|
+|Membro do grupo se ausentar por desmotivação|Alto|Incentivar os membros oferecendo-os ambiente agradável|Média|Promover o contato e maior integração com o grupo|Alta|
+
 
 
 
