@@ -1,6 +1,6 @@
 # Especificação de Casos de Uso
 
-**Versão atual: 2.3**
+**Versão atual: 2.5**
 
 ## Histórico de Revisão
 
@@ -33,11 +33,13 @@
 >03 de Setembro de 2016 | 2.3 | Corrigindo especificação de atores dentro do escopo dos Casos de Uso | **André Bedran**
 >
 >03 de Setembro de 2016 | 2.4 | Adicionando UC16 | **André Bedran**
+>
+>03 de Setembro de 2016 | 2.5 | Edição do UC02 | **Mateus de Morais**
 
 # Índice
 
 1. [UC01 - Manter Gabinete](#uc01---manter-gabinete)
-2. [UC02 - Designar Administrador de Gabinete](#uc02---designar-administrador-de-gabinete)
+2. [UC02 - Manter Administrador de Gabinete](#uc02---manter-administrador-de-gabinete)
 3. [UC03 - Enviar Boletim Eletrônico](#uc03---enviar-boletim-eletrônico)
 4. [UC04 - Buscar Boletim Eletrônico](#uc04---buscar-boletim-eletrônico)
 5. [UC05 - Designar Organizadores](#uc05---designar-organizadores)
@@ -120,19 +122,85 @@ Caso não exista nenhum gabinete cadastrado [RN01]:
     1. O sistema informa ao ator que não existe nenhum gabinete cadastrado.
     2. O sistema vai para o último passo do fluxo alternativo que estava (somente FA01, FA02 e FA03).
 
-# UC02 - Designar Administrador de Gabinete
+# UC02 - Manter Gabinete
 
 [Clique aqui para voltar ao índice](#Índice)
 
-**Descrição sucinta:** Permite que sejam designados Administradores de Gabinete.
+**Descrição sucinta:** Permite que gabinetes sejam criados, visualizados, editados e removidos.
 
 **Ator Primário:** Administrador do Sistema.
 
 **Ator(es) Secundário(s):** Não existe(m).
 
-**Pré-condições:** Existência de um gabinete sem administrador.
+**Pré-condições:** Não existem.
 
-**Pós-condições:** O gabinete selecionado com o administrador selecionado.
+**Pós-condições:** Gabinete criado, editado ou removido. Ou nenhuma, para a visualização de gabinete.
+
+**Regras de Negócio:**
+
+**[RN01]** - Para que um gabinete seja visualizado, editado ou removido, é necessário que se crie um gabinete antes.
+
+**Fluxo básico:**
+
+O fluxo básico é iniciado quando o ator seleciona a opção de criar um novo gabinete:
+
+    1. O ator seleciona a opção de criar um gabinete.
+    2. O ator preenche as informações requisitadas pelo sistema.
+    3. O gabinete é criado pelo sistema.
+    4. O caso de uso é encerrado.
+
+**Fluxo alternativo FA01:**
+
+O fluxo alternativo FA01 é iniciado quando o ator seleciona a opção de visualizar um gabinete:
+
+    1. O ator seleciona a opção de visualizar um gabinete [FE01].
+    2. O sistema exibe os gabinetes existentes.
+    3. O ator escolhe um dos gabinetes para visualizar.
+    4. O sistema exibe as informações do gabinete selecionado.
+    5. O caso de uso é encerrado.
+
+**Fluxo alternativo FA02:**
+
+O fluxo alternativo FA02 é iniciado quando o ator seleciona a opção de editar um gabinete:
+
+    1. O ator seleciona a opção de editar um gabinete [FE01].
+    2. O sistema exibe os gabinetes existentes.
+    3. O ator escolhe um dos gabinetes para editar.
+    4. O sistema exibe as informações do gabinete selecionado de forma editável.
+    5. O ator realiza as alterações.
+    6. As alterações são registradas pelo sistema.
+    7. O caso de uso é encerrado.
+
+**Fluxo alternativo FA03:**
+
+O fluxo alternativo FA03 é iniciado quando o ator seleciona a opção de remover um gabinete:
+
+    1. O ator seleciona a opção de remover um gabinete [FE01].
+    2. O sistema exibe os gabinetes existentes.
+    3. O ator escolhe um dos gabinetes para remover.
+    4. O gabinete é removido do sistema.
+    5. O caso de uso é encerrado.
+
+**Fluxo de exceção FE01:**
+
+Caso não exista nenhum gabinete cadastrado [RN01]:
+
+    1. O sistema informa ao ator que não existe nenhum gabinete cadastrado.
+    2. O sistema vai para o último passo do fluxo alternativo que estava (somente FA01, FA02 e FA03).
+
+# UC02 - Manter Administrador de Gabinete
+
+[Clique aqui para voltar ao índice](#Índice)
+
+**Descrição sucinta:** Permite que administradores de gabinete sejam criados, visualizados, editados e removidos.
+
+**Ator Primário:** Administrador do Sistema.
+
+**Ator(es) Secundário(s):** Não existe(m).
+
+**Pré-condições:** Não existem.
+
+**Pós-condições:** Administrador de gabinete criado, editado ou removido. Ou nenhuma, para a visualização do administrador de gabinete.
 
 **Regras de Negócio:**
 
@@ -140,15 +208,48 @@ Caso não exista nenhum gabinete cadastrado [RN01]:
 
 **[RN02]** - Somente pode existir um administrador por gabinete.
 
+**[RN03]** - Para que um administrador de gabinete seja visualizado, editado ou removido, é necessário que se crie um administrador de gabinete antes.
+
 **Fluxo básico:**
 
-    1. O sistema exibe os gabinetes existentes [FE01] [FE02]
-    2. O ator seleciona um dos gabinetes existentes.
-    3. O ator seleciona o novo administrador.
-    4. O sistema define a pessoa selecionada como administrador do gabinete.
+O fluxo básico é iniciado quando o ator seleciona a opção de criar um novo administrador de gabinete:
+
+    1. O ator seleciona a opção de criar um administrador de gabinete [FE01] [FE02].
+    2. O ator preenche as informações requisitadas pelo sistema.
+    3. O administrador de gabinete é criado pelo sistema.
+    4. O caso de uso é encerrado.
+
+**Fluxo alternativo FA01:**
+
+O fluxo alternativo FA01 é iniciado quando o ator seleciona a opção de visualizar um administrador de gabinete:
+
+    1. O ator seleciona a opção de visualizar um administrador de gabinete [FE03].
+    2. O sistema exibe os administradores de gabinetes existentes.
+    3. O ator escolhe um dos administradores de gabinete para visualizar.
+    4. O sistema exibe as informações do administrador de gabinete selecionado.
     5. O caso de uso é encerrado.
 
-**Fluxo Alternativo:** Não existem fluxos alternativos para este caso de uso.
+**Fluxo alternativo FA02:**
+
+O fluxo alternativo FA02 é iniciado quando o ator seleciona a opção de editar um administrador de gabinete:
+
+    1. O ator seleciona a opção de editar um administrador de gabinete [FE03].
+    2. O sistema exibe os administradores de gabinete existentes.
+    3. O ator escolhe um dos administradores de gabinete para editar.
+    4. O sistema exibe as informações do administrador de gabinete selecionado de forma editável.
+    5. O ator realiza as alterações.
+    6. As alterações são registradas pelo sistema.
+    7. O caso de uso é encerrado.
+
+**Fluxo alternativo FA03:**
+
+O fluxo alternativo FA03 é iniciado quando o ator seleciona a opção de remover um administrador de gabinete:
+
+    1. O ator seleciona a opção de remover um administrador de gabinete [FE03].
+    2. O sistema exibe os administradores de gabinete existentes.
+    3. O ator escolhe um dos administradores de gabinete para remover.
+    4. O administrador de gabinete é removido do sistema.
+    5. O caso de uso é encerrado.
 
 **Fluxo de exceção FE01:**
 
@@ -163,6 +264,13 @@ Caso todos os gabinetes já possuam administrador [RN02]:
 
     1. O sistema informa que todos os gabinetes já possuem administrador.
     2. O sistema vai para o passo 4 do fluxo básico.
+
+**Fluxo de exceção FE03:**
+
+Caso não exista nenhum administrador de gabinete cadastrado [RN03]:
+
+    1. O sistema informa ao ator que não existe nenhum administrador de gabinete cadastrado.
+    2. O sistema vai para o último passo do fluxo alternativo que estava (somente FA01, FA02 e FA03).
 
 # UC03 - Enviar Boletim Eletrônico
 
