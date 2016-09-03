@@ -1,7 +1,7 @@
-![Cronograma](https://docs.google.com/uc?authuser=0&id=0B0uzJNhWz_wtVkdxSS1vTGtTZTg&export=download)
+![Cronograma](https://docs.google.com/uc?authuser=0&id=0B0uzJNhWz_wtRmdGMzllSVM2VUU&export=download)
 
-[Jpg](https://drive.google.com/open?id=0B0uzJNhWz_wtVkdxSS1vTGtTZTg)
+[Jpg](https://drive.google.com/file/d/0B0uzJNhWz_wtRmdGMzllSVM2VUU/view)
 
-[//]: # ([PDF](https://drive.google.com/open?id=0B0uzJNhWz_wtb0F0VUZJZUJWVHM))
+[//]: # ([PDF](here))
 
-[ganttproject](https://drive.google.com/open?id=0B0uzJNhWz_wtd0prVk5fNWhmckE)
+[ganttproject](https://drive.google.com/file/d/0B0uzJNhWz_wtZ0h4Mm8xUHpQbzg/view)
