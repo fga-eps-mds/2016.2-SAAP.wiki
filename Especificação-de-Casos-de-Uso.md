@@ -1,6 +1,6 @@
 # Especificação de Casos de Uso
 
-**Versão atual: 1.9**
+**Versão atual: 2.1**
 
 ## Histórico de Revisão
 
@@ -25,6 +25,8 @@
 >03 de Setembro de 2016 | 1.9 | Adição do UC12 | **Mateus de Morais**
 >
 >03 de Setembro de 2016 | 2.0 | Adicionando UC13 | **André Bedran**
+>
+>03 de Setembro de 2016 | 2.1 | Editando atores, UC13 vira UC15, adição do UC13 e UC14 | **Mateus de Morais**
 
 # Índice
 
@@ -40,7 +42,9 @@
 10. [UC10 - Enviar Etiqueta](#uc10---enviar-etiqueta)
 11. [UC11 - Buscar Documento](#uc11---buscar-documento)
 12. [UC12 - Gerenciar Tickets](#uc12---gerenciar-tickets)
-13. [UC13 - Manter Grupo de Contatos](#uc13---manter-grupo-de-contatos)
+13. [UC13 - Buscar Tickets](#uc13---buscar-tickets)
+14. [UC14 - Responder Ticket](#uc14---responder-ticket)
+15. [UC15 - Manter Grupo de Contatos](#uc15---manter-grupo-de-contatos)
 
 ***
 
@@ -50,9 +54,11 @@
 
 **Descrição sucinta:** Permite que gabinetes sejam criados, visualizados, editados e removidos.
 
-**Ator(es):** Administrador do Sistema.
+**Ator Primário:** Administrador do Sistema.
 
-**Pré-condições:** Para a criação de novos gabinetes não há pré-condições, porém para que um gabinete seja visualizado, editado ou removido, é necessário que se crie um gabinete antes.
+**Ator(es) Secundário(s):** Não existe(m).
+
+**Pré-condições:** Não existem.
 
 **Pós-condições:** Gabinete criado, editado ou removido. Ou nenhuma, para a visualização de gabinete.
 
@@ -60,13 +66,18 @@
 
 **[RN01]** - Para que um gabinete seja visualizado, editado ou removido, é necessário que se crie um gabinete antes.
 
-**Fluxo básico FB01:**
+**Fluxo básico:**
+
+O fluxo básico é iniciado quando o usuário seleciona a opção de criar um novo gabinete:
 
     1. O usuário seleciona a opção de criar um gabinete.
     2. O usuário preenche as informações requisitadas pelo sistema.
-    3. O caso de uso é encerrado.
+    3. O gabinete é criado pelo sistema.
+    4. O caso de uso é encerrado.
 
-**Fluxo básico FB02:**
+**Fluxo alternativo FA01:**
+
+O fluxo alternativo FA01 é iniciado quando o usuário seleciona a opção de visualizar um gabinete:
 
     1. O usuário seleciona a opção de visualizar um gabinete [FE01].
     2. O sistema exibe os gabinetes existentes.
@@ -74,16 +85,20 @@
     4. O sistema exibe as informações do gabinete selecionado.
     5. O caso de uso é encerrado.
 
-**Fluxo básico FB03:**
+**Fluxo alternativo FA02:**
+
+O fluxo alternativo FA02 é iniciado quando o usuário seleciona a opção de editar um gabinete:
 
     1. O usuário seleciona a opção de editar um gabinete [FE01].
     2. O sistema exibe os gabinetes existentes.
     3. O usuário escolhe um dos gabinetes para editar.
     4. O sistema exibe as informações do gabinete selecionado de forma editável.
     5. O usuário realiza as alterações.
-    5. O caso de uso é encerrado.
+    6. O caso de uso é encerrado.
 
-**Fluxo básico FB04:**
+**Fluxo alternativo FA03:**
+
+O fluxo alternativo FA03 é iniciado quando o usuário seleciona a opção de remover um gabinete:
 
     1. O usuário seleciona a opção de remover um gabinete [FE01].
     2. O sistema exibe os gabinetes existentes.
@@ -96,7 +111,7 @@
 Caso não exista nenhum gabinete cadastrado [RN01]:
 
     1. O sistema informa ao usuário que não existe nenhum gabinete cadastrado.
-    2. O sistema vai para o último passo do Fluxo Básico que estava (somente FB02, FB03 e FB04).
+    2. O sistema vai para o último passo do fluxo alternativo que estava (somente FA01, FA02 e FA03).
 
 # UC02 - Designar Administrador de Gabinete
 
@@ -104,7 +119,9 @@ Caso não exista nenhum gabinete cadastrado [RN01]:
 
 **Descrição sucinta:** Permite que sejam designados Administradores de Gabinete.
 
-**Ator(es):** Administrador do Sistema.
+**Ator Primário:** Administrador do Sistema.
+
+**Ator(es) Secundário(s):** Não existe(m).
 
 **Pré-condições:** Existência de um gabinete sem administrador.
 
@@ -144,7 +161,9 @@ Caso todos os gabinetes já possuam administrador [RN02]:
 
 **Descrição sucinta:** Permite enviar boletins eletrônicos para os contatos cadastrados nos contatos.
 
-**Ator(es):** Administrador de Gabinete.
+**Ator Primário:** Administrador do Sistema.
+
+**Ator(es) Secundário(s):** Não existe(m).
 
 **Pré-condições:** Ter contato(s) cadastrados.
 
@@ -170,7 +189,9 @@ Caso todos os gabinetes já possuam administrador [RN02]:
 
 **Descrição sucinta:** Permite visualizar boletins eletrônicos enviados anteriormente.
 
-**Ator(es):** Administrador de Gabinete.
+**Ator Primário:** Administrador de Gabinete.
+
+**Ator(es) Secundário(s):** Não existe(m).
 
 **Pré-condições:** Boletim eletrônico enviado anteriormente.
 
@@ -200,7 +221,9 @@ Caso não haja algum boletim eletrônico enviado anteriormente [RN01]:
 
 **Descrição sucinta:** Permite que sejam designados Organizadores (de Agenda e de Contatos).
 
-**Ator(es):** Administrador de Gabinete.
+**Ator Primário:** Administrador de Gabinete.
+
+**Ator(es) Secundário(s):** Não existe(m).
 
 **Pré-condições:** Não há.
 
@@ -219,7 +242,9 @@ Caso não haja algum boletim eletrônico enviado anteriormente [RN01]:
 
 **Descrição sucinta:** Este caso de uso é extendido por outros quatro casos de uso, e permite enviar documentos ([Mala Direta](#uc07---enviar-mala-direta), [Ofício](#uc08---enviar-ofício), [Carta](#uc09---enviar-carta) e [Etiqueta](#uc10---enviar-etiqueta)) para os contatos cadastrados nos contatos.
 
-**Ator(es):** Administrador de Gabinete.
+**Ator Primário:** Administrador de Gabinete.
+
+**Ator(es) Secundário(s):** Não existe(m).
 
 **Pré-condições:** Ter contato(s) cadastrados.
 
@@ -244,7 +269,9 @@ Especificado em:
 
 **Descrição sucinta:** Permite enviar uma Mala Direta para os contatos cadastrados nos contatos.
 
-**Ator(es):** Administrador de Gabinete.
+**Ator Primário:** Administrador de Gabinete.
+
+**Ator(es) Secundário(s):** Não existe(m).
 
 **Pré-condições:** Ter contato(s) cadastrados.
 
@@ -275,7 +302,9 @@ Especificado em:
 
 **Descrição sucinta:** Permite enviar um Ofício para os contatos cadastrados nos contatos.
 
-**Ator(es):** Administrador de Gabinete.
+**Ator Primário:** Administrador de Gabinete.
+
+**Ator(es) Secundário(s):** Não existe(m).
 
 **Pré-condições:** Ter contato(s) cadastrados.
 
@@ -306,7 +335,9 @@ Especificado em:
 
 **Descrição sucinta:** Permite enviar uma Carta para os contatos cadastrados nos contatos.
 
-**Ator(es):** Administrador de Gabinete.
+**Ator Primário:** Administrador de Gabinete.
+
+**Ator(es) Secundário(s):** Não existe(m).
 
 **Pré-condições:** Ter contato(s) cadastrados.
 
@@ -337,7 +368,9 @@ Especificado em:
 
 **Descrição sucinta:** Permite enviar uma Etiqueta para os contatos cadastrados nos contatos.
 
-**Ator(es):** Administrador de Gabinete.
+**Ator Primário:** Administrador de Gabinete.
+
+**Ator(es) Secundário(s):** Não existe(m).
 
 **Pré-condições:** Ter contato(s) cadastrados.
 
@@ -368,7 +401,9 @@ Especificado em:
 
 **Descrição sucinta:** Permite visualizar documentos enviados anteriormente.
 
-**Ator(es):** Administrador de Gabinete.
+**Ator Primário:** Administrador de Gabinete.
+
+**Ator(es) Secundário(s):** Não existe(m).
 
 **Pré-condições:** Documento enviado anteriormente.
 
@@ -398,7 +433,9 @@ Caso não haja algum documento enviado anteriormente [RN01]:
 
 **Descrição sucinta:** Este caso de uso é extendido por outros dois casos de uso, e permite gerenciar tickets ([Buscar Tickets](#uc13---buscar-tickets) e [Responder Ticket](#uc14---responder-ticket)).
 
-**Ator(es):** Administrador de Gabinete.
+**Ator Primário:** Administrador de Gabinete.
+
+**Ator(es) Secundário(s):** Não existe(m).
 
 **Pré-condições:** Ticket enviado anteriormente.
 
@@ -415,7 +452,72 @@ Especificado em:
 1. [UC13 - Buscar Tickets](#uc13---buscar-tickets)
 2. [UC14 - Responder Ticket](#uc14---responder-ticket)
 
-# UC13 - Manter Grupo de Contatos
+# UC13 - Buscar Tickets
+
+[Clique aqui para voltar ao índice](#Índice)
+
+**Descrição sucinta:** Permite visualizar tickets enviados anteriormente.
+
+**Ator Primário:** Administrador de Gabinete.
+
+**Ator(es) Secundário(s):** Não existe(m).
+
+**Pré-condições:** Ticket enviado anteriormente.
+
+**Pós-condições:** Não existe.
+
+**Regras de Negócio:**
+
+**[RN01]** - É necessário que haja algum ticket enviado anteriormente.
+
+**Fluxo básico:**
+
+    1. O sistema exibe os tickets enviados anteriormente [FE01].
+    2. O usuário seleciona um ticket.
+    3. O sistema exibe o ticket para o usuário.
+    4. O caso de uso é encerrado.
+
+**Fluxo de exceção FE01:**
+
+Caso não haja algum ticket enviado anteriormente [RN01]:
+
+    1. O sistema informa que não há nenhum ticket enviado anteriormente.
+    2. O sistema vai para o passo 4 do fluxo básico.
+
+# UC14 - Responder Ticket
+
+[Clique aqui para voltar ao índice](#Índice)
+
+**Descrição sucinta:** Permite responder um ticket enviado anteriormente.
+
+**Ator Primário:** Administrador de Gabinete.
+
+**Ator(es) Secundário(s):** Não existe(m).
+
+**Pré-condições:** Ticket enviado anteriormente.
+
+**Pós-condições:** Ticket respondido.
+
+**Regras de Negócio:**
+
+**[RN01]** - É necessário que haja algum ticket enviado anteriormente.
+
+**Fluxo básico:**
+
+    1. O sistema exibe os tickets enviados anteriormente [FE01].
+    2. O usuário seleciona um ticket.
+    3. O usuário responde o ticket.
+    4. O sistema registra a resposta do ticket.
+    5. O caso de uso é encerrado.
+
+**Fluxo de exceção FE01:**
+
+Caso não haja algum ticket enviado anteriormente [RN01]:
+
+    1. O sistema informa que não há nenhum ticket enviado anteriormente.
+    2. O sistema vai para o passo 5 do fluxo básico.
+
+# UC15 - Manter Grupo de Contatos
 
 [Clique aqui para voltar ao índice](#Índice)
 
