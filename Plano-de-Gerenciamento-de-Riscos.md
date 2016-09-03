@@ -28,7 +28,7 @@ A Estrutura Analítica de Risco (EAR) é um diagrama que considera os riscos em 
 ### 2.1.4 Cliente
 - Conflito de Interesses - Relacionado as expectativas 
 
-## Matriz de Probabilidade X Impacto 
+## 3. Matriz de Probabilidade X Impacto 
 A matriz abaixo mostra a probabilidade de ocorrência de determinado risco 
 
 
@@ -38,16 +38,33 @@ A matriz abaixo mostra a probabilidade de ocorrência de determinado risco
 |Média|BAIXA|MEDIA|ALTO|
 |Baixa|BAIXA|BAIXA|MEDIA| 
 
-## Matriz de Impacto
+## 4. Matrizes de Impacto.
 
-|Atividades Impactantes|Impacto| Controle | Eficácia do Controle 1-5 | Probabilidade de concretização do Risco 1-3 | Risco* |
+### 4.1 Matriz de impacto de risco Técnico
+
+### Responsáveis: Gustavo Sabino e Lucas Severo 
+
+|Atividades Impactantes|Impacto|Ação preventiva|Probabilidade de concretização do Risco|Ação reativa|Risco*|
 |:---|:---|:---|:---|:---|:---|
-|Pouco entendimento da linguagem de programação utilizada por 1 ou 2 membros do grupo de desenvolvedores|Médio| Realizar Treinamento utilizando cursos online, workshops e instituir desafios baseados em competições|3|Médio|Médio|
-|Atraso na entrega de funcionalidades|Alto|Medir o nível de satisfação da equipe ao longo do tempo, instituir desafios baseados em competições, incentivo ao grupo de desenvolvimento por meio de gratificações|3|Médio|Alto|
-|Mudanças em requisitos Funcionais e não-Funcionais|Alto|Reuniões frequentes com o cliente para validação e verificação dos requisitos elicitados.|3|Médio|Alto|
+|Pouco entendimento da linguagem de programação utilizada por 1 ou 2 membros do grupo de desenvolvedores|Médio| Realizar Treinamento utilizando cursos online, workshops e instituir desafios baseados em competições|Médio|Realizar Workshops com foco no desenvolvimento das pendências do projeto |Médio|
+|O plano de qualidade não ser seguido|Médio|Dinâmicas competitivas|Médio|Incentivar o grupo a atingir as metas cumpridas|Médio|
+|Atraso na entrega de funcionalidades|Alto|Medir o nível de satisfação da equipe ao longo do tempo, instituir desafios baseados em competições, incentivo ao grupo de desenvolvimento por meio de gratificações|Médio|Realizar treinamento adicional nos pontos de menor desempenho|Alto|
+|A rastreabilidade dos requisitos não estar correta|Alto|Realizar inspeções de documentos para garantir a rastreabilidade vertical e horizontal correta|Baixa|Reescrever os documentos que não obtiverem resultados esperados após a verificação|Média|
 
-## Respostas aos riscos 
 
-| Risco | Respostas |
-| --- | --- |
-| | |
+
+### 4.2 Matriz de impacto de riscos de Projeto
+
+### Responsáveis: Lucas Severo 
+|Atividades Impactantes|Impacto|Ação preventiva|Probabilidade de concretização do Risco|Ação reativa|Risco*|
+|:---|:---|:---|:---|:---|:---|
+|Priorização de Casos de uso/Features 
+
+
+
+### 4.2 Matriz de impacto de riscos Organizacionais 
+
+### Responsáveis: Hale Valente e Anna Martins 
+|Atividades Impactantes|Impacto|Ação preventiva|Probabilidade de concretização do Risco|Ação reativa|Risco*|
+|:---|:---|:---|:---|:---|:---|
+
