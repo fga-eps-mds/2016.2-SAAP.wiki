@@ -13,3 +13,19 @@ Os processos seguidos pela equipe de gerenciamento para controle de aquisições
 * **Encerrar as Aquisições:** finalização cada uma das aquisições do projeto.
 
 # 3. Gerenciamento de Aquisições
+As aquisições a serem definidas e executadas pela equipe serão registradas em tabela, para que a precificação total e cada um dos elementos seja acrescida ao plano de custos.
+
+| Item | Finalidade | Preço | Quantidade | Total |
+|------|------------|-------|------------|-------|
+| Assinatura _DigitalOcean_ |  Serviço de hospedagem necessário para simulação do ambiente virtual | USD20,00/mês | 2 | USD40,00 |
+| Notebook Lenovo | Principal ferramenta de desenvolvimento e gerenciamento | R$1.400,00 | 1  | R$ 1.400,00 |
+| Notebook Lenovo | Principal ferramenta de desenvolvimento e gerenciamento | R$2.000,00 | 1  | R$ 2.000,00 |
+| Notebook Dell | Principal ferramenta de desenvolvimento e gerenciamento | R$1.500,00 | 2  | R$ 3.000,00 |
+| Notebook Samsung | Principal ferramenta de desenvolvimento e gerenciamento | R$2.000,00 | 1  | R$ 2.000,00 |
+| Notebook Asus | Principal ferramenta de desenvolvimento e gerenciamento | R$2.000,00 | 1  | R$ 2.000,00 |
+| Notebook Avell | Principal ferramenta de desenvolvimento e gerenciamento | R$4.000,00 | 1  | R$ 4.000,00 |
+| MacBook Pro | Principal ferramenta de desenvolvimento e gerenciamento | R$16.500,00 | 1  | R$ 16.500,00 |
+| MacBook Pro | Principal ferramenta de desenvolvimento e gerenciamento | R$13.000,00 | 1  | R$ 13.000,00 |
+| Post-it | Produção do Kanban na metodologia ágil | À definir | À definir  | À definir |
+| Cartolina | Produção do Kanban na metodologia ágil | À definir | À definir  | À definir |
+| Canetinha | Produção do Kanban na metodologia ágil | À definir | À definir | À definir |
