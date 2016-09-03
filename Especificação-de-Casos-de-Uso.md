@@ -31,6 +31,8 @@
 >03 de Setembro de 2016 | 2.2 | Adicionando escopo negativo de fluxos alternativos | **André Bedran**
 >
 >03 de Setembro de 2016 | 2.3 | Corrigindo especificação de atores dentro do escopo dos Casos de Uso | **André Bedran**
+>
+>03 de Setembro de 2016 | 2.4 | Adicionando UC16 | **André Bedran**
 
 # Índice
 
@@ -49,6 +51,7 @@
 13. [UC13 - Buscar Tickets](#uc13---buscar-tickets)
 14. [UC14 - Responder Ticket](#uc14---responder-ticket)
 15. [UC15 - Manter Grupo de Contatos](#uc15---manter-grupo-de-contatos)
+16. [UC16 - Fazer Login](#uc16---fazer-login)
 
 ***
 
@@ -618,3 +621,45 @@ O fluxo de exceção é iniciado quando o ator tenta realizar os fluxos descrito
 
     1. O sistema informa que não há grupos de contatos cadastrados no sistema.
     2. O sistema vai para o passo 4 do fluxo básico.
+
+# UC16 - Fazer Login
+
+[Clique aqui para voltar ao índice](#Índice)
+
+**Descrição sucinta:** Permite que um usuário cadastrado no sistema faça login.
+
+**Ator Primário:** Administrador do Sistema.
+
+**Ator(es) Secundário(s):** Administrador de gabinete, Organizador de Agenda, Organizador de Contatos, Cidadão.
+
+**Pré-condições:** O ator deve estar cadastrado no sistema com a permissão correspondente.
+
+**Pós-condições:** Ator logado no sistema com permissões correspondentes ao seu tipo de cadastro.
+
+**Regras de Negócio:**
+
+**[RN01]** - Para que o ator faça login, é necessário que o mesmo tenha uma conta cadastrada no sistema.
+**[RN02]** - Para que o ator faça login, é necessário que o mesmo informe as credenciais corretas ao sistema.
+
+**Fluxo básico:**
+
+O fluxo básico é iniciado quando o ator seleciona a opção de fazer login:
+
+    1. O ator preenche suas credenciais de login.
+    2. O sistema valida as credenciais e efetua o login do ator.
+    3. A página inicial do sistema correspondente às permissões do ator é mostrada.
+    4. O caso de uso é encerrado.
+
+**Fluxo de exceção FE01:**
+
+Caso o ator não esteja cadastrado no sistema [RN01]:
+
+    1. O sistema informa ao ator que este não está cadastrado.
+    2. O sistema vai para o primeiro passo do fluxo básico.
+
+**Fluxo de exceção FE02:**
+
+Caso o ator entre com a credencial incorreta [RN01]:
+
+    1. O sistema informa ao ator que este informou a credencial incorreta.
+    2. O sistema vai para o primeiro passo do fluxo básico e preenche o campo de identificação com a informação dada pelo ator.
