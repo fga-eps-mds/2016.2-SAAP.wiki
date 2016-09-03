@@ -1,6 +1,6 @@
 # Especificação de Casos de Uso
 
-**Versão atual: 2.6**
+**Versão atual: 2.7**
 
 ## Histórico de Revisão
 
@@ -37,6 +37,8 @@
 >03 de Setembro de 2016 | 2.5 | Edição do UC02 | **Mateus de Morais**
 >
 >03 de Setembro de 2016 | 2.6 | Adicionando UC17 | **André Bedran**
+>
+>03 de Setembro de 2016 | 2.7 | Atualizando casos de uso | **André Bedran**
 
 # Índice
 
@@ -55,8 +57,7 @@
 13. [UC13 - Buscar Tickets](#uc13---buscar-tickets)
 14. [UC14 - Responder Ticket](#uc14---responder-ticket)
 15. [UC15 - Manter Grupo de Contatos](#uc15---manter-grupo-de-contatos)
-16. [UC16 - Fazer Login](#uc16---fazer-login)
-17. [UC17 - Manter Cidadão](#uc17---manter-cidadão)
+16. [UC16 - Manter Cidadão](#uc16---manter-cidadão)
 
 ***
 
@@ -70,7 +71,7 @@
 
 **Ator(es) Secundário(s):** Não existe(m).
 
-**Pré-condições:** Não existem.
+**Pré-condições:** O ator deve estar logado no sistema.
 
 **Pós-condições:** Gabinete criado, editado ou removido. Ou nenhuma, para a visualização de gabinete.
 
@@ -135,7 +136,7 @@ Caso não exista nenhum gabinete cadastrado [RN01]:
 
 **Ator(es) Secundário(s):** Não existe(m).
 
-**Pré-condições:** Não existem.
+**Pré-condições:** O ator deve estar logado no sistema.
 
 **Pós-condições:** Administrador de gabinete criado, editado ou removido. Ou nenhuma, para a visualização do administrador de gabinete.
 
@@ -219,7 +220,7 @@ Caso não exista nenhum administrador de gabinete cadastrado [RN03]:
 
 **Ator(es) Secundário(s):** Não existe(m).
 
-**Pré-condições:** Ter contato(s) cadastrados.
+**Pré-condições:** O ator deve estar logado no sistema. Ter contato(s) cadastrados.
 
 **Pós-condições:** Boletim eletrônico enviado.
 
@@ -249,7 +250,7 @@ Caso não exista nenhum administrador de gabinete cadastrado [RN03]:
 
 **Ator(es) Secundário(s):** Não existe(m).
 
-**Pré-condições:** Boletim eletrônico enviado anteriormente.
+**Pré-condições:** O ator deve estar logado no sistema. Boletim eletrônico enviado anteriormente.
 
 **Pós-condições:** Não há.
 
@@ -283,7 +284,7 @@ Caso não haja algum boletim eletrônico enviado anteriormente [RN01]:
 
 **Ator(es) Secundário(s):** Não existe(m).
 
-**Pré-condições:** Não há.
+**Pré-condições:** O ator deve estar logado no sistema.
 
 **Pós-condições:** O ator selecionado como Organizador de Agenda ou Organizador de Contatos.
 
@@ -306,7 +307,7 @@ Caso não haja algum boletim eletrônico enviado anteriormente [RN01]:
 
 **Ator(es) Secundário(s):** Não existe(m).
 
-**Pré-condições:** Ter contato(s) cadastrados.
+**Pré-condições:** O ator deve estar logado no sistema. Ter contato(s) cadastrados.
 
 **Pós-condições:** Documento enviado.
 
@@ -335,7 +336,7 @@ Especificado em:
 
 **Ator(es) Secundário(s):** Não existe(m).
 
-**Pré-condições:** Ter contato(s) cadastrados.
+**Pré-condições:** O ator deve estar logado no sistema. Ter contato(s) cadastrados.
 
 **Pós-condições:** Mala Direta enviada.
 
@@ -370,7 +371,7 @@ Especificado em:
 
 **Ator(es) Secundário(s):** Não existe(m).
 
-**Pré-condições:** Ter contato(s) cadastrados.
+**Pré-condições:** O ator deve estar logado no sistema. Ter contato(s) cadastrados.
 
 **Pós-condições:** Ofício enviado.
 
@@ -405,7 +406,7 @@ Especificado em:
 
 **Ator(es) Secundário(s):** Não existe(m).
 
-**Pré-condições:** Ter contato(s) cadastrados.
+**Pré-condições:** O ator deve estar logado no sistema. Ter contato(s) cadastrados.
 
 **Pós-condições:** Carta enviada.
 
@@ -440,7 +441,7 @@ Especificado em:
 
 **Ator(es) Secundário(s):** Não existe(m).
 
-**Pré-condições:** Ter contato(s) cadastrados.
+**Pré-condições:** O ator deve estar logado no sistema. Ter contato(s) cadastrados.
 
 **Pós-condições:** Etiqueta enviada.
 
@@ -475,7 +476,7 @@ Especificado em:
 
 **Ator(es) Secundário(s):** Não existe(m).
 
-**Pré-condições:** Documento enviado anteriormente.
+**Pré-condições:** O ator deve estar logado no sistema. Documento enviado anteriormente.
 
 **Pós-condições:** Não há.
 
@@ -509,7 +510,7 @@ Caso não haja algum documento enviado anteriormente [RN01]:
 
 **Ator(es) Secundário(s):** Não existe(m).
 
-**Pré-condições:** Ticket enviado anteriormente.
+**Pré-condições:** O ator deve estar logado no sistema. Ticket enviado anteriormente.
 
 **Pós-condições:** Ticket respondido, quando se responde um ticket.
 
@@ -536,7 +537,7 @@ Especificado em:
 
 **Ator(es) Secundário(s):** Não existe(m).
 
-**Pré-condições:** Ticket enviado anteriormente.
+**Pré-condições:** O ator deve estar logado no sistema. Ticket enviado anteriormente.
 
 **Pós-condições:** Não existe.
 
@@ -570,7 +571,7 @@ Caso não haja algum ticket enviado anteriormente [RN01]:
 
 **Ator(es) Secundário(s):** Não existe(m).
 
-**Pré-condições:** Ticket enviado anteriormente.
+**Pré-condições:** O ator deve estar logado no sistema. Ticket enviado anteriormente.
 
 **Pós-condições:** Ticket respondido.
 
@@ -605,7 +606,7 @@ Caso não haja algum ticket enviado anteriormente [RN01]:
 
 **Ator(es) Secundário(s):** Não existe(m).
 
-**Pré-condições:** Deve haver pelo menos um contato cadastrado no sistema.
+**Pré-condições:** O ator deve estar logado no sistema. Deve haver pelo menos um contato cadastrado no sistema.
 
 **Pós-condições:** O sistema deve apresentar um grupo de contatos segundo as especificações dadas pelo ator.
 
@@ -667,50 +668,7 @@ O fluxo de exceção é iniciado quando o ator tenta realizar os fluxos descrito
     1. O sistema informa que não há grupos de contatos cadastrados no sistema.
     2. O sistema vai para o passo 4 do fluxo básico.
 
-# UC16 - Fazer Login
-
-[Clique aqui para voltar ao índice](#Índice)
-
-**Descrição sucinta:** Permite que um usuário cadastrado no sistema faça login.
-
-**Ator Primário:** Administrador do Sistema.
-
-**Ator(es) Secundário(s):** Administrador de gabinete, Organizador de Agenda, Organizador de Contatos, Cidadão.
-
-**Pré-condições:** O ator deve estar cadastrado no sistema com a permissão correspondente.
-
-**Pós-condições:** Ator logado no sistema com permissões correspondentes ao seu tipo de cadastro.
-
-**Regras de Negócio:**
-
-**[RN01]** - Para que o ator faça login, é necessário que o mesmo tenha uma conta cadastrada no sistema.
-
-**[RN02]** - Para que o ator faça login, é necessário que o mesmo informe as credenciais corretas ao sistema.
-
-**Fluxo básico:**
-
-O fluxo básico é iniciado quando o ator seleciona a opção de fazer login:
-
-    1. O ator preenche suas credenciais de login.
-    2. O sistema valida as credenciais e efetua o login do ator.
-    3. A página inicial do sistema correspondente às permissões do ator é mostrada.
-    4. O caso de uso é encerrado.
-
-**Fluxo de exceção FE01:**
-
-Caso o ator não esteja cadastrado no sistema [RN01]:
-
-    1. O sistema informa ao ator que este não está cadastrado.
-    2. O sistema vai para o primeiro passo do fluxo básico.
-
-**Fluxo de exceção FE02:**
-
-Caso o ator entre com a credencial incorreta [RN01]:
-
-    1. O sistema informa ao ator que este informou a credencial incorreta.
-    2. O sistema vai para o primeiro passo do fluxo básico e preenche o campo de identificação com a informação dada pelo ator.
-
-# UC17 - Manter Cidadão
+# UC16 - Manter Cidadão
 
 [Clique aqui para voltar ao índice](#Índice)
 
@@ -720,7 +678,7 @@ Caso o ator entre com a credencial incorreta [RN01]:
 
 **Ator(es) Secundário(s):** Administrador do Sistema.
 
-**Pré-condições:** O ator deve estar logado no sistema.
+**Pré-condições:** O ator deve estar logado no sistema caso seja um Administrador de Sistema. Caso contrário, não há pré-condições.
 
 **Pós-condições:** Cadastro válido de um cidadão específico no sistema.
 
