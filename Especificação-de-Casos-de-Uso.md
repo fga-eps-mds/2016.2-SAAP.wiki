@@ -23,6 +23,8 @@
 >02 de Setembro de 2016 | 1.8 | Adição do UC11 | **Mateus de Morais**
 >
 >03 de Setembro de 2016 | 1.9 | Adição do UC12 | **Mateus de Morais**
+>
+>03 de Setembro de 2016 | 2.0 | Adicionando UC13 | **André Bedran**
 
 # Índice
 
@@ -38,16 +40,7 @@
 10. [UC10 - Enviar Etiqueta](#uc10---enviar-etiqueta)
 11. [UC11 - Buscar Documento](#uc11---buscar-documento)
 12. [UC12 - Gerenciar Tickets](#uc12---gerenciar-tickets)
-13. [UC13 - Buscar Tickets](#uc13---buscar-tickets)
-14. [UC14 - Responder Ticket](#uc14---responder-ticket)
-15. [UC15 - Importar/Exportar Dados](#uc15---importarexportar-dados)
-16. [UC16 - Gerenciar Agenda](#uc16---gerenciar-agenda)
-17. [UC17 - Manter Tarefas](#uc17---manter-tarefas)
-18. [UC18 - Manter Eventos](#uc18---manter-eventos)
-19. [UC19 - Manter Contatos](#uc19---manter-contatos)
-20. [UC20 - Manter Cidadão](#uc20---manter-cidadão)
-21. [UC21 - Acessar Gabinete](#uc21---acessar-gabinete)
-22. [UC22 - Enviar Ticket](#uc22---enviar-ticket)
+13. [UC13 - Manter Grupo de Contatos](#uc13---manter-grupo-de-contatos)
 
 ***
 
@@ -422,292 +415,74 @@ Especificado em:
 1. [UC13 - Buscar Tickets](#uc13---buscar-tickets)
 2. [UC14 - Responder Ticket](#uc14---responder-ticket)
 
-# UC13 - Buscar Tickets
+# UC13 - Manter Grupo de Contatos
 
 [Clique aqui para voltar ao índice](#Índice)
 
-**Descrição sucinta:** 
+**Descrição sucinta:** Permite que seja criado um grupo de contatos, de qualquer tamanho, para utilização no sistema.
 
-**Ator(es):** 
+**Ator Primário:** Organizador de Contatos.
 
-**Pré-condições:** 
+**Ator(es) Secundário(s):** Não existe(m).
 
-**Pós-condições:** 
+**Pré-condições:** Deve haver pelo menos um contato cadastrado no sistema.
 
-**Regras de Negócio:** 
-
-**Fluxo básico:**
-
-    1. 
-    2. 
-
-**Fluxo alternativo:**
-
-    1. 
-    2. 
-
-**Fluxo de exceção:**
-
-    1. 
-    2. 
-
-# UC14 - Responder Ticket
-
-[Clique aqui para voltar ao índice](#Índice)
-
-**Descrição sucinta:** 
-
-**Ator(es):** 
-
-**Pré-condições:** 
-
-**Pós-condições:** 
+**Pós-condições:** O sistema deve apresentar um grupo de contatos segundo as especificações dadas pelo usuário.
 
 **Regras de Negócio:** 
 
-**Fluxo básico:**
+**[RN01]** - É necessário que haja algum contato cadastrado no sistema.
+**[RN02]** - O grupo de contatos deve possuir uma identificação.
 
-    1. 
-    2. 
+**Fluxo básico:** 
 
-**Fluxo alternativo:**
+O fluxo básico é iniciado quando o ator seleciona a opção de criar um grupo de contatos.
 
-    1. 
-    2. 
+    1. O ator define um nome para o grupo de contatos.
+    2. O ator escolhe os contatos que farão parte do grupo.
+    3. O sistema cria o grupo de contatos.
+    4. O caso de uso é encerrado.
 
-**Fluxo de exceção:**
+**Fluxo alternativo FA01:**
 
-    1. 
-    2. 
+O fluxo alternativo FA01 é iniciado quando o ator escolhe a opção de remover um grupo de contatos do sistema.
 
-# UC15 - Importar/Exportar Dados
+    1. O sistema mostra os grupos de contatos existentes no sistema.
+    2. O ator escolhe os grupos que deseja remover.
+    3. O sistema confirma que o ator deseja remover os grupos selecionados.
+    4. O sistema remove os grupos selecionados pelo ator.
+    5. O sistema vai para o passo 4 do fluxo básico.
 
-[Clique aqui para voltar ao índice](#Índice)
+**Fluxo alternativo FA02:**
 
-**Descrição sucinta:** 
+O fluxo alternativo FA02 é iniciado quando o ator escolhe a opção de editar um grupo de contatos do sistema.
 
-**Ator(es):** 
+    1. O sistema mostra os grupos de contatos existentes no sistema.
+    2. O ator escolhe o grupo que deseja editar.
+    3. O ator atualiza os campos que deseja alterar.
+    4. O sistema salva as alterações feitas.
+    5. O sistema vai para o passo 4 do fluxo básico.
 
-**Pré-condições:** 
+**Fluxo alternativo FA03:**
 
-**Pós-condições:** 
+O fluxo alternativo FA03 é iniciado quando o ator escolhe a opção de deletar um grupo de contatos do sistema.
 
-**Regras de Negócio:** 
+    1. O sistema mostra os grupos de contatos existentes no sistema.
+    2. O ator escolhe os grupos que deseja deletar.
+    3. O sistema confirma que o usuário deseja deletar os grupos selecionados.
+    4. O sistema deleta os grupos selecionados.
+    5. O sistema vai para o passo 4 do fluxo básico.
 
-**Fluxo básico:**
+**Fluxo de exceção FE01:**
 
-    1. 
-    2. 
+O fluxo de exceção é iniciado quando o usuário tenta realizar o fluxo básico sem que haja contatos previamente cadastrados no sistema [RN01].
 
-**Fluxo alternativo:**
+    1. O sistema informa que não há contatos cadastrados no sistema.
+    2. O sistema vai para o passo 4 do fluxo básico.
 
-    1. 
-    2. 
+**Fluxo de exceção FE02:**
 
-**Fluxo de exceção:**
+O fluxo de exceção é iniciado quando o usuário tenta realizar os fluxos descritos em FA01, FA02 e FA03 sem que haja grupos de contatos previamente cadastrados no sistema.
 
-    1. 
-    2. 
-
-# UC16 - Gerenciar Agenda
-
-[Clique aqui para voltar ao índice](#Índice)
-
-**Descrição sucinta:** 
-
-**Ator(es):** 
-
-**Pré-condições:** 
-
-**Pós-condições:** 
-
-**Regras de Negócio:** 
-
-**Fluxo básico:**
-
-    1. 
-    2. 
-
-**Fluxo alternativo:**
-
-    1. 
-    2. 
-
-**Fluxo de exceção:**
-
-    1. 
-    2. 
-
-# UC17 - Manter Tarefas
-
-[Clique aqui para voltar ao índice](#Índice)
-
-**Descrição sucinta:** 
-
-**Ator(es):** 
-
-**Pré-condições:** 
-
-**Pós-condições:** 
-
-**Regras de Negócio:** 
-
-**Fluxo básico:**
-
-    1. 
-    2. 
-
-**Fluxo alternativo:**
-
-    1. 
-    2. 
-
-**Fluxo de exceção:**
-
-    1. 
-    2. 
-
-# UC18 - Manter Eventos
-
-[Clique aqui para voltar ao índice](#Índice)
-
-**Descrição sucinta:** 
-
-**Ator(es):** 
-
-**Pré-condições:** 
-
-**Pós-condições:** 
-
-**Regras de Negócio:** 
-
-**Fluxo básico:**
-
-    1. 
-    2. 
-
-**Fluxo alternativo:**
-
-    1. 
-    2. 
-
-**Fluxo de exceção:**
-
-    1. 
-    2. 
-
-# UC19 - Manter Contatos
-
-[Clique aqui para voltar ao índice](#Índice)
-
-**Descrição sucinta:** 
-
-**Ator(es):** 
-
-**Pré-condições:** 
-
-**Pós-condições:** 
-
-**Regras de Negócio:** 
-
-**Fluxo básico:**
-
-    1. 
-    2. 
-
-**Fluxo alternativo:**
-
-    1. 
-    2. 
-
-**Fluxo de exceção:**
-
-    1. 
-    2. 
-
-# UC20 - Manter Cidadão
-
-[Clique aqui para voltar ao índice](#Índice)
-
-**Descrição sucinta:** 
-
-**Ator(es):** 
-
-**Pré-condições:** 
-
-**Pós-condições:** 
-
-**Regras de Negócio:** 
-
-**Fluxo básico:**
-
-    1. 
-    2. 
-
-**Fluxo alternativo:**
-
-    1. 
-    2. 
-
-**Fluxo de exceção:**
-
-    1. 
-    2. 
-
-# UC21 - Acessar Gabinete
-
-[Clique aqui para voltar ao índice](#Índice)
-
-**Descrição sucinta:** 
-
-**Ator(es):** 
-
-**Pré-condições:** 
-
-**Pós-condições:** 
-
-**Regras de Negócio:** 
-
-**Fluxo básico:**
-
-    1. 
-    2. 
-
-**Fluxo alternativo:**
-
-    1. 
-    2. 
-
-**Fluxo de exceção:**
-
-    1. 
-    2. 
-
-# UC22 - Enviar Ticket
-
-[Clique aqui para voltar ao índice](#Índice)
-
-**Descrição sucinta:** 
-
-**Ator(es):** 
-
-**Pré-condições:** 
-
-**Pós-condições:** 
-
-**Regras de Negócio:** 
-
-**Fluxo básico:**
-
-    1. 
-    2. 
-
-**Fluxo alternativo:**
-
-    1. 
-    2. 
-
-**Fluxo de exceção:**
-
-    1. 
-    2. 
+    1. O sistema informa que não há grupos de contatos cadastrados no sistema.
+    2. O sistema vai para o passo 4 do fluxo básico.
