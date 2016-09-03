@@ -17,7 +17,9 @@
 >
 > 02 de Setembro de 2016   0.5      Representação e Restrições de Arquitetura e Bibliografia **Gabriela**
 >
-> 02 de Setembro de 2016   0.6      Metas e Restrições de Arquitetura e Visão de Casos de Uso **Renata** 
+> 02 de Setembro de 2016   0.6      Metas e Restrições de Arquitetura **Renata** 
+>
+>02 de Setembro de 2016    0.7      Visão de Casos de Uso e Visão lógica **Renata**
        
 
 #Introdução
@@ -80,7 +82,7 @@ A aplicação do padrão de arquitetura para esse projeto possui algumas metas e
 
 Os atores do sistema estão representados na figura abaixo. A seguir, haverá a descrição das ações de cada um.
 
-![imagemAtores](https://mypage606.files.wordpress.com/2016/09/imagematores.png?w=1140) 
+![imagemAtores](http://i.imgur.com/HQ5TtTc.png)
 
 O ator Administrador do Sistema terá funções de:
 
@@ -108,11 +110,21 @@ Os atores de maior foco do sistema são o Administrador do sistema e o Administr
 
 ##Realizações de Casos de Uso
 
-[Esta seção ilustra o funcionamento do software, apresentando algumas realizações (ou cenários) de casos de uso selecionadas e explica como os diversos elementos do modelo de design contribuem para a respectiva funcionalidade.]
+1.**Designar administradores do gabinete**
+*O ator Administrador de sistema pode gerenciar quem é o administrador do gabinete.
+
+2.**Enviar mala direta**
+*O ator Administrador de gabinete, após ser aceito no sistema pelo Administrador de sistema, entrará no sistema por meio de login. Entre várias funções, pode enviar mala direta a vários contatos ao mesmo tempo.
+
+3.**Manter contatos**
+*O ator Organizador de contatos mantém os contatos, o que envolvem ações de inserir novos contatos, vazer alterações de dados cadastrais de cada um, permitir consulta e busca de cada um.
+
+4.**Enviar tickets**
+*O ator Cidadão pode ter acesso ao gabinete cadastrado e saber de algumas atividades desenvolvidas por ele. Também pode fazer o envio de tickets e estabelecer uma interação. 
 
 #Visão Lógica
 
-[Esta seção descreve as partes significativas do ponto de vista da arquitetura do modelo de design, como sua divisão em subsistemas e pacotes. Além disso, para cada pacote significativo, ela mostra sua divisão em classes e utilitários de classe. Apresente as classes significativas do ponto de vista da arquitetura e descreva suas responsabilidades, bem como alguns relacionamentos, operações e atributos de grande importância.]
+A aplicação do modelo de arquitetura MVC obedece a organização do framework Python/django, nesse caso aplicado como MVT (model, template e controller) organizada em pacotes.
 
 ##Visão Geral
 
