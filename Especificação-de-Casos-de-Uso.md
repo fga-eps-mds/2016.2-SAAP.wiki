@@ -639,6 +639,7 @@ O fluxo de exceção é iniciado quando o ator tenta realizar os fluxos descrito
 **Regras de Negócio:**
 
 **[RN01]** - Para que o ator faça login, é necessário que o mesmo tenha uma conta cadastrada no sistema.
+
 **[RN02]** - Para que o ator faça login, é necessário que o mesmo informe as credenciais corretas ao sistema.
 
 **Fluxo básico:**
