@@ -1,6 +1,6 @@
 # Especificação de Casos de Uso
 
-**Versão atual: 2.1**
+**Versão atual: 2.2**
 
 ## Histórico de Revisão
 
@@ -27,6 +27,8 @@
 >03 de Setembro de 2016 | 2.0 | Adicionando UC13 | **André Bedran**
 >
 >03 de Setembro de 2016 | 2.1 | Editando atores, UC13 vira UC15, adição do UC13 e UC14 | **Mateus de Morais**
+>
+>03 de Setembro de 2016 | 2.2 | Adicionando escopo negativo de fluxos alternativos | **André Bedran**
 
 # Índice
 
@@ -141,6 +143,8 @@ Caso não exista nenhum gabinete cadastrado [RN01]:
     4. O sistema define a pessoa selecionada como administrador do gabinete.
     5. O caso de uso é encerrado.
 
+**Fluxo Alternativo:** Não existem fluxos alternativos para este caso de uso.
+
 **Fluxo de exceção FE01:**
 
 Caso não exista nenhum gabinete [RN01]:
@@ -183,6 +187,8 @@ Caso todos os gabinetes já possuam administrador [RN02]:
     4. O sistema envia o boletim eletrônico para o(s) contato(s) selecionado(s).
     5. O caso de uso é encerrado.
 
+**Fluxo Alternativo:** Não existem fluxos alternativos para este caso de uso.
+
 # UC04 - Buscar Boletim Eletrônico
 
 [Clique aqui para voltar ao índice](#Índice)
@@ -207,6 +213,8 @@ Caso todos os gabinetes já possuam administrador [RN02]:
     2. O usuário seleciona um boletim eletrônico.
     3. O sistema exibe o boletim eletrônico para o usuário.
     4. O caso de uso é encerrado.
+
+**Fluxo Alternativo:** Não existem fluxos alternativos para este caso de uso.
 
 **Fluxo de exceção FE01:**
 
@@ -236,6 +244,8 @@ Caso não haja algum boletim eletrônico enviado anteriormente [RN01]:
     3. O sistema define a pessoa selecionada como Organizador de Agenda ou Organizador de Contatos.
     4. O caso de uso é encerrado.
 
+**Fluxo Alternativo:** Não existem fluxos alternativos para este caso de uso.
+
 # UC06 - Enviar Documento
 
 [Clique aqui para voltar ao índice](#Índice)
@@ -262,6 +272,8 @@ Especificado em:
 2. [UC08 - Enviar Ofício](#uc08---enviar-ofício)
 3. [UC09 - Enviar Carta](#uc09---enviar-carta)
 4. [UC10 - Enviar Etiqueta](#uc10---enviar-etiqueta)
+
+**Fluxo Alternativo:** Não existem fluxos alternativos para este caso de uso.
 
 # UC07 - Enviar Mala Direta
 
@@ -296,6 +308,8 @@ Especificado em:
     5. O sistema envia o documento para o(s) contato(s) selecionado(s).
     6. O caso de uso é encerrado.
 
+**Fluxo Alternativo:** Não existem fluxos alternativos para este caso de uso.
+
 # UC08 - Enviar Ofício
 
 [Clique aqui para voltar ao índice](#Índice)
@@ -328,6 +342,8 @@ Especificado em:
     4. O usuário digita o texto a compor o documento [RN04].
     5. O sistema envia o documento para o(s) contato(s) selecionado(s).
     6. O caso de uso é encerrado.
+
+**Fluxo Alternativo:** Não existem fluxos alternativos para este caso de uso.
 
 # UC09 - Enviar Carta
 
@@ -362,6 +378,8 @@ Especificado em:
     5. O sistema envia o documento para o(s) contato(s) selecionado(s).
     6. O caso de uso é encerrado.
 
+**Fluxo Alternativo:** Não existem fluxos alternativos para este caso de uso.
+
 # UC10 - Enviar Etiqueta
 
 [Clique aqui para voltar ao índice](#Índice)
@@ -395,6 +413,8 @@ Especificado em:
     5. O sistema envia o documento para o(s) contato(s) selecionado(s).
     6. O caso de uso é encerrado.
 
+**Fluxo Alternativo:** Não existem fluxos alternativos para este caso de uso.
+
 # UC11 - Buscar Documento
 
 [Clique aqui para voltar ao índice](#Índice)
@@ -419,6 +439,8 @@ Especificado em:
     2. O usuário seleciona um documento.
     3. O sistema exibe o documento para o usuário.
     4. O caso de uso é encerrado.
+
+**Fluxo Alternativo:** Não existem fluxos alternativos para este caso de uso.
 
 **Fluxo de exceção FE01:**
 
@@ -452,6 +474,8 @@ Especificado em:
 1. [UC13 - Buscar Tickets](#uc13---buscar-tickets)
 2. [UC14 - Responder Ticket](#uc14---responder-ticket)
 
+**Fluxo Alternativo:** Não existem fluxos alternativos para este caso de uso.
+
 # UC13 - Buscar Tickets
 
 [Clique aqui para voltar ao índice](#Índice)
@@ -476,6 +500,8 @@ Especificado em:
     2. O usuário seleciona um ticket.
     3. O sistema exibe o ticket para o usuário.
     4. O caso de uso é encerrado.
+
+**Fluxo Alternativo:** Não existem fluxos alternativos para este caso de uso.
 
 **Fluxo de exceção FE01:**
 
@@ -509,6 +535,8 @@ Caso não haja algum ticket enviado anteriormente [RN01]:
     3. O usuário responde o ticket.
     4. O sistema registra a resposta do ticket.
     5. O caso de uso é encerrado.
+
+**Fluxo Alternativo:** Não existem fluxos alternativos para este caso de uso.
 
 **Fluxo de exceção FE01:**
 
