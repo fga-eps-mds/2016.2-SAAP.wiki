@@ -1,6 +1,6 @@
 # Especificação de Casos de Uso
 
-**Versão atual: 2.8**
+**Versão atual: 2.9**
 
 ## Histórico de Revisão
 
@@ -41,6 +41,8 @@
 >03 de Setembro de 2016 | 2.7 | Atualizando casos de uso, remoção do UC16 e UC17 vira UC16 | **André Bedran**
 >
 >03 de Setembro de 2016 | 2.8 | Adição do UC17 e UC18 | **Mateus de Morais**
+>
+>03 de Setembro de 2016 | 2.9 | Adição do UC19 | **André Bedran**
 
 # Índice
 
@@ -62,6 +64,7 @@
 16. [**UC16 - Manter Cidadão***](#uc16---manter-cidadão)
 17. [**UC17 - Manter Organizador***](#uc17---manter-organizador)
 18. [**UC18 - Enviar Ticket***](#uc18---enviar-ticket)
+19. [**UC19 - Manter Contato***](#uc19---manter-contato)
 
 ***
 
@@ -848,3 +851,60 @@ Caso não exista nenhum gabinete cadastrado [RN01]:
 
     1. O sistema informa ao ator que não existe nenhum gabinete cadastrado.
     2. O sistema vai para o último passo do fluxo alternativo que estava (somente FA01, FA02 e FA03).
+
+# UC19 - Manter Contato
+
+[Clique aqui para voltar ao índice](#Índice)
+
+**Descrição sucinta:** Permite ao Organizador de Contatos gerenciar os contatos do parlamentar.
+
+**Ator Primário:** Organizador de Contatos
+
+**Ator(es) Secundário(s):** Não existem.
+
+**Pré-condições:** O ator deve estar logado no sistema
+
+**Pós-condições:** O sistema deve realizar as funções CRUD de acordo com o fluxo selecionado pelo usuário.
+
+**Regras de Negócio:** 
+
+**[RN01]** - Para que um contato seja deletado ou removido, deve haver algum contato cadastrado no sistema.
+
+**Fluxo básico:**
+
+O fluxo básico se inicia quando o ator seleciona a opção de criar um contato no sistema.
+
+    1. O ator preenche as informações do contato.
+    2. O sistema salva o contato.
+    3. O fluxo básico é encerrado.
+
+**Fluxo alternativo [FA01]:**
+
+O **[FA01]** se inicia quando o ator seleciona a opção de editar um contato.
+
+    1. O ator preenche os campos que deseja atualizar.
+    2. O sistema atualiza os campos preenchidos.
+    3. O sistema pula para o passo 3 do fluxo básico
+
+**Fluxo alternativo [FA02]:**
+
+O **[FA02]** se inicia quando o ator seleciona a opção de remover um contato.
+
+    1. O ator seleciona os contatos que deseja remover.
+    2. O sistema verifica se o ator deseja remover os contatos selecionados e os remove.
+    3. O sistema pula para o passo 3 do fluxo básico.
+
+**Fluxo alternativo [FA03]:**
+
+O **[FA03]** se inicia quando o ator seleciona a opção de deletar um contato.
+
+    1. O ator seleciona os contatos que deseja deletar.
+    2. O sistema verifica se o ator deseja deletar os contatos selecionados e os deleta.
+    3. O sistema pula para o passo 3 do fluxo básico.
+
+**Fluxo de exceção [FE01]:**
+
+O **[FE01]** se inicia se o ator selecionar o **[FA02]** ou o **[FA03]** sem um contato previamente cadastrado no sistema.
+
+    1. O sistema informa que não há contatos cadastrados.
+    2. O sistema pula para o passo 3 do fluxo básico.
