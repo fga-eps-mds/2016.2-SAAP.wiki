@@ -71,7 +71,7 @@ De acordo com o relatório de gestão da Universidade de Brasília (UnB), um alu
 
 | Nome                  | Disciplina | E-mail                     | Github              |
 |-----------------------|:----------:|----------------------------|---------------------|
-|         | MDS        |  |  |
+|Marcelo Cristiano| MDS|||
 |Jônnatas|GPP|jonatas_lenon@hotmail.com |@jonnatas|
 
 ## 7.3. Docente
