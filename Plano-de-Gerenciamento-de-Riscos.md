@@ -1,11 +1,34 @@
-# Plano de Gerencia de Riscos 
+# 1. Plano de Gerencia de Riscos 
 
 Gerir os riscos é necessário para que eventos, ameaças e oportunidades, internas ou externas,  que impactem no projeto sejam identificadas ou evitadas com antecedência. Tais impactos podem ter efeitos sobre custos, tempo, qualidade ou escopo. 
 
-## Estrutura Analítica de Risco
+## 2. Estrutura Analítica de Risco
 A Estrutura Analítica de Risco (EAR) é um diagrama que considera os riscos em relação as suas categorias. De forma a considerar várias fontes das quais os riscos podem surgir. 
 
 ![ear](http://i.imgur.com/mLiUuEd.jpg)
+
+## 2.1 Descrição dos Itens da Estrutura analítica de Risco
+
+### 2.1.1 Técnico
+- Qualidade
+- Desempenho
+- Requisitos
+- Tecnologia
+
+### 2.1.2 Projeto
+- Priorização 
+- Disponibilidade 
+- Recursos 
+
+### 2.1.3 Organização 
+- Estimativa
+- Planejamento 
+- Comunicação 
+
+### 2.1.4 Cliente
+- Conflito de Interesses
+
+
 
 ## Matriz de Impacto
 
