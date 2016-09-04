@@ -1,6 +1,6 @@
 # Especificação de Casos de Uso
 
-**Versão atual: 2.9**
+**Versão atual: 3.0**
 
 ## Histórico de Revisão
 
@@ -43,6 +43,8 @@
 >03 de Setembro de 2016 | 2.8 | Adição do UC17 e UC18 | **Mateus de Morais**
 >
 >03 de Setembro de 2016 | 2.9 | Adição do UC19 | **André Bedran**
+>
+>04 de Setembro de 2016 | 3.0 | Edição do UC06; remoção do UC07, UC08, UC09, UC10; adição do UC07; reorganização dos números dos UCs subsequentes | **Mateus de Morais**
 
 # Índice
 
@@ -52,19 +54,16 @@
 4. [UC04 - Buscar Boletim Eletrônico](#uc04---buscar-boletim-eletrônico)
 5. [UC05 - Designar Organizadores](#uc05---designar-organizadores)
 6. [UC06 - Enviar Documento](#uc06---enviar-documento)
-7. [UC07 - Enviar Mala Direta](#uc07---enviar-mala-direta)
-8. [UC08 - Enviar Ofício](#uc08---enviar-ofício)
-9. [UC09 - Enviar Carta](#uc09---enviar-carta)
-10. [UC10 - Enviar Etiqueta](#uc10---enviar-etiqueta)
-11. [UC11 - Buscar Documento](#uc11---buscar-documento)
-12. [UC12 - Gerenciar Tickets](#uc12---gerenciar-tickets)
-13. [UC13 - Buscar Tickets](#uc13---buscar-tickets)
-14. [UC14 - Responder Ticket](#uc14---responder-ticket)
-15. [UC15 - Manter Grupo de Contatos](#uc15---manter-grupo-de-contatos)
-16. [**UC16 - Manter Cidadão***](#uc16---manter-cidadão)
-17. [**UC17 - Manter Organizador***](#uc17---manter-organizador)
-18. [**UC18 - Enviar Ticket***](#uc18---enviar-ticket)
-19. [**UC19 - Manter Contato***](#uc19---manter-contato)
+7. [UC07 - Manter Template](#uc07---manter-template)
+8. [UC08 - Buscar Documento](#uc08---buscar-documento)
+9. [UC09 - Gerenciar Tickets](#uc09---gerenciar-tickets)
+10. [UC10 - Buscar Tickets](#uc10---buscar-tickets)
+11. [UC11 - Responder Ticket](#uc11---responder-ticket)
+12. [UC12 - Manter Grupo de Contatos](#uc12---manter-grupo-de-contatos)
+13. [**UC13 - Manter Cidadão***](#uc13---manter-cidadão)
+14. [**UC14 - Manter Organizador***](#uc14---manter-organizador)
+15. [**UC15 - Enviar Ticket***](#uc15---enviar-ticket)
+16. [**UC16 - Manter Contato***](#uc16---manter-contato)
 
 ***
 
@@ -308,7 +307,7 @@ Caso não haja algum boletim eletrônico enviado anteriormente [RN01]:
 
 [Clique aqui para voltar ao índice](#Índice)
 
-**Descrição sucinta:** Este caso de uso é extendido por outros quatro casos de uso, e permite enviar documentos ([Mala Direta](#uc07---enviar-mala-direta), [Ofício](#uc08---enviar-ofício), [Carta](#uc09---enviar-carta) e [Etiqueta](#uc10---enviar-etiqueta)) para os contatos cadastrados nos contatos.
+**Descrição sucinta:** Permite enviar documentos (Ofício ou Carta) para os contatos cadastrados nos contatos.
 
 **Ator Primário:** Administrador de Gabinete.
 
@@ -320,160 +319,96 @@ Caso não haja algum boletim eletrônico enviado anteriormente [RN01]:
 
 **Regras de Negócio:**
 
-**[RN01]** - Um documento deve ter um tipo ([Mala Direta](#uc07---enviar-mala-direta), [Ofício](#uc08---enviar-ofício), [Carta](#uc09---enviar-carta) ou [Etiqueta](#uc10---enviar-etiqueta)).
+**[RN01]** - O ducomento deve ter um tipo.
+
+**[RN02]** - Deve haver um título.
+
+**[RN03]** - O remetente deve ser especificado.
+
+**[RN04]** - Deve-se haver algum contato cadastrado.
+
+**[RN05]** - O documento deve ter corpo (não nulo).
 
 **Fluxo básico:**
 
-Especificado em:
-
-1. [UC07 - Enviar Mala Direta](#uc07---enviar-mala-direta)
-2. [UC08 - Enviar Ofício](#uc08---enviar-ofício)
-3. [UC09 - Enviar Carta](#uc09---enviar-carta)
-4. [UC10 - Enviar Etiqueta](#uc10---enviar-etiqueta)
+    1. O ator especifica o tipo de documento [RN01].
+    2. O ator escolhe um template (mesmo que seja um template vazio).
+    3. O ator digita o título do documento [RN02].
+    4. O ator especifica o remetente do documento [RN03].
+    4. O ator seleciona o(s) contato(s) que receberão o documento [RN04].
+    3. O ator digita o texto do documento.
+    4. O sistema envia o documento para o(s) contato(s) selecionado(s).
+    5. O caso de uso é encerrado.
 
 **Fluxo Alternativo:** Não existem fluxos alternativos para este caso de uso.
 
-# UC07 - Enviar Mala Direta
+# UC07 - Manter Template
 
 [Clique aqui para voltar ao índice](#Índice)
 
-**Descrição sucinta:** Permite enviar uma Mala Direta para os contatos cadastrados nos contatos.
+**Descrição sucinta:** Permite que templates sejam criados, visualizados, editados e removidos.
 
 **Ator Primário:** Administrador de Gabinete.
 
 **Ator(es) Secundário(s):** Não existe(m).
 
-**Pré-condições:** O ator deve estar logado no sistema. Ter contato(s) cadastrados.
+**Pré-condições:** O ator deve estar logado no sistema.
 
-**Pós-condições:** Mala Direta enviada.
-
-**Regras de Negócio:**
-
-**[RN01]** - Deve haver um título.
-
-**[RN02]** - O remetente deve ser especificado.
-
-**[RN03]** - Deve-se haver algum contato cadastrado.
-
-**[RN04]** - O documento deve ter corpo (não nulo).
-
-**Fluxo básico:**
-
-    1. O ator especifica o título do documento [RN01].
-    2. O ator especifica o remetente do documento [RN02].
-    2. O ator seleciona o(s) contato(s) que receberão o documento [RN03].
-    4. O ator digita o texto a compor o documento [RN04].
-    5. O sistema envia o documento para o(s) contato(s) selecionado(s).
-    6. O caso de uso é encerrado.
-
-**Fluxo Alternativo:** Não existem fluxos alternativos para este caso de uso.
-
-# UC08 - Enviar Ofício
-
-[Clique aqui para voltar ao índice](#Índice)
-
-**Descrição sucinta:** Permite enviar um Ofício para os contatos cadastrados nos contatos.
-
-**Ator Primário:** Administrador de Gabinete.
-
-**Ator(es) Secundário(s):** Não existe(m).
-
-**Pré-condições:** O ator deve estar logado no sistema. Ter contato(s) cadastrados.
-
-**Pós-condições:** Ofício enviado.
+**Pós-condições:** Template criado, editado ou removido. Ou nenhuma, para a visualização de template.
 
 **Regras de Negócio:**
 
-**[RN01]** - Deve haver um título.
-
-**[RN02]** - O remetente deve ser especificado.
-
-**[RN03]** - Deve-se haver algum contato cadastrado.
-
-**[RN04]** - O documento deve ter corpo (não nulo).
+**[RN01]** - Para que um template seja visualizado, editado ou removido, é necessário que se crie um template antes.
 
 **Fluxo básico:**
 
-    1. O ator especifica o título do documento [RN01].
-    2. O ator especifica o remetente do documento [RN02].
-    2. O ator seleciona o(s) contato(s) que receberão o documento [RN03].
-    4. O ator digita o texto a compor o documento [RN04].
-    5. O sistema envia o documento para o(s) contato(s) selecionado(s).
-    6. O caso de uso é encerrado.
+O fluxo básico é iniciado quando o ator seleciona a opção de criar um novo template:
 
-**Fluxo Alternativo:** Não existem fluxos alternativos para este caso de uso.
+    1. O ator seleciona a opção de criar um template.
+    2. O ator preenche as informações requisitadas pelo sistema.
+    3. O template é criado pelo sistema.
+    4. O caso de uso é encerrado.
 
-# UC09 - Enviar Carta
+**Fluxo alternativo FA01:**
 
-[Clique aqui para voltar ao índice](#Índice)
+O fluxo alternativo FA01 é iniciado quando o ator seleciona a opção de visualizar um template:
 
-**Descrição sucinta:** Permite enviar uma Carta para os contatos cadastrados nos contatos.
+    1. O ator seleciona a opção de visualizar um template [FE01].
+    2. O sistema exibe os templates existentes.
+    3. O ator escolhe um dos templates para visualizar.
+    4. O sistema exibe as informações do template selecionado.
+    5. O caso de uso é encerrado.
 
-**Ator Primário:** Administrador de Gabinete.
+**Fluxo alternativo FA02:**
 
-**Ator(es) Secundário(s):** Não existe(m).
+O fluxo alternativo FA02 é iniciado quando o ator seleciona a opção de editar um template:
 
-**Pré-condições:** O ator deve estar logado no sistema. Ter contato(s) cadastrados.
+    1. O ator seleciona a opção de editar um template [FE01].
+    2. O sistema exibe os templates existentes.
+    3. O ator escolhe um dos templates para editar.
+    4. O sistema exibe as informações do template selecionado de forma editável.
+    5. O ator realiza as alterações.
+    6. As alterações são registradas pelo sistema.
+    7. O caso de uso é encerrado.
 
-**Pós-condições:** Carta enviada.
+**Fluxo alternativo FA03:**
 
-**Regras de Negócio:**
+O fluxo alternativo FA03 é iniciado quando o ator seleciona a opção de remover um template:
 
-**[RN01]** - Deve haver um título.
+    1. O ator seleciona a opção de remover um template [FE01].
+    2. O sistema exibe os templates existentes.
+    3. O ator escolhe um dos templates para remover.
+    4. O template é removido do sistema.
+    5. O caso de uso é encerrado.
 
-**[RN02]** - O remetente deve ser especificado.
+**Fluxo de exceção FE01:**
 
-**[RN03]** - Deve-se haver algum contato cadastrado.
+Caso não exista nenhum template cadastrado [RN01]:
 
-**[RN04]** - O documento deve ter corpo (não nulo).
+    1. O sistema informa ao ator que não existe nenhum template cadastrado.
+    2. O sistema vai para o último passo do fluxo alternativo que estava (somente FA01, FA02 e FA03).
 
-**Fluxo básico:**
-
-    1. O ator especifica o título do documento [RN01].
-    2. O ator especifica o remetente do documento [RN02].
-    2. O ator seleciona o(s) contato(s) que receberão o documento [RN03].
-    4. O ator digita o texto a compor o documento [RN04].
-    5. O sistema envia o documento para o(s) contato(s) selecionado(s).
-    6. O caso de uso é encerrado.
-
-**Fluxo Alternativo:** Não existem fluxos alternativos para este caso de uso.
-
-# UC10 - Enviar Etiqueta
-
-[Clique aqui para voltar ao índice](#Índice)
-
-**Descrição sucinta:** Permite enviar uma Etiqueta para os contatos cadastrados nos contatos.
-
-**Ator Primário:** Administrador de Gabinete.
-
-**Ator(es) Secundário(s):** Não existe(m).
-
-**Pré-condições:** O ator deve estar logado no sistema. Ter contato(s) cadastrados.
-
-**Pós-condições:** Etiqueta enviada.
-
-**Regras de Negócio:**
-
-**[RN01]** - Deve haver um título.
-
-**[RN02]** - O remetente deve ser especificado.
-
-**[RN03]** - Deve-se haver algum contato cadastrado.
-
-**[RN04]** - O documento deve ter corpo (não nulo).
-
-**Fluxo básico:**
-
-    1. O ator especifica o título do documento [RN01].
-    2. O ator especifica o remetente do documento [RN02].
-    2. O ator seleciona o(s) contato(s) que receberão o documento [RN03].
-    4. O ator digita o texto a compor o documento [RN04].
-    5. O sistema envia o documento para o(s) contato(s) selecionado(s).
-    6. O caso de uso é encerrado.
-
-**Fluxo Alternativo:** Não existem fluxos alternativos para este caso de uso.
-
-# UC11 - Buscar Documento
+# UC08 - Buscar Documento
 
 [Clique aqui para voltar ao índice](#Índice)
 
@@ -507,7 +442,7 @@ Caso não haja algum documento enviado anteriormente [RN01]:
     1. O sistema informa que não há nenhum documento enviado anteriormente.
     2. O sistema vai para o passo 4 do fluxo básico.
 
-# UC12 - Gerenciar Tickets
+# UC09 - Gerenciar Tickets
 
 [Clique aqui para voltar ao índice](#Índice)
 
@@ -534,7 +469,7 @@ Especificado em:
 
 **Fluxo Alternativo:** Não existem fluxos alternativos para este caso de uso.
 
-# UC13 - Buscar Tickets
+# UC10 - Buscar Tickets
 
 [Clique aqui para voltar ao índice](#Índice)
 
@@ -568,7 +503,7 @@ Caso não haja algum ticket enviado anteriormente [RN01]:
     1. O sistema informa que não há nenhum ticket enviado anteriormente.
     2. O sistema vai para o passo 4 do fluxo básico.
 
-# UC14 - Responder Ticket
+# UC11 - Responder Ticket
 
 [Clique aqui para voltar ao índice](#Índice)
 
@@ -603,7 +538,7 @@ Caso não haja algum ticket enviado anteriormente [RN01]:
     1. O sistema informa que não há nenhum ticket enviado anteriormente.
     2. O sistema vai para o passo 5 do fluxo básico.
 
-# UC15 - Manter Grupo de Contatos
+# UC12 - Manter Grupo de Contatos
 
 [Clique aqui para voltar ao índice](#Índice)
 
@@ -675,7 +610,7 @@ O fluxo de exceção é iniciado quando o ator tenta realizar os fluxos descrito
     1. O sistema informa que não há grupos de contatos cadastrados no sistema.
     2. O sistema vai para o passo 4 do fluxo básico.
 
-# UC16 - Manter Cidadão
+# UC13 - Manter Cidadão
 
 [Clique aqui para voltar ao índice](#Índice)
 
@@ -744,7 +679,7 @@ Ocorre caso a **[RN02]** não seja cumprida no **[FA03]**.
     1. O sistema informa que o ator não possui as permissões necessárias para realizar esse tipo de ação.
     2. O sistema pula para o passo 4 do fluxo básico.
 
-# UC17 - Manter Organizador
+# UC14 - Manter Organizador
 
 [Clique aqui para voltar ao índice](#Índice)
 
@@ -810,7 +745,7 @@ Caso não exista nenhum organizador cadastrado [RN01]:
     1. O sistema informa ao ator que não existe nenhum organizador cadastrado.
     2. O sistema vai para o último passo do fluxo alternativo que estava (somente FA01, FA02 e FA03).
 
-# UC18 - Enviar Ticket
+# UC15 - Enviar Ticket
 
 [Clique aqui para voltar ao índice](#Índice)
 
@@ -852,7 +787,7 @@ Caso não exista nenhum gabinete cadastrado [RN01]:
     1. O sistema informa ao ator que não existe nenhum gabinete cadastrado.
     2. O sistema vai para o último passo do fluxo alternativo que estava (somente FA01, FA02 e FA03).
 
-# UC19 - Manter Contato
+# UC16 - Manter Contato
 
 [Clique aqui para voltar ao índice](#Índice)
 
