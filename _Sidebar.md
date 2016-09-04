@@ -8,6 +8,7 @@
     * [[Especificação de Casos de Uso]]
     * [[Especificação de Casos de Teste]]
     * [[Documento de Arquitetura]]
+    * [[Protótipos de baixa fidelidade]]
     * [[Glossário]]
     * [[Postmortem]]
 * **GPP**
