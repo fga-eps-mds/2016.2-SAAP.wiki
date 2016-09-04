@@ -27,7 +27,9 @@
 >
 > 03 de Setembro de 2016   1.0      Visão lógica **Gabriela**
 >
-> 03 de Setembro de 2016   1.1      Visão de Implementação **Renata**      
+> 03 de Setembro de 2016   1.1      Visão de Implementação **Renata**  
+>
+> 04 de Setembro de 2016   1.2      Revisão da Representação da Arquitetura **Gabriela**    
 
 #Introdução
 
