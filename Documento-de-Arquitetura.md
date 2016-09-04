@@ -52,8 +52,8 @@ Materiais consultados para a realização do documento:
 
 |**ID**|**Nome**|**Data**|**Disponível em**|
 | :---: | --- | --- | --- |
-|REF03|Resumo sobre padrões de projeto|19 de Junho de 2007| http://www.cin.ufpe.br/~ggc/dotreply/arquivos/2007.06.19%20padroes.doc|
-|REF04|Fábrica de Software: As camadas MVC|16 de Junho de 2013|http://fabrica.ms.senac.br/2013/06/as-camadas-mvc/| 
+|REF03|Resumo sobre padrões de projeto|19 de Junho de 2007|[Link](http://www.cin.ufpe.br/~ggc/dotreply/arquivos/2007.06.19%20padroes.doc)|
+|REF04|Fábrica de Software: As camadas MVC|16 de Junho de 2013|[Link](http://fabrica.ms.senac.br/2013/06/as-camadas-mvc/)| 
 
 ##Visão Geral
 
@@ -68,7 +68,7 @@ Materiais consultados para a realização do documento:
 O padrão arquitetural utilizado no desenvolvimento do sistema SAAP será o MVC(Model-View_Controller). Esse padrão de arquitetura divide a aplicação em camadas: Controladores (Controller) que tratam as entradas dos usuários e interação entre View e Model, a camada Modelo (Model) que provê as principais funcionalidades do sistema e a camada Visão (View) que mostra ao usuário as informações. O objetivo é separar dados ou lógica de negócios (Model) da interface do usuário (View) e do fluxo da aplicação (Controller).
 
 
-![MVC](http://www.dsc.ufcg.edu.br/~jacques/cursos/map/html/arqu/mvc/_mvc.gif)
+![MVC](http://i.imgur.com/4B9MZDd.png)
 
 
 Na utilização do Django, framework web de alto nível escrito em Python, o padrão arquitetural MVC será respeitado, porém o nome dado ás camadas sofrem modestas alterações. A camada de Controle chama-se View, a camada de Visão chama-se Template e a camada de Modelo chama-se Model. A interação entre as camadas permanece a mesma, apesar da mudança nominal.  
