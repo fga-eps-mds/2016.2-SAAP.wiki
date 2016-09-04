@@ -57,11 +57,12 @@ necessidades.
 >
 
 ## Glossário 
-* CRUD - Create, Read, Update e Delete na língua Inglesa.
-* SAAP - Sistema de Apoio a Atividade Parlamentar
-* Parlamentares - um membro de um parlamento, o qual exerce o poder legislativo. 
-* MDS - Método de desenvolvimento de Software
-* GPP - Gestão de Portifolios e Projetos de Software
+* CRUD - Create, Read, Update e Delete na língua Inglesa;
+* SAAP - Sistema de Apoio a Atividade Parlamentar;
+* Parlamentares - um membro de um parlamento, o qual exerce o poder legislativo; 
+* MDS - Método de desenvolvimento de Software;
+* GPP - Gestão de Portifolios e Projetos de Software;
+* API - Interface de Programação de Aplicativos.
 
 # Posicionamento
 
@@ -110,13 +111,6 @@ necessidades.
 
 
 A proposta do produto é oferecer ao usuário a melhor experiência de uso possível. Deseja-se desenvolver uma interface limpa, objetiva e de fácil interação com o usuário, assim tentando ao máximo propor clareza às funcionalidades da aplicação. O SAAP estará disponível na plataforma digital, e será necessário um navegador, como o Google Chrome ou o Mozilla Firefox para acessá-lo.  
-
-## Principais Necessidades dos Usuários ou dos Envolvidos
-
-|Necessidades|Problema|Solução Atual|Solução Proposta|
-|---|---|---|---|
-|Facilitar interação dos parlamentares com pessoas, grupos e orgs.|||
-|Organizar as atividades diárias dos parlamentares||||
 
 ## Alternativas e Concorrência
 
@@ -181,12 +175,12 @@ Aqui são abordadas brevemente descrições acerca dos recursos do software
 
 # Recursos do Produto
 
-* Manipulação de Processos (C.R.U.D.);
+* Manipulação de Processos ;
 * Gerenciamento de Contatos;
 * Mala Direta;
-* Manipulação de Vistas (C.R.U.D.);
-* Manipulação de Agenda (C.R.U.D.);
-* Manipulação de Tarefas (C.R.U.D.);
+* Manipulação de Vistas ;
+* Manipulação de Agenda ;
+* Manipulação de Tarefas;
 * Impressão de relatórios;
 * Boletim (e­-mails enviados a grupos de pessoas);
 * Importação de Dados;
