@@ -41,10 +41,6 @@ A finalidade do Documento de Arquitetura de Software do Sistema de Apoio a Ativi
 
 Este Documento de Arquitetura explica detalhadamente o modelo de arquitetura utilizado no desenvolvimento do software SAAP. A implementação dos casos de uso do sistema a ser desenvolvido fará uso dessa arquitetura.
 
-##Definições, Acrônimos e Abreviações
-
-Consultar o documento de Glossário.
-
 ##Referências
 
 |**ID**|**Artefato**|**Versão**|**Nome do documento**|
