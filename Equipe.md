@@ -13,5 +13,5 @@
 
 | Nome                  | Disciplina | E-mail                     | Github              |
 |-----------------------|:----------:|----------------------------|---------------------|
-|Marcelo Cristiano| MDS|||
+|Marcelo Cristiano| MDS|marceloabk@hotmail.com|@marceloabk|
 |Jônnatas|GPP|jonatas_lenon@hotmail.com |@jonnatas|
