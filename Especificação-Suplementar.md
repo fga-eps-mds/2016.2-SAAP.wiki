@@ -2,7 +2,7 @@
 
 **Histórico de Revisão**
 
-> 04 de Setembro de 2016    0.0  Iniciando documento    Vinícius
+> 04 de Setembro de 2016    1.0  Versão Inicial    Vinícius
 >
 >
 >
