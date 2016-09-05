@@ -9,6 +9,7 @@
     * [[Especificação de Casos de Teste]]
     * [[Documento de Arquitetura]]
     * [[Protótipos de baixa fidelidade]]
+    * [[Especificação Suplementar]]
     * [[Glossário]]
     * [[Postmortem]]
 * **GPP**
