@@ -1,127 +1,151 @@
 # Documento de Visão
 
-**Versão 0.5**
+**Versão atual: 1.8**
 
-**Histórico Prévio da Revisão (Google Drive)**
+### Histórico de Revisão
 
+>  20 de Agosto de 2016 | 0.0 | Template | **André**
+>
+>  21 de Agosto de 2016 | 0.1 | Introdução / Resumo dos Envolvidos | **Vinícius Rodrigues**
+>
+>  22 de Agosto de 2016 | 0.2 | Sentença de Posição do Produto | **Renata**
+>
+>  22 de Agosto de 2016 | 0.3 | Revisando sentença e adicionando informações do último campo | **André**
+>
+>  22 de Agosto de 2016 | 0.4 | Adicionando informações corretas nos campos de "Descrição do Problema" | **André**
+>
+>  22 de Agosto de 2016 | 0.5 | Adicionando documento à Wiki do GitHub e corrigindo problemas de Markdown | **André**
+>
+>  22 de Agosto de 2016 | 0.6 | Revisando Sentença de Posição do Produto | **Renata**
+>
+>  22 de Agosto de 2016 | 0.7 | Resumo dos Usuários | **Mateus de Morais**
+>
+>  23 de Agosto de 2016 | 0.8 | Complementando Resumo dos Usuários | **Gabriela**
+>
+>  24 de Agosto de 2016 | 0.9 | Ambiente do Usuário | **Vinícius**
+>
+>  24 de Agosto de 2016 | 1.0 | Adicionando informações sobre os requisitos do sistema | **André**
+>
+>  24 de Agosto de 2016 | 1.1 | Perspectiva do produto adicionada | **Gabriela**
+>
+>  24 de Agosto de 2016 | 1.2 | Recursos do Produto | **Mateus de Morais**
+>
+>  25 de Agosto de 2016 | 1.3 | Atualizando a Wiki, utilizando Markdown | **Vinícius**
+>
+>  27 de Agosto de 2016 | 1.4 | Corrigindo erros no documento | **Gabriela**
+>
+>  27 de Agosto de 2016 | 1.5 | Tabela de alternativas e concorrência | **Gabriela**
+>
+>  27 de Agosto de 2016 | 1.6 | Tabela de Requisitos Funcionais | **Vinícius**
+>
+>  01 de Setembro de 2016 | 1.7 | Glossário | **Vinícius**
+>
+>  05 de Setembro de 2016 | 1.8 | Atualizando Resumo dos Usuários, adicionando índice, corrigindo formatações e Markdown | **Mateus de Morais**
 
->  20 de Agosto de 2016   0.0      Template                                                                 **André**
->
->  21 de Agosto de 2016   0.1      Introdução / Resumo dos Envolvidos                                       **Vinícius Rodrigues**
->
->  22 de Agosto de 2016   0.2      Sentença de Posiçao do Produto                                           **Renata**
->
->  22 de Agosto de 2016   0.3      Revisando sentença e adicionando informações do último campo.            **André**
->
->  22 de Agosto de 2016   0.4      Adicionando informações corretas nos campos de "Descrição do Problema"   **André**
->
->  22 de Agosto de 2016   0.5      Adicionando documento à Wiki do github e corrigindo problemas de markdown    **André**
->
->  22 de Agosto de 2016   0.6      Revisando Sentença de Posiçao do Produto   **Renata**
->
->  22 de Agosto de 2016   0.7      Resumo dos Usuários   **Mateus**
->
->  23 de Agosto de 2016   0.8      Complementando Resumo dos Usuários   **Gabriela**
->
->  24 de Agosto de 2016   0.9      Ambiente do Usuário   **Vinícius**
->
->  24 de Agosto de 2016   1.0      Adicionando informações sobre os requisitos do sistema   **André**
->
->  24 de Agosto de 2016   1.1      Perspectiva do produto adicionada   **Gabriela**
->
->  24 de Agosto de 2016   1.2      Recursos do Produto   **Mateus**
->
->  25 de Agosto de 2016   1.3      Atualizando a Wiki, utilizando Markdown   **Vinícius**
->
->  27 de Agosto de 2016   1.4      Corrigindo erros no documento   **Gabriela**
->
->  27 de Agosto de 2016   1.5      Tabela de alternativas e concorrência **Gabriela**
->
->  27 de Agosto de 2016   1.6      Tabela de Requisitos Funcionais   **Vinícius**
->
->  01 de Setembro de 2016   1.7      Glossário   **Vinícius**
+# Índice
 
+1. [Introdução](#introdução)
+2. [Referências](#referências)
+3. [Descrição do Problema](#descrição-do-problema)
+4. [Sentença de Posição do Produto](#sentença-de-posição-do-produto)
+5. [Resumo dos Envolvidos](#resumo-dos-envolvidos)
+6. [Resumo dos Usuários](#resumo-dos-usuários)
+7. [Ambiente do Usuário](#ambiente-do-usuário)
+8. [Alternativas e Concorrência](#alternativas-e-concorrência)
+9. [Perspectiva do Produto](#perspectiva-do-produto)
+10. [Suposições e Dependências](#suposições-e-dependências)
+11. [Principais Requisitos](#principais-requisitos)
+12. [Recursos do Produto](#recursos-do-produto)
 
 # Introdução
 
-A finalidade deste documento é coletar, analisar e definir as
-características e necessidades de alto nível do Sistema de Apoio à
-Atividade Parlamentar. Ele se concentra nos recursos necessários aos
-envolvidos e aos usuários-alvo e nas razões que levam a essas
-necessidades.
+[Clique aqui para voltar ao índice](#Índice)
+
+A finalidade deste documento é coletar, analisar e definir as características e necessidades de alto nível do Sistema de Apoio à Atividade Parlamentar. Ele se concentra nos recursos necessários aos envolvidos e aos usuários-alvo e nas razões que levam a essas necessidades.
 
 ## Referências
->
+
+[Clique aqui para voltar ao índice](#Índice)
+
 > https://app.assembla.com/spaces/modelo_projeto_uml/wiki/Documento_de_Vis%C3%A3o_
->
->
 
 # Posicionamento
 
 ## Descrição do Problema
 
-|**O problema de** |Falta de organização das atividades realizadas pelos parlamentares.|
-| :---: | --- |
-|**Afeta**|Parlamentares e partes que interagem com eles.|
-|**Cujo impacto é** | Dificuldade de interação entre parlamentares, pessoas, grupos e organizações.|
-|**Uma boa solução seria**|Construir um software que gerencie essas interações de forma eficaz.|
+[Clique aqui para voltar ao índice](#Índice)
+
+|**O problema de** |Falta de organização das atividades realizadas pelos parlamentares. |
+| :---: | :---: |
+| **Afeta** | Parlamentares e partes que interagem com eles. |
+| **Cujo impacto é** | Dificuldade de interação entre parlamentares, pessoas, grupos e organizações. |
+| **Uma boa solução seria** | Construir um software que gerencie essas interações de forma eficaz. |
 
 ## Sentença de Posição do Produto
 
-|**Para**|Casas Legislativas do país |
-| :---: | --- |
-|**Que**|Quiserem gerenciar as informações com facilidade e eficácia|
-|**O Sistema de Apoio à Atividade Parlamentar**|É um software|
-|**Que**|Gerencia interações de atividades entre parlamentares e pessoas, grupos e organizações.|
-|**Ao contrário de**|O estado atual que requer um esforço para gerenciar as informações sem padrão lógico,|
-|**Nosso produto**|Controla as informações de maneira fácil e eficaz, gerando diversos relatórios padronizados, o que mantém os envolvidos com acesso seguro e fiel às informações coletadas.|
+[Clique aqui para voltar ao índice](#Índice)
 
+| **Para** | Casas Legislativas do país |
+| :---: | :---: |
+| **Que** | Quiserem gerenciar as informações com facilidade e eficácia, |
+| **O Sistema de Apoio à Atividade Parlamentar** | É um software |
+| **Que** | Gerencia interações de atividades entre parlamentares e pessoas, grupos e organizações. |
+| **Ao contrário de** | O estado atual que requer um esforço para gerenciar as informações sem padrão lógico, |
+| **Nosso produto** | Controla as informações de maneira fácil e eficaz, gerando diversos relatórios padronizados, o que mantém os envolvidos com acesso seguro e fiel às informações coletadas. |
 
 # Descrições dos Envolvidos e dos Usuários
 
 ## Resumo dos Envolvidos
 
-|**Nome** |**Descrição**  | **Responsabilidades**|
-| :---: | --- |---| 
-|Cliente|Requerente do produto|Oferecer dados e informações relevantes para melhor obtenção das condições, exigências e restrições do software a fim de resolver o problema proposto.|
-|Equipe de desenvolvedores |  Estudantes da disciplina de Métodos de Desenvolvimento de Software na Universidade de Brasília| Desenvolvimento do projeto para entrega do produto descrito neste documento.|
-|Equipe de Gestão do Projeto|  Estudantes de disciplina de Gestão de Portifólios e Projetos de Software na Universidade de Brasília| Auxiliar o desenvolvimento do projeto, fazendo com que os erros sejam minimizados.|
-|  Coachs     |                   Monitores das disciplinas de Métodos de Desenvolvimento de Software e Gestão de Portifólio e Projetos de Software  | Monitora as equipes de Desenvolvimento e de gestão do projeto.|
-|  Professores    |               Professores da disciplina e convidados. |                                                                            Acompanhar a evolução do software e das equipes envolvidas.|
+[Clique aqui para voltar ao índice](#Índice)
+
+|**Nome** | **Descrição** | **Responsabilidades** |
+| :-----: | :-----------: | :-------------------: | 
+| Cliente | Requerente do produto | Oferecer dados e informações relevantes para melhor obtenção das condições, exigências e restrições do software a fim de resolver o problema proposto. |
+| Equipe de desenvolvedores | Estudantes da disciplina de Métodos de Desenvolvimento de Software na Universidade de Brasília | Desenvolvimento do projeto para entrega do produto descrito neste documento. |
+| Equipe de Gestão do Projeto | Estudantes de disciplina de Gestão de Portifólios e Projetos de Software na Universidade de Brasília | Auxiliar o desenvolvimento do projeto, fazendo com que os erros sejam minimizados. |
+| Coachs | Monitores das disciplinas de Métodos de Desenvolvimento de Software e Gestão de Portifólio e Projetos de Software | Monitora as equipes de Desenvolvimento e de gestão do projeto. |
+| Professores | Professores da disciplina e convidados. | Acompanhar a evolução do software e das equipes envolvidas. |
 
 ## Resumo dos Usuários
 
-|**Nome** | **Descrição**  |**Responsabilidades**|**Envolvido**|
-| :---: | --- |---| --- | 
-|  Administrador de Gabinete|  Administrador do Terminal de Gerenciamento (permissão ilimitada)  | Acesso à administração (somente para o usuário proprietário da área),criar áreas, administrar usuários, atualizar tabelas de países e tabelas de partidos| Casas Legislativas.|
-|  Usuário (não proprietário)  |  Usuário registrado (com senha) e acesso limitado ao sistema.  | Acesso ao atendimento, contatos, documentos, envio de mala direta, visita, agenda e usuário (para os usuários não proprietários). | Funcionários.|
-| Dono da Área de Trabalho | Administra conteúdo dentro de sua área de trabalho | Com esse perfil de usuário, pode-se adicionar e alterar conteúdo dentro de sua área de trabalho. Como dono do conteúdo, somente ele pode manipular o conteúdo que ele criou. Também pode revisar  documentos produzidos pelos Editores, que serão definidos por ele. | Envolvidos em interações parlamentares.|
-| Editor | Função delegada pelo dono da área de trabalho | Perfil dado aos usuários que podem inserir documentos na área de trabalho. | Envolvidos em interações parlamentares.|
-| Leitor | Usuário sem permissão para manipular dados dentro do SAAP | Perfil dado aos usuários que somente podem ler o conteúdo cadastrado na área de trabalho | Envolvidos em interações parlamentares.|
+[Clique aqui para voltar ao índice](#Índice)
+
+|**Nome** | **Descrição**  | **Responsabilidades** | **Envolvido** |
+| :-----: | :------------: | :-------------------: | :-----------: | 
+| Administrador do Sistema | É um usuário designado pela Casa Legislativa | Responsável por gerenciar (criar, visualizar, editar e delatar) os gabinetes e Administradores de Gabinete. | Designado pela Casa Legislativa |
+| Administrador de Gabinete | É o usuário parlamentar | Responsável por enviar e buscar boletins eletrônicos, gerenciar (criar, visualizar, editar e delatar) organizadores e templates, enviar e buscar documentos, enviar e responder tickets. | Parlamentar |
+| Organizador de Agenda | É um usuário designado pelo parlamentar | Responsável por gerenciar a agenda do parlamentar com a utilização das funcionalidades de tarefas e eventos. | Designado pelo parlamentar |
+| Organizador de Contatos | É um usuário designado pelo parlamentar | Responsável por gerenciar a lista de contatos do parlamentar. | Designado pelo parlamentar |
+| Cidadão | É o usuário que utiliza o sistema para entrar em contato com os parlamentares. | Responsável por acessar os gabinetes, podendo enviar tickets para os parlamentares. | Cidadãos |
 
 ## Ambiente do Usuário
 
+[Clique aqui para voltar ao índice](#Índice)
 
 A proposta do produto é oferecer ao usuário a melhor experiência de uso possível. Deseja-se desenvolver uma interface limpa, objetiva e de fácil interação com o usuário, assim tentando ao máximo propor clareza às funcionalidades da aplicação. O SAAP estará disponível na plataforma digital, e será necessário um navegador, como o Google Chrome ou o Mozilla Firefox para acessá-lo.  
 
 ## Alternativas e Concorrência
 
-|Funcionalidades|**Gespar** | **SAAP**  | 
-| --- |---| --- |
-| Sistema Web | x | x |
-| Controle de Acesso | x | x | 
-| Diferentes perfis de usuário | x | x | 
-| Cadastro de Pessoal | x | x |
-| Cadastro Institucional | x | x |
-| Mala Direta | x | x |
-| Gerenciamento de Usuários | x | x | 
-| Ferramenta de acompanhamento de demandas | x | x | 
-| Software Livre |  | x |
- 
+[Clique aqui para voltar ao índice](#Índice)
+
+| Funcionalidades | **Gespar** | **SAAP** | 
+| :-------------: | :--------: | :------: |
+| Sistema Web | X | X |
+| Controle de Acesso | X | X |
+| Diferentes perfis de usuário | X | X |
+| Cadastro de Pessoal | X | X |
+| Cadastro Institucional | X | X |
+| Mala Direta | X | X |
+| Gerenciamento de Usuários | X | X |
+| Ferramenta de acompanhamento de demandas | X | X |
+| Software Livre |  | X |
 
 # Visão Geral do Produto
 
 ## Perspectiva do Produto
+
+[Clique aqui para voltar ao índice](#Índice)
 
 A atividade parlamentar abrange inumeras interações entre pessoas, grupos e organizações com parlamentares, nas diversas Casas Legislativas do país. Além disso, inclui também serviços de escritório como emissão de mala direta, correspondências, cadastro de demandas, acompanhamento de projetos e entre outros serviços. Faz-se necessário, portanto, um sistema que gerêncie essas interações e serviços e o SAAP - Serviço de Apoio a Atividade Parlamentar supre justamente essa necessidade.
 
@@ -129,7 +153,9 @@ O objetivo do SAAP é fornecer um conjunto de funcionalidades integradas que fac
 
 ## Suposições e Dependências
 
- Requisitos mínimos do sistema:
+[Clique aqui para voltar ao índice](#Índice)
+
+Requisitos mínimos do sistema:
 
 * Máquina com sistema operacional Linux;
 * Servidor baseado em nuvem com suporte a REST/SOAP API;
@@ -137,10 +163,12 @@ O objetivo do SAAP é fornecer um conjunto de funcionalidades integradas que fac
 
 # Principais Requisitos
 
-Aqui são abordadas brevemente descrições acerca dos recursos do software
+[Clique aqui para voltar ao índice](#Índice)
 
-|**Identificador**|**Requisito**|**Depende de**|**Prioridade**| 
-| :---: | --- | --- | --- |
+Aqui são abordadas brevemente descrições acerca dos recursos do software:
+
+| **Identificador** | **Requisito** | **Depende de** | **Prioridade** | 
+| :---------------: | :-----------: | :------------: | :------------: |
 | RF01 | O sistema deve permitir que a criação de um usuário | - | Alta |
 | RF02 | O sistema deverá permitir que o usuário altere seus dados cadastrais | RF01 | Alta |
 | RF03 | O sistema deverá permitir que o usuário delete sua conta | RF01 | Alta |
@@ -163,9 +191,9 @@ Aqui são abordadas brevemente descrições acerca dos recursos do software
 | RF20 | O sistema deverá permitir que o usuário visualize boletins | RF18 | Alta |
 | RF21 | O sistema deverá permitir que o usuário edite os contatos | RF18 | Alta |
 
-
-
 # Recursos do Produto
+
+[Clique aqui para voltar ao índice](#Índice)
 
 * Manipulação de Processos ;
 * Gerenciamento de Contatos;
@@ -180,4 +208,3 @@ Aqui são abordadas brevemente descrições acerca dos recursos do software
 * Configuração de Layout e Personalização;
 * Gerenciamento de Áreas de Trabalho (espaços onde cada parlamentar pode gerir seus conteúdos - processos, agendas, documentos etc.);
 * Importação e Exportação das Áreas de Trabalho.
-
