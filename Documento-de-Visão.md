@@ -93,7 +93,7 @@ necessidades.
 
 |**Nome** | **Descrição**  |**Responsabilidades**|**Envolvido**|
 | :---: | --- |---| --- | 
-|  Administrador |  Administrador do Terminal de Gerenciamento (permissão ilimitada)  | Acesso à administração (somente para o usuário proprietário da área),criar áreas, administrar usuários, atualizar tabelas de países e tabelas de partidos| Casas Legislativas.|
+|  Administrador de Gabinete|  Administrador do Terminal de Gerenciamento (permissão ilimitada)  | Acesso à administração (somente para o usuário proprietário da área),criar áreas, administrar usuários, atualizar tabelas de países e tabelas de partidos| Casas Legislativas.|
 |  Usuário (não proprietário)  |  Usuário registrado (com senha) e acesso limitado ao sistema.  | Acesso ao atendimento, contatos, documentos, envio de mala direta, visita, agenda e usuário (para os usuários não proprietários). | Funcionários.|
 | Dono da Área de Trabalho | Administra conteúdo dentro de sua área de trabalho | Com esse perfil de usuário, pode-se adicionar e alterar conteúdo dentro de sua área de trabalho. Como dono do conteúdo, somente ele pode manipular o conteúdo que ele criou. Também pode revisar  documentos produzidos pelos Editores, que serão definidos por ele. | Envolvidos em interações parlamentares.|
 | Editor | Função delegada pelo dono da área de trabalho | Perfil dado aos usuários que podem inserir documentos na área de trabalho. | Envolvidos em interações parlamentares.|
