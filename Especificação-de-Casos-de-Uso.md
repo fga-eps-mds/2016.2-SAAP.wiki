@@ -1,6 +1,6 @@
 # Especificação de Casos de Uso
 
-**Versão atual: 3.0**
+**Versão atual: 3.1**
 
 ## Histórico de Revisão
 
@@ -45,6 +45,8 @@
 >03 de Setembro de 2016 | 2.9 | Adição do UC19 | **André Bedran**
 >
 >04 de Setembro de 2016 | 3.0 | Edição do UC06; remoção do UC07, UC08, UC09, UC10; adição do UC07; reorganização dos números dos UCs subsequentes | **Mateus de Morais**
+>
+>06 de Setembro de 2016 | 3.1 | Revisão ortográfica / links | **Mateus de Morais**
 
 # Índice
 
@@ -319,7 +321,7 @@ Caso não haja algum boletim eletrônico enviado anteriormente [RN01]:
 
 **Regras de Negócio:**
 
-**[RN01]** - O ducomento deve ter um tipo.
+**[RN01]** - O documento deve ter um tipo.
 
 **[RN02]** - Deve haver um título.
 
@@ -464,8 +466,8 @@ Caso não haja algum documento enviado anteriormente [RN01]:
 
 Especificado em:
 
-1. [UC13 - Buscar Tickets](#uc13---buscar-tickets)
-2. [UC14 - Responder Ticket](#uc14---responder-ticket)
+1. [UC10 - Buscar Tickets](#uc10---buscar-tickets)
+2. [UC11 - Responder Ticket](#uc11---responder-ticket)
 
 **Fluxo Alternativo:** Não existem fluxos alternativos para este caso de uso.
 
