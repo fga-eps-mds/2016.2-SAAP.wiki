@@ -58,3 +58,136 @@ gatório em branco".
 **Dados Necessários:**
 * Email.
 
+## Cadastrar com Confirmação de Email Incorreta:
+
+**Descrição:**
+* O sistema deverá retornar uma mensagem de erro notificando que o email confirmado não confere com o email fornecido.
+
+**Pré-Condição:**
+* Não estar cadastrado no sistema.
+* Preencher o campo de Confirmação de Email com um email diferente.
+
+**Pós-Condição:**
+* Cadastro de Cidadão não é efetuado.
+* Mensagem de erro informando que o email confirmado não confere com o email fornecido.
+
+**Dados Necessários:**
+* Email.
+
+## Cadastrar com Nome de Usuário Existente:
+
+**Descrição:**
+* O sistema deverá retornar uma mensagem de erro notificando que o nome de usuário informado já existe.
+
+**Pré-Condição:**
+* Não estar cadastrado no sistema.
+* Preencher o campo de Nome de Usuário com um usuário já existente.
+
+**Pós-Condição:**
+* Cadastro de Cidadão não é efetuado.
+* Mensagem de erro informando que o Nome de Usuário já está em uso.
+
+**Dados Necessários:**
+* Nome de Usuário.
+
+## Cadastrar Senha Incorreta:
+
+**Descrição:**
+* O sistema deverá retornar uma mensagem de erro notificando que a senha fornecida possui menos de 6 caracteres.
+
+**Pré-Condição:**
+* Não estar cadastrado no sistema.
+* Preencher o campo de senha com menos de 6 caracteres.
+
+**Pós-Condição:**
+* Cadastro de Cidadão não é efetuado.
+* Mensagem de erro informando que a senha fornecida precisa ter 6 ou mais caracteres.
+
+**Dados Necessários:**
+* Senha.
+
+## Cadastrar com Confirmação de Senha Incorreta:
+
+**Descrição:**
+* O sistema deverá retornar uma mensagem de erro notificando que a senha confirmada não confere com a senha fornecida.
+
+**Pré-Condição:**
+* Não estar cadastrado no sistema.
+* Preencher o campo de Confirmação de Senha com uma senha diferente.
+
+**Pós-Condição:**
+* Cadastro de Cidadão não é efetuado.
+* Mensagem de erro informando que a senha confirmada não confere com a senha fornecida.
+
+**Dados Necessários:**
+* Senha.
+
+## Cadastrar com Data de Nascimento em Branco:
+
+**Descrição:**
+* O sistema deverá retornar uma mensagem de erro notificando que a data de nascimento não foi preenchida.
+
+**Pré-Condição:**
+* Não estar cadastrado no sistema.
+* Não preencher o campo de Data de Nascimento.
+
+**Pós-Condição:**
+* Cadastro de Cidadão não é efetuado.
+* Mensagem de erro informando que a data de nascimento não foi fornecida.
+
+**Dados Necessários:**
+* Data de Nascimento.
+
+## Cadastrar com Campo de Sexo em Branco:
+
+**Descrição:**
+* O sistema deverá retornar uma mensagem de erro notificando que o campo de sexo não foi preenchido.
+
+**Pré-Condição:**
+* Não estar cadastrado no sistema.
+* Não preencher o campo de Sexo.
+
+**Pós-Condição:**
+* Cadastro de Cidadão não é efetuado.
+* Mensagem de erro informando que o sexo não foi fornecido.
+
+**Dados Necessários:**
+* Sexo.
+
+## Cadastrar com Município Em Branco:
+
+**Descrição:**
+* O sistema deverá retornar uma mensagem de erro notificando que o campo referente ao Município não foi preenchido.
+
+**Pré-Condição:**
+* Não estar cadastrado no sistema.
+* Não preencher o campo de Município.
+
+**Pós-Condição:**
+* Cadastro de Cidadão não é efetuado.
+* Mensagem de erro informando que o campo do Município não foi preenchido.
+
+**Dados Necessários:**
+* Município.
+
+## Cadastrar com Unidade Federativa em Branco:
+
+**Descrição:**
+* O sistema deverá retornar uma mensagem de erro notificando que o usuário não selecionou uma Unidade Federativa.
+
+**Pré-Condição:**
+* Não estar cadastrado no sistema.
+* Não selecionar uma Unidade Federativa durante o cadastro.
+
+**Pós-Condição:**
+* Cadastro de Cidadão não é efetuado.
+* Mensagem de erro informando que o campo de Unidade Federativa está em branco.
+
+**Dados Necessários:**
+* Unidade Federativa.
+
+
+
+
+
+
