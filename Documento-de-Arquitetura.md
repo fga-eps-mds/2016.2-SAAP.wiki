@@ -156,18 +156,17 @@ Responsável por criar, visualizar, editar e deletar seu próprio cadastro. Pode
 
 A aplicação do modelo de arquitetura MVC, no caso MVT em Django, obedece a organização do framework Python/django organizada em pacotes.
 
-![VL](https://4.bp.blogspot.com/-wmftVnN5KWc/V8sJs2zXv9I/AAAAAAAABag/Bq72km0ED5cFPIzxy7qivHXenI9VPGfgACLcB/s1600/pkg%2Bpython.png) 
+![VL](http://i.imgur.com/vUfAbhp.png) 
+
 
 #Visão de Implementação
 
 O diagrama abaixo descreve o modo como o sistema será implementado:
 
-![VI](http://i.imgur.com/vUfAbhp.png)
+![VI](http://i.imgur.com/naHkKZj.jpg)
 
 * **Diagrama de Classes**
 
 ![Diagrama de Classes](http://i.imgur.com/GvFTz1Rg.png)
 
 Pode-se fazer o download do diagrama de classes por meio desse link :  [Diagrama de Classes](http://i.imgur.com/GvFTz1Rg.png)
-
-
