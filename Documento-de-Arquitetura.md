@@ -30,14 +30,25 @@
 > 03 de Setembro de 2016   1.1      Visão de Implementação **Renata**  
 >
 > 04 de Setembro de 2016   1.2      Revisão da Representação da Arquitetura **Gabriela**    
-
+> 
+> 06 de Setembro de 2016   1.3      Diagrama de Classes **Renata**
+>
+> 06 de Setembro de 2016   1.4      Diagrama de Classes **Mateus**
+>
+> 06 de Setembro de 2016   1.5      Digrama de Classes **Gabriela**
+>
+> 06 de Setembro de 2016   1.6      Revisão de do documento **Gabriela**
+>
+> 06 de Setembro de 2016   1.7      Visão de Implementação **Renata**
+>
+> 06 de Setembro de 2016   1.8      Visão de Implementação **Gabriela**
 #Introdução
 
 Neste documento iremos detalhar as principais partes da arquitetura proposta para o desenvolvimento do sistema SAAP (Sistema de Apoio a Atividade Parlamentar). A arquitetura é apresentada através de um conjunto de visões que juntas visam cobrir os principais aspectos técnicos relativos ao desenvolvimento e implantação do sistema em questão. O objetivo é capturar e formalizar as principais decisões tomadas com relação à arquitetura do sistema. Este, também pretende-se reforçar e amadurecer a concepção de cada integrante quanto ao sistema.
 
 ##Finalidade
 
-A finalidade do Documento de Arquitetura de Software do Sistema de Apoio a Atividade Parlamentar é definir um modelo arquitetural para ser aplicado ao desenvolvimento do software.
+A finalidade do Documento de Arquitetura é definir um modelo arquitetural para ser aplicado ao desenvolvimento do software. Tal documento serve para estabelecer decisões significativas do ponto de vista da arquitetura tomadas a respeito do projeto.
 
 ##Escopo
 
@@ -67,7 +78,7 @@ Materiais consultados para a realização do documento:
 
 #Representação da Arquitetura
 
-O padrão arquitetural utilizado no desenvolvimento do sistema SAAP será o MVC(Model-View_Controller). Esse padrão de arquitetura divide a aplicação em camadas: Controladores (Controller) que tratam as entradas dos usuários e interação entre View e Model, a camada Modelo (Model) que provê as principais funcionalidades do sistema e a camada Visão (View) que mostra ao usuário as informações. O objetivo é separar dados ou lógica de negócios (Model) da interface do usuário (View) e do fluxo da aplicação (Controller).
+O padrão arquitetural utilizado no desenvolvimento do sistema SAAP será o MVC(Model-View-Controller). Esse padrão de arquitetura divide a aplicação em camadas: Controladores (Controller) que tratam o fluxo da aplicação, a camada Modelo (Model) que provê as principais funcionalidades do sistema e a camada Visão (View) que mostra ao usuário as informações. O objetivo é separar dados ou lógica de negócios (Model) da interface do usuário (View) e do fluxo da aplicação (Controller).
 
 
 ![MVC](http://i.imgur.com/bggVjec.png)
@@ -84,14 +95,12 @@ Na utilização do Django, framework web de alto nível escrito em Python, o pad
 A aplicação do padrão de arquitetura para esse projeto possui algumas metas e restrições:
 
 * Modularidade: O sistema deve seguir a arquitetura em camadas MVC (model, view, controller), em que um módulo define bem uma interação interna. 
-* Manutenibilidade: a estrutura arquiteturial em módulos facilita a manutenção do software e define as interfaces de interação entre elas.
+* Manutenibilidade: a estrutura arquitetural em módulos facilita a manutenção do software e define as interfaces de interação entre elas.
 * Reusabilidade: a estrutura deve permitir a economia e o reuso de código, favorecendo a qualidade do software.
 * O framework utilizado será o django 1.10, compatível com a linguagem python3.
 * A base de dados relacionais do sistema será o PostgreSQL.
 * Será utilizada uma API (Interface de programação de aplicação), tendo como meta um software final RESTful.
-* Portabilidade: o sistema deve funcionar em navegadores como Google Chrome, Mozilla Firefox e Internet Explorer. 
   
-
 #Visão de Casos de Uso
 
 **Atores**
@@ -100,29 +109,28 @@ Os atores do sistema estão representados na figura abaixo. A seguir, haverá a 
 
 ![imagemAtores](http://i.imgur.com/HQ5TtTc.png)
 
-O ator Administrador do Sistema terá funções de:
+* Administrador do Sistema:
 
-* Designar administrador de gabinete;
-* Manter gabinete;
-* Excluir gabinete.
+O administrador do sistema é o responsável por criar, exibir, atualizar e deletar um gabinete dentro do sistema. Além disso, ele designa qual usuário será o administrador do gabinete criado.
 
-O ator Administrador do gabinete pode ter as seguintes ações no sistema:
+* Administrador do gabinete:
 
-* Enviar e buscar boletim eletrônico;
-* Designar organizadores;
-* Enviar e buscar documentos;
-* Enviar mala direta, ofícios, cartas e etiquetas;
-* Gerenciar tickets, que envolve buscar e responder tickets;
-* Importar e exportar dados.
+O administrador do gabinete pode criar e enviar boletins eletrônicos ou documentos; pode também gerenciar e responder tickets que são recebidos do ator Cidadão. Além disso, poderá importar e exportar os dados do gabinete. Designa organizador de contato e agenda.
 
-As ações do Organizador de agenda abrange gerenciar agenda, podendo manter tarefas e manter eventos.
-O Organizador de contatos tem função de manter os contato, importar e exportar dados.
-O Cidadão é o ator que pode acessar gabinete, podendo enviar ticket e ainda envolve a função de manter cidadão.
+* Organizador de Contato
 
-Os atores de maior foco do sistema são o Administrador do sistema e o Administrador do gabinete, já que realizam a maioria das atividades parlamentares, propostas a serem atendidas pelo software.
+Gerencia e cadastra todos os contatos do seu respectivo gabinete.
+
+* Organizador de Agenda
+
+Gerencia e cadastra todos os eventos e tarefas do seu respectivo gabinete.
+
+* Cidadão
+
+Responsável por criar, visualizar, editar e deletar seu próprio cadastro. Pode enviar um ou mais tickets a um administrador de gabinete.
 
 **Diagrama de caso de uso**
-![Diagrama de Casos de uso](https://2.bp.blogspot.com/-a327dBbJ7Ng/V8sex_rzZvI/AAAAAAAABbE/BJQvdubOAd0WuRNfusopS5zimN92e9GRgCLcB/s1600/casoUso.png)
+![Diagrama de Casos de uso](http://i.imgur.com/rWMCOeZ.png)
 
 ##Realizações de Casos de Uso
 
@@ -146,14 +154,20 @@ Os atores de maior foco do sistema são o Administrador do sistema e o Administr
 
 ##Visão Geral
 
-A aplicação do modelo de arquitetura MVC obedece a organização do framework Python/django organizada em pacotes.
+A aplicação do modelo de arquitetura MVC, no caso MVT em Django, obedece a organização do framework Python/django organizada em pacotes.
 
-![VL](https://4.bp.blogspot.com/-wmftVnN5KWc/V8sJs2zXv9I/AAAAAAAABag/Bq72km0ED5cFPIzxy7qivHXenI9VPGfgACLcB/s1600/pkg%2Bpython.png)
+![VL](https://4.bp.blogspot.com/-wmftVnN5KWc/V8sJs2zXv9I/AAAAAAAABag/Bq72km0ED5cFPIzxy7qivHXenI9VPGfgACLcB/s1600/pkg%2Bpython.png) 
 
 #Visão de Implementação
 
 O diagrama abaixo descreve o modo como o sistema será implementado:
 
-![VI](https://1.bp.blogspot.com/-ERQD833CO0g/V8sakFIWinI/AAAAAAAABa0/ERBdFCGvIksZlyqPXPRIjEivyffDnPlZgCLcB/s1600/photo984569786471131056.jpg)
+![VI](http://i.imgur.com/vUfAbhp.png)
+
+* **Diagrama de Classes**
+
+![Diagrama de Classes](http://i.imgur.com/GvFTz1Rg.png)
+
+Pode-se fazer o download do diagrama de classes por meio desse link :  [Diagrama de Classes](http://i.imgur.com/GvFTz1Rg.png)
 
 
