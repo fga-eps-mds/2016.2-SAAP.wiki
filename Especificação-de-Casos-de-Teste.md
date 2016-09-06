@@ -58,7 +58,7 @@ gatório em branco".
 **Dados Necessários:**
 * Email.
 
-## Cadastrar com Confirmação de Email Incorreta:
+## 4. Cadastrar com Confirmação de Email Incorreta:
 
 **Descrição:**
 * O sistema deverá retornar uma mensagem de erro notificando que o email confirmado não confere com o email fornecido.
@@ -74,7 +74,7 @@ gatório em branco".
 **Dados Necessários:**
 * Email.
 
-## Cadastrar com Nome de Usuário Existente:
+## 5. Cadastrar com Nome de Usuário Existente:
 
 **Descrição:**
 * O sistema deverá retornar uma mensagem de erro notificando que o nome de usuário informado já existe.
@@ -90,7 +90,7 @@ gatório em branco".
 **Dados Necessários:**
 * Nome de Usuário.
 
-## Cadastrar Senha Incorreta:
+## 6. Cadastrar Senha Incorreta:
 
 **Descrição:**
 * O sistema deverá retornar uma mensagem de erro notificando que a senha fornecida possui menos de 6 caracteres.
@@ -106,7 +106,7 @@ gatório em branco".
 **Dados Necessários:**
 * Senha.
 
-## Cadastrar com Confirmação de Senha Incorreta:
+## 7. Cadastrar com Confirmação de Senha Incorreta:
 
 **Descrição:**
 * O sistema deverá retornar uma mensagem de erro notificando que a senha confirmada não confere com a senha fornecida.
@@ -122,7 +122,7 @@ gatório em branco".
 **Dados Necessários:**
 * Senha.
 
-## Cadastrar com Data de Nascimento em Branco:
+## 8. Cadastrar com Data de Nascimento em Branco:
 
 **Descrição:**
 * O sistema deverá retornar uma mensagem de erro notificando que a data de nascimento não foi preenchida.
@@ -138,7 +138,7 @@ gatório em branco".
 **Dados Necessários:**
 * Data de Nascimento.
 
-## Cadastrar com Campo de Sexo em Branco:
+## 9. Cadastrar com Campo de Sexo em Branco:
 
 **Descrição:**
 * O sistema deverá retornar uma mensagem de erro notificando que o campo de sexo não foi preenchido.
@@ -154,7 +154,7 @@ gatório em branco".
 **Dados Necessários:**
 * Sexo.
 
-## Cadastrar com Município Em Branco:
+## 10. Cadastrar com Município Em Branco:
 
 **Descrição:**
 * O sistema deverá retornar uma mensagem de erro notificando que o campo referente ao Município não foi preenchido.
@@ -170,7 +170,7 @@ gatório em branco".
 **Dados Necessários:**
 * Município.
 
-## Cadastrar com Unidade Federativa em Branco:
+## 11. Cadastrar com Unidade Federativa em Branco:
 
 **Descrição:**
 * O sistema deverá retornar uma mensagem de erro notificando que o usuário não selecionou uma Unidade Federativa.
