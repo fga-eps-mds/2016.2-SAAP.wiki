@@ -78,13 +78,13 @@ Materiais consultados para a realização do documento:
 
 #Representação da Arquitetura
 
-O padrão arquitetural utilizado no desenvolvimento do sistema SAAP será o MVC(Model-View-Controller). Esse padrão de arquitetura divide a aplicação em camadas: Controladores (Controller) que tratam o fluxo da aplicação, a camada Modelo (Model) que provê as principais funcionalidades do sistema e a camada Visão (View) que mostra ao usuário as informações. O objetivo é separar dados ou lógica de negócios (Model) da interface do usuário (View) e do fluxo da aplicação (Controller).
+O padrão arquitetural utilizado no desenvolvimento do sistema SAAP será o MVC (Model-View-Controller). Esse padrão de arquitetura divide a aplicação em camadas: Controladores (Controller) que tratam o fluxo da aplicação, a camada Modelo (Model) que provê as principais funcionalidades do sistema e a camada Visão (View) que mostra ao usuário as informações. O objetivo é separar dados ou lógica de negócios (Model) da interface do usuário (View) e do fluxo da aplicação (Controller).
 
 
 ![MVC](http://i.imgur.com/bggVjec.png)
 
 
-Na utilização do Django, framework web de alto nível escrito em Python, o padrão arquitetural MVC será respeitado, porém o nome dado ás camadas sofrem modestas alterações. A camada de Controle chama-se View, a camada de Visão chama-se Template e a camada de Modelo chama-se Model. A interação entre as camadas permanece a mesma, apesar da mudança nominal.  
+Na utilização do Django, framework web de alto nível escrito em Python, o padrão arquitetural MVC será respeitado, porém o nome dado às camadas sofrem modestas alterações. A camada de Controle chama-se View, a camada de Visão chama-se Template e a camada de Modelo chama-se Model. A interação entre as camadas permanece a mesma, apesar da mudança nominal.  
 
 
 ![MVC-Django](https://2.bp.blogspot.com/-Q0ERCQLUfdU/V8r7RUQLryI/AAAAAAAABaE/oaQo_TmYfW4sYHjEx2P-WCrnZNOcm_wEwCLcB/s640/DjangoGeneral.png)
@@ -135,19 +135,19 @@ Clique [aqui](https://github.com/fga-gpp-mds/2016.2-SAAP/wiki/Diagrama-de-Casos-
 
 ##Realizações de Casos de Uso
 
-1.**Designar administradores do gabinete**
+1. **Designar administradores do gabinete**
 
-* O ator Administrador de sistema pode delegar a alguém a função de administrador do gabinete.
+* O ator Administrador de sistema pode delegar a alguém a função de administrador do gabinete;
 
-2.**Enviar mala direta**
+2. **Enviar mala direta**
 
-* O ator Administrador de gabinete, após ser integrado ao sistema pelo Administrador de sistema, poderá acessá-lo por meio de seu login. Assim, poderá enviar mala direta a uma lista de contatos.
+* O ator Administrador de gabinete, após ser integrado ao sistema pelo Administrador de sistema, poderá acessá-lo por meio de seu login. Assim, poderá enviar mala direta a uma lista de contatos;
 
-3.**Manter contatos**
+3. **Manter contatos**
 
-* O ator Organizador de contatos mantém os contatos por cadastrar, exibir, atualizar e deletar contatos. 
+* O ator Organizador de contatos mantém os contatos por cadastrar, exibir, atualizar e deletar contatos;
 
-4.**Enviar tickets**
+4. **Enviar tickets**
 
 * O ator Cidadão pode ter acesso ao gabinete cadastrado e saber de algumas atividades desenvolvidas por ele. Também pode fazer o envio de tickets e estabelecer uma interação. 
 
