@@ -10,12 +10,12 @@ O objetivo do SAAP - Sistema de Apoio a Atividade Parlamentar é prover um conju
 
 # 3. Propósito e justificativa do Projeto
 
-O Sistema de Apoio à Atividade Parlamentar é um software que integra funcionalidades diversas, tais como serviços de mala direta, gerenciador de tarefas, grupos e organizações das casas legislativas do país. Atualmente esse software é mantido em Python/Plone, entretanto o Interlegis especializou-se em desenvolvimento com python/Django. Esta diferença fez com que as despesas, tanto por tempo ou dinheiro, fossem demasiadamente grandes para que os Desenvolvedores pudessem realizar a manutenção.
+O Sistema de Apoio à Atividade Parlamentar é um software que integra funcionalidades diversas, tais como serviços de mala direta, gerenciador de tarefas, grupos e organizações das casas legislativas do país. Atualmente esse software é mantido em python/zope, entretanto o Interlegis especializou-se em desenvolvimento com python/django. Esta diferença fez com que as despesas, tanto por tempo ou dinheiro, fossem demasiadamente grandes para que os Desenvolvedores pudessem realizar a manutenção.
 
 # 4. Restrições do Projeto
 
-* Deve ter seu código final em python com framework web Django
-* O sistema deve funcionar no Sistema Operacional Ubuntu. 
+* Deve ter seu código final em python com framework web Django;
+* O sistema deve funcionar no Sistema Operacional Ubuntu;
 * O sistema deve ser construído utilizando ferramentas de software livre. 
 
 # 5. Riscos do Projeto
@@ -30,7 +30,7 @@ O Sistema de Apoio à Atividade Parlamentar é um software que integra funcional
 
 # 6. Custos do Projeto
 
-De acordo com o relatório de gestão da Universidade de Brasília (UnB), um aluno de Engenharia de Software gera a despesa de R$ 11.020,00 por ano e, em média, um aluno cursa por volta de 6 matérias de 4 créditos por semestre, totalizando 48 créditos por ano. Levando em consideração o Guia do Calouro da Universidade de Brasília, um semestre letivo é de 17 semanas e uma disciplina de 4 créditos tem a carga equivalente de 60 horas, portanto, cada crédito se equivale a 15 horas com o custo de aproximadamente R$ 15,30 por hora. A tabela abaixo demonstra o custo estimado do projeto para a carga de trabalho de 10 horas semanais para todos os 9 integrantes da equipe durante o período de um semestre.
+De acordo com o relatório de gestão da Universidade de Brasília (UnB), um aluno de Engenharia de Software gera a despesa de R$ 11.020,00 por ano e, em média, um aluno cursa por volta de 6 matérias de 4 créditos por semestre, totalizando 48 créditos por ano. Levando em consideração o Guia do Calouro da Universidade de Brasília, um semestre letivo possui 17 semanas e uma disciplina de 4 créditos tem a carga equivalente de 60 horas, portanto, cada crédito se equivale a 15 horas, com o custo de aproximadamente R$ 15,30 por hora. A tabela abaixo exibe o custo estimado do projeto para a carga de trabalho de 10 horas semanais para todos os 9 integrantes da equipe durante o período de um semestre.
 
 | Recurso      | Custo (R$) | 
 |------------|--------|
@@ -60,7 +60,7 @@ De acordo com o relatório de gestão da Universidade de Brasília (UnB), um alu
 
 | Nome                  | E-mail                     | Github              |
 |-----------------------|----------------------------|---------------------|
-|André Bedran|||
+|André Bedran|affbedran@gmail.com|[@affbedran](https://github.com/affbedran)|
 |Matheus de Morais |mateusmorais@hotmail.com.br|[@mateusdemorais](https://github.com/mateusdemorais)|
 |Renata F. Souza |renata.rfsouza@gmail.com|[@Renatafsouza](https://github.com/Renatafsouza)|
 |Gabriela Gama|gabrielaalvesdagama@gmail.com|[@gag2502](https://github.com/gag2502)| 
@@ -71,7 +71,7 @@ De acordo com o relatório de gestão da Universidade de Brasília (UnB), um alu
 
 | Nome                  | Disciplina | E-mail                     | Github              |
 |-----------------------|:----------:|----------------------------|---------------------|
-|Marcelo Cristiano| MDS|||
+|Marcelo Cristiano| MDS|marceloabk@hotmail.com |@marceloabk|
 |Jônnatas|GPP|jonatas_lenon@hotmail.com |@jonnatas|
 
 ## 7.3. Docente
@@ -90,6 +90,3 @@ Marcio Mazza <mazza@interlegis.leg.br>
 # 8. Produto do Projeto
 
 Software com funcionalidades que se assemelhem as do produto atual. 
-
-
-## 8.1 Requisitos de alto nível
