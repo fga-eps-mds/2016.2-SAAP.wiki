@@ -8,9 +8,9 @@ Isso envolve principalmente o gerenciamento das interações de parlamentares co
 
 Mantém controle de acesso dos usuários por meio de registro de nomes e senhas com atribuição de perfil.
 
-O sistema é desenvolvido de forma evolutiva e incorpora as sugestões e recomendações feitas pelos membros da Comunidade Interlegis. Utiliza ferramentas em software livre, licenciadas, como Python/Zope/Plone, sistema operacional Linux, distribuição Ubuntu, possibilitando que casa legislativa tenha uma solução sem custos de licença. Outra vantagem significativa, decorrente do uso de software livre, é o acesso ao código fonte do produto, disponível para eventuais customizações que a Casa ou o parlamentar queira realizar no produto.
+O sistema é desenvolvido de forma evolutiva e incorpora as sugestões e recomendações feitas pelos membros da Comunidade Interlegis. Utiliza ferramentas em software livre, licenciadas, como Python/Zope, sistema operacional Linux, distribuição Ubuntu, possibilitando que casa legislativa tenha uma solução sem custos de licença. Outra vantagem significativa, decorrente do uso de software livre, é o acesso ao código fonte do produto, disponível para eventuais customizações que a Casa ou o parlamentar queira realizar no produto.
 
-Em GPP e MDS iremos migrar o SAAP de python/zope plone para python/django para facilitar manutenibilidade e qualidade do código e evoluir incluindo novas funcionalidades.
+Em GPP e MDS iremos migrar o SAAP de python/zope para python/django para facilitar manutenibilidade e qualidade do código e evoluir incluindo novas funcionalidades.
 
 
 # Links Úteis
