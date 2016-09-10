@@ -129,8 +129,9 @@ Gerencia e cadastra todos os eventos e tarefas do seu respectivo gabinete.
 
 Responsável por criar, visualizar, editar e deletar seu próprio cadastro. Pode enviar um ou mais tickets a um administrador de gabinete.
 
-**Diagrama de caso de uso**
-![Diagrama de Casos de uso](http://i.imgur.com/rWMCOeZ.png)
+**Diagramas de Casos de Uso**
+
+Clique [aqui](https://github.com/fga-gpp-mds/2016.2-SAAP/wiki/Diagrama-de-Casos-de-Uso) para acessar.
 
 ##Realizações de Casos de Uso
 
