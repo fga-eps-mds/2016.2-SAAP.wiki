@@ -170,4 +170,4 @@ O diagrama abaixo descreve o modo como o sistema será implementado:
 
 ![Diagrama de Classes](http://i.imgur.com/GvFTz1Rg.png)
 
-Pode-se fazer o download do diagrama de classes por meio desse link :  [Diagrama de Classes](http://i.imgur.com/GvFTz1Rg.png)
+Pode-se fazer o download do diagrama de classes clicando [aqui](http://i.imgur.com/GvFTz1Rg.png).
