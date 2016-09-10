@@ -23,13 +23,12 @@
 **Pós-Condição:**
 * Cadastro de Cidadão não é efetuado.
 * Mensagem de erro informando o campo que foi deixado em branco.
-* Mensagem de alerta "Campo obri
+* Mensagem de alerta "Campo obrigatório em branco".
 
 **Pós-Condição:**
 * Cadastro de Cidadão não é efetuado.
 * Mensagem de erro informando o campo que foi deixado em branco.
 * Mensagem de alerta "Campo obrigatório em branco".
-gatório em branco".
 
 **Dados Necessários:**
 * Nome Completo.
@@ -185,7 +184,6 @@ gatório em branco".
 
 **Dados Necessários:**
 * Unidade Federativa.
-
 
 
 
