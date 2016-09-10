@@ -49,52 +49,52 @@ Os conteúdos exibidos, devem se adequar ao tamanho da tela.
 
 ###Acessadar por todos os usuários
 
-* Tela Inicial
-* Tela de Cadastro Cidadão
-* Tela de Login
+* Tela Inicial;
+* Tela de Cadastro Cidadão;
+* Tela de Login.
 
 ###Acessadas pelos cidadãos
 
-* Tela de Editar Cidadão
-* Tela do Perfil do Cidadão
-* Tela de Tickets enviados
-* Tela de Enviar Ticket
+* Tela de Editar Cidadão;
+* Tela do Perfil do Cidadão;
+* Tela de Tickets Enviados;
+* Tela de Enviar Ticket.
 
 ###Acessadas pelos Administradores do Gabinete
 
-* Tela de Editar Organizador
-* Tela Adicionar Organizador
-* Tela de Organizador  
-* Tela de Documentos
-* Tela de Boletim Eletrônico 
-* Tela de criar Documento
-* Tela de criar Template
-* Tela Editar Template
-* Tela de gerencia de Tickets
+* Tela de Editar Organizador;
+* Tela Adicionar Organizador;
+* Tela de Organizador;
+* Tela de Documentos;
+* Tela de Boletim Eletrônico;
+* Tela de criar Documento;
+* Tela de criar Template;
+* Tela Editar Template;
+* Tela de Gerenciamento de Tickets.
 
 ###Acessadas pelos Administradores de Sistema
 
-* Tela de criar Gabinete
-* Tela de editar Gabinete
-* Tela de adicionar Administrador de Gabinete
-* Tela de enviar Boletim Eletrônico
+* Tela de criar Gabinete;
+* Tela de editar Gabinete;
+* Tela de adicionar Administrador de Gabinete;
+* Tela de enviar Boletim Eletrônico.
 
 
 ###Acessadas pelos Organizadores de Contatos
 
-* Tela de criar Contato
-* Tela de editar Contato
-* Tela de criar Grupo de Contatos
-* Tela de editar Grupo de Contatos
+* Tela de criar Contato;
+* Tela de editar Contato;
+* Tela de criar Grupo de Contatos;
+* Tela de editar Grupo de Contatos.
 
 ##Interfaces de Hardware
 
-* Computador
+* Computador.
 
 ##Interfaces de Software
 
-* Sistema Operacional Linux
-* Servidor baseado em nuvem com suporte a REST/SOAP API
+* Sistema Operacional Linux;
+* Servidor baseado em nuvem com suporte a REST/SOAP API.
 
 #Requisitos de Licenciamento 
 
