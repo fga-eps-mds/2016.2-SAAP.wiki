@@ -5,9 +5,9 @@ Na construção de software é comum que o escopo não seja de conhecimento comu
 
 |Termo| Significado| Uso comum|
 | :---: | --- | :---: |
-| CRUD | Create, Read, Update e Delete na língua Inglesa | - |
-| SAAP | Sistema de Apoio a Atividade Parlamentar | - |
-| Parlamentares | Um membro de um parlamento, o qual exerce o poder legislativo | - |
-| MDS | Método de desenvolvimento de Software | - |
-| GPP | Gestão de Portifolios e Projetos de Software | - |
-| API | Interface de Programação de Aplicativos | - |
+| CRUD | Create, Read, Update e Delete na língua Inglesa. | - |
+| SAAP | Sistema de Apoio a Atividade Parlamentar. | - |
+| Parlamentares | Um membro de um parlamento, o qual exerce o poder legislativo. | - |
+| MDS | Método de desenvolvimento de Software. | - |
+| GPP | Gestão de Portifolios e Projetos de Software. | - |
+| API | Interface de Programação de Aplicativos. | - |
