@@ -6,53 +6,43 @@
 
 #### Python
 
-A primeira iniciativa que ja foi tomada para o treinamento da linguagem python da equipe de MDS foi o de passar um [curso](https://www.codecademy.com/pt-BR/learn/python) do Code Academy para que eles façam todas as tarefas.
+Para o treinamento da equipe de MDS, a primeira iniciativa foi definir um [curso do Code Academy](https://www.codecademy.com/pt-BR/learn/python) para o treinamento da linguagem python. Este curso possui tarefas atômicas e desenvolvem conceitos importantes, com incrementos pequenos.
 
-Essas tarefas são bem atômicas e desenvolvem conceitos importantes e com incrementos pequenos.
-
-Dessa maneira criamos um [repositório](https://github.com/Rapifire/python-git) para que a equipe faça commits de suas tarefas, cada um em sua [branch](https://github.com/Rapifire/python-git/tree/Renata), para que possamos seguir o progresso de cada integrante.
+Dessa maneira foi criado um [repositório](https://github.com/Rapifire/python-git) onde a equipe efetuaria os commits de suas tarefas, cada um em sua branch (como [esta](https://github.com/Rapifire/python-git/tree/Renata)) para que toda a equipe pudesse acompanhar o progresso de cada integrante.
 
 #### Django
 
-Seguindo a mesma lógica, indicamos o [tutorial oficial do Django](https://docs.djangoproject.com/pt-br/1.10/intro/tutorial01/) para que os integrantes commitem seu progresso em um [repositório](https://github.com/Treinamento-MDS/DjangoTuto/tree/master), e dessa forma possamos acompanhar o desempenho e necessidades de cada um.
+Seguindo a mesma lógica, foi indicado o [tutorial oficial do Django](https://docs.djangoproject.com/pt-br/1.10/intro/tutorial01/) e também foi criado um [repositório](https://github.com/Treinamento-MDS/DjangoTuto/tree/master) para que os integrantes commitem seu progresso no decorrer dela, para que dessa forma o time pudesse acompanhar o desempenho e as necessidades de cada um integrante.
 
-### Treinamento Presencial e em Conjunto (Linguagens)
+### Treinamento Presencial e em Conjunto
 
-Teremos todas as semanas, aos sábados, encontros com toda a equipe de GPP e MDS. Nesses encontros iremos oferecer suporte presencial a todo o grupo. Além disso planejamos ministrar pequenos seminários a respeito das linguagens, e Dojos, para rotacionar o treinamento.
+Cão realizadas todas as semanas, às terças-feiras e aos sábados, encontros com toda a equipe de GPP e MDS. Nesses encontros é oferecido suporte presencial a todo o grupo e também pequenos seminários a respeito das linguagens de programação e Dojos, para rotacionar o treinamento.
 
-## Treinamento de git (GCS em geral)
+## Treinamento de Git e GCS
 
-A maioria da equipe já possui experiência, pelo menos básica, de como utilizar gerencia de configuração e mudanças através do git e github. Mas pretendemos chegar em um nível de maturidade suficiente para usar políticas de Branchs que maximizem o desenvolvimento.
+A maioria da equipe já possuía experiência prévia, pelo menos básica, de gerencia de configuração e mudanças através do git e Github, mas o objetivo é chegar em um nível de maturidade alto o suficiente para usar políticas de branches que maximizem o desenvolvimento. 
 
-Dessa forma, iremos redigir manuais de utilização, e workflows para que todos sigam um padrão ao fazer modificações no código, e para que haja revisão efetiva das mudanças.
+Dessa forma, serão redigidos manuais de utilização e workflows, para que todos sigam um padrão ao fazer modificações no código e que haja revisão efetiva das mudanças. Há planejado também a promoção de dojos de git avançado para o fortalecimento de conhecimentos referentes a squash de commits, boas práticas, rebases, entre outros, e uma situação típica de conflito e rebase será mostrada na primeira reunião de treinamento.
 
-Um workflow preliminar se encontra [nesse](https://github.com/fga-gpp-mds/2016.2-Time09/wiki/Pol%C3%ADticas-de-Branchs) link da wiki.
+Além de gerencia de mudanças, irão ser aplicadas técnicas de GCS referentes a automatização de configuração de ambientes, tanto de desenvolvimento local, quanto de desenvolvimento em Homologação e em Produção, e para isso utilizaremos Vagrant, para orquestrar ambientes locais, Openbox, para levantar os ambientes virtualizados, Chef, para automatizar a configuração dos ambientes, e Digital Ocean, para ambientes de Homologação e produção. Isso requer que sejam criados manuais de utilização, e suporte presencial em nossas reuniões.
 
-### Treinamento Presencial e em Conjunto (Git - GCS)
-
-Assim como o treinamento em conjunto das linguagens, pretendemos promover Dojos de git mais avançado, fortalecendo conhecimentos referentes a squash de commits, boas práticas, rebases etc.
-
-Para fixar a prática de utilização do git, uma situação típica de conflito e rebase será mostrada na primeira reunião de treinamento.
-
-Além de gerencia de mudanças, pretendemos aplicar técnicas de GCS referentes a automatização de configuração de ambientes, tanto de desenvolvimento local, quanto de desenvolvimento em Homologação e em Produção.
-
-Para isso utilizaremos Vagrant, para orquestrar ambientes locais, openbox para levantar os ambientes virtualizados, Cehf, para automatizar a configuração dos ambientes, e Digital Ocean para ambientes de Homologação e produção. Isso requere que façamos manuais de utilização, e suporte presencial em nossas reuniões.
+Um workflow preliminar se encontra [neste link](https://github.com/fga-gpp-mds/2016.2-Time09/wiki/Pol%C3%ADticas-de-Branchs) da wiki.
 
 ## Treinamento de Metodologia
 
-Para forçar alguns aspectos de cada metodologia estudada por MDS, inicialmente iremos estipular Papéis para que eles executem, e entendam, dessa forma, o workflow de diversas perspectivas.
+Para forçar alguns aspectos de cada metodologia estudada por MDS, inicialmente serão estipulados papéis para que eles executem e entendam e, dessa forma, vivenciem o workflow de diversas perspectivas.
 
-Inicialmente pensamos em estipular os seguintes papéis:
+Inicialmente os seguintes papéis serão estipulados:
 
-* Desenvolvedor (Todos sempre serão)
-* Designer de Testes e Tester (pensamos em colocar uma só pessoa para esse papel)
-* Designer (arte, interação, views)
-* Updater (algumas revisões de mudanças e responsável por passar informações para canais oficiais)
-* Especificador de Requisitos
+* Desenvolvedor (Todos);
+* Designer de Testes e Testador;
+* Designer;
+* Atualizador;
+* Especificador de Requisitos.
 
 
 ## Treinamento de Testes
 
-Os testes iniciais serão feitos por GPP, até que se obtenha 20% de cobertura de uma boa porção de código. Após essa marca, iremos passar o desenvolvimento de testes para a equipe de MDS.
+Os testes iniciais serão feitos por GPP, até que se obtenha 20% de cobertura de uma quantidade considerável de código. Após essa marca ser atingida, será passado o desenvolvimento de testes para a equipe de MDS.
 
-Para preparar MDS para fazer testes, realizaremos dojos em horário de reunião, aos sábados. Também passaremos material para estudo, direto dos tutoriais do django.
+Para preparar MDS para fazer testes, serão passados material para estudo, direto dos tutoriais do django, e serão realizados dojos em horário de reunião.
