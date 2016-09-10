@@ -22,6 +22,16 @@ De acordo com o Relatório de Gestão da UnB do ano de 2015, o custo anual de um
 ## 2.2 Definir o Orçamento
 É o processo de agregação  dos custos estimados de atividades individuais ou pacotes de trabalho. Tal determinação ocorrerá tendo por base os custo das aquisições necessárias ao projeto, e ao custo dos recursos humanos.
 
+| Recurso | Quantidade | Valor (R$) | Valor Total (R$) |
+|---------|-----------|------------|---------|
+| Desenvolvedor | 5 Desenvolvedores | R$15,30 | R$76,50 |
+| Gerente | 4 Gerentes | R$15,30 | R$61,20 |
+| Notebook | 9 Máquinas |||
+| Servidor Digital Ocean | 2 Hospedagens |||
+| Internet | 1 Rede | R$160,08| R$160,08 |
+| Espaço Físico | 1 Ambiente | R$750,00 | R$750,00 |
+
+
 ## 2.3 Controlar os Custos
 É o processo de monitoramento dos custos, para atualização do orçamento e gerenciamento das mudanças que possam ocorrer durante o andamento do projeto.
 
