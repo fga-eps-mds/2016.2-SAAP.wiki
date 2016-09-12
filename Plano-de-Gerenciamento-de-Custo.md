@@ -26,12 +26,24 @@ De acordo com o Relatório de Gestão da UnB do ano de 2015, o custo anual de um
 |---------|-----------|------------|---------|
 | Desenvolvedor | 5 Desenvolvedores | R$15,30 | R$76,50 |
 | Gerente | 4 Gerentes | R$15,30 | R$61,20 |
-| Notebook | 9 Máquinas |||
-| Servidor Digital Ocean | 2 Hospedagens |||
+| Notebook | 9 Máquinas | _Os valores individuais variam de acordo com a máquina de cada membro_ | R$43.500,00 |
+| Servidor Digital Ocean | 2 Hospedagens | R$40,00| R$80,00 |
 | Internet | 1 Rede | R$160,08| R$160,08 |
 | Espaço Físico | 1 Ambiente | R$750,00 | R$750,00 |
 
 
 ## 2.3 Controlar os Custos
-É o processo de monitoramento dos custos, para atualização do orçamento e gerenciamento das mudanças que possam ocorrer durante o andamento do projeto.
+É o processo de monitoramento dos custos, para atualização do orçamento e gerenciamento das mudanças que possam ocorrer durante o andamento do projeto. Tal acompanhamento será feito de acordo com o valor agreado, e seguirá os seguintes índices:
+
+| Item de Custo | Descrição | Parâmetros | Fórmula |
+|---------|-----------|------------|---------|
+| ACWP | Custo Real. Refere-se ao custo orçado do trabalho executado.  | _Não se aplica_ | _Não se aplica_ |
+| BCWP | Valor Agregado. Refere-se ao custo real do trabalho executado .| _Não se aplica_ | Esforço x Trabalho Planejado |
+| BCWS | Valor Planejado. Refere-se ao custo orçado do trabalho agendado. | _Não se aplica_ | _Não se aplica_ |
+| SV (Schedule Variance) | Variação de Cronograma | SV > 0 Adiantado: Projeto; SV < 0: Projeto Atrasado | BCWP - BCWS |
+| CV (Cost Variance) | Refere-se à variação do custo do projeto. | CV > 0: Valor Agregado < Valor Planejado; CV < 0: Valor Agregado < Valor Gasto no Projeto | BCWP - ACWP |
+| CPI | Refere-se ao índice de desempenho dos custos | CPI > 1: Menor que o planejado; CPI = 1: Conforma planejado; CPI < 1 : Custo maior que o planejado. | BCWP/ACWP |
+| SPI (Schedule Performance Index) | Refere-se ao índice de desempenho de prazos. | SPI > 1: Adiantado; SPI < 1: Atrasado; SPI = 1: Em dia| BCWP/BCWS |
+
+
 
