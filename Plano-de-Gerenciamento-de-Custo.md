@@ -45,5 +45,5 @@ De acordo com o Relatório de Gestão da UnB do ano de 2015, o custo anual de um
 | CPI | Refere-se ao índice de desempenho dos custos | CPI > 1: Menor que o planejado; CPI = 1: Conforma planejado; CPI < 1 : Custo maior que o planejado. | BCWP/ACWP |
 | SPI (Schedule Performance Index) | Refere-se ao índice de desempenho de prazos. | SPI > 1: Adiantado; SPI < 1: Atrasado; SPI = 1: Em dia| BCWP/BCWS |
 
-
-
+# 3. Documentação e Ferramentas
+Foram coletadas por meio de planilhas na ferramenta Google Drive, as horas gastas por cada integrante para a realização de uma determinada atividade, sendo registradas também, as estimativas otimistas e pessimistas de tempo, para a realização desta mesma atividade.
