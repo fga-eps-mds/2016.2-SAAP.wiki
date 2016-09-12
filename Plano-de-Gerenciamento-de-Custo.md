@@ -14,8 +14,8 @@ De acordo com o Relatório de Gestão da UnB do ano de 2015, o custo anual de um
 |---------|-----------|------------|---------|
 | Desenvolvedor | Aluno de Métodos de Desenvolvimento de Software| R$15,30 | Hora |
 | Gerente | Aluno de Gestão de Portfólio e Porjeto de Software | R$15,30 | Hora |
-| Notebook ||||
-| Servidor Digital Ocean ||||
+| Notebook | Principal ferramente de gestores e desenvolvedores |  _Os valores individuais variam de acordo com a máquina de cada membro_ | _Não se aplica_ |
+| Servidor Digital Ocean |  | R$40,00 | Mês | 
 | Internet | Internet banda larga de 4 MB| R$160,08| Mês |
 | Espaço Físico | Espaço utilizado pela equipe para o desenvolvimento do projeto | R$750,00 | Mês |
 
