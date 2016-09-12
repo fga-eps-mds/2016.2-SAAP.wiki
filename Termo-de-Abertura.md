@@ -42,7 +42,7 @@ De acordo com o relatório de gestão da Universidade de Brasília (UnB), um alu
 
 
 
-# 7. Stakholders (Partes interessadas)
+# 7. Stakeholders (Partes interessadas)
 
 ## 7.1. Gestão de Portfólios e Projetos - Equipe
 
