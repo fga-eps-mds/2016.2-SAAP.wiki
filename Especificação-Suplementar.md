@@ -47,7 +47,7 @@ Os conteúdos exibidos, devem se adequar ao tamanho da tela.
 
 ##Interfaces do Usuário
 
-###Acessadar por todos os usuários
+###Acessadas por todos os usuários
 
 * Tela Inicial;
 * Tela de Cadastro Cidadão;
@@ -56,7 +56,7 @@ Os conteúdos exibidos, devem se adequar ao tamanho da tela.
 ###Acessadas pelos cidadãos
 
 * Tela de Editar Cidadão;
-* Tela do Perfil do Cidadão;
+* Tela de Perfil do Cidadão;
 * Tela de Tickets Enviados;
 * Tela de Enviar Ticket.
 
