@@ -127,6 +127,10 @@ A proposta do produto é oferecer ao usuário a melhor experiência de uso poss�
 
 [Clique aqui para voltar ao índice](#Índice)
 
+### Principal Concorrente: Gespar
+
+O Gespar é um sistema de gestão parlamentar que tem por foco facilitar o gerenciamento de processos e interações entre pessoas na Casa Legislativa. O sistema inclui várias funcionalidades de suporte, que estão descritas abaixo em uma tabela comparativa, tomando como referência o SAAP.
+
 | Funcionalidades | **Gespar** | **SAAP** | 
 | :-------------: | :--------: | :------: |
 | Sistema Web | X | X |
@@ -138,7 +142,7 @@ A proposta do produto é oferecer ao usuário a melhor experiência de uso poss�
 | Gerenciamento de Usuários | X | X |
 | Ferramenta de acompanhamento de demandas | X | X |
 | Software Livre |  | X |
-
+| Participação do Cidadão em Pautas e Projetos |  | X |
 # Visão Geral do Produto
 
 ## Perspectiva do Produto
