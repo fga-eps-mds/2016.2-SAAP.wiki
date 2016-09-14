@@ -66,50 +66,37 @@ O fluxo básico começa quando o ator seleciona a opção de criar um cadastro c
 
 **Ator Primário:** Administrador de Gabinete.
 
-**Ator(es) Secundário(s):** Não existe(m).
-
-**Pré-condições:** O ator deve estar logado no sistema.
+**Pré-condições:** O ator deve estar logado no sistema, Para que um organizador seja visualizado, editado ou removido, é necessário que se crie um organizador antes.
 
 **Pós-condições:** Organizador criado, editado ou removido. Ou nenhuma, para a visualização de gabinete.
 
-**Regras de Negócio:**
-
-**[RN01]** - Para que um organizador seja visualizado, editado ou removido, é necessário que se crie um organizador antes.
-
 **Fluxo básico:**
 
-O fluxo básico é iniciado quando o ator seleciona a opção de criar um novo organizador:
+    1. O ator seleciona a opção de criar um novo organizador.
+    2. O ator preenche as informações requisitadas pelo sistema. [Ver RN06]
+    3. O sistema verifica as informações.[Ver RN07]
+    4. O organizador é criado pelo sistema.
+    5. O caso de uso é encerrado.[Ver FA01]
 
-    1. O ator seleciona a opção de criar um organizador.
-    2. O ator preenche as informações requisitadas pelo sistema, inclusive escolhendo o tipo de organizador (de Agenda ou de Contatos).
-    3. O organizador é criado pelo sistema.
-    4. O caso de uso é encerrado.
+**Fluxo alternativo FA01: Visualizar Organizadores**
 
-**Fluxo alternativo FA01:**
-
-O fluxo alternativo FA01 é iniciado quando o ator seleciona a opção de visualizar um organizador:
-
-    1. O ator seleciona a opção de visualizar um organizador [FE01].
+    1. O ator seleciona a opção de visualizar um organizador [FE01]. 
     2. O sistema exibe os organizadores existentes.
-    3. O ator escolhe um dos organizadores para visualizar.
+    3. O ator seleciona um dos organizadores para visualizar.
     4. O sistema exibe as informações do organizador selecionado.
     5. O caso de uso é encerrado.
 
-**Fluxo alternativo FA02:**
-
-O fluxo alternativo FA02 é iniciado quando o ator seleciona a opção de editar um organizador:
+**Fluxo alternativo FA02: Editar Organizadores**
 
     1. O ator seleciona a opção de editar um organizador [FE01].
     2. O sistema exibe os organizadores existentes.
-    3. O ator escolhe um dos organizadores para editar.
-    4. O sistema exibe as informações do organizador selecionado de forma editável.
+    3. O ator seleciona um dos organizadores para editar.
+    4. O sistema exibe as informações do organizador selecionado de forma editável.[Ver RN08]
     5. O ator realiza as alterações.
     6. As alterações são registradas pelo sistema.
     7. O caso de uso é encerrado.
 
-**Fluxo alternativo FA03:**
-
-O fluxo alternativo FA03 é iniciado quando o ator seleciona a opção de remover um organizador:
+**Fluxo alternativo FA03: Remover Organizadores**
 
     1. O ator seleciona a opção de remover um organizador [FE01].
     2. O sistema exibe os organizadores existentes.
@@ -132,19 +119,11 @@ Caso não exista nenhum organizador cadastrado [RN01]:
 
 **Ator Primário:** Cidadão.
 
-**Ator(es) Secundário(s):** Não existe(m).
-
-**Pré-condições:** O ator deve estar logado no sistema.
+**Pré-condições:** 
+- O ator deve estar logado no sistema
+- Deve existir algum gabinete.
 
 **Pós-condições:** Ticket enviado.
-
-**Regras de Negócio:**
-
-**[RN01]** - Deve existir algum gabinete.
-
-**[RN02]** - O ticket deve ter um título.
-
-**[RN03]** - O ticket deve ter corpo (não nulo).
 
 **Fluxo básico:**
 
@@ -152,19 +131,14 @@ O fluxo básico é iniciado quando o ator seleciona a opção de enviar um novo 
 
     1. O ator seleciona a opção de enviar um novo ticket.
     2. O ator seleciona um dos gabinetes para enviar o ticket [FE01].
-    3. O ator especifica o título do ticker [RN02].
-    4. O ator digita o texto a compor o ticket [RN03].
+    3. O ator especifica o título do ticker [RN12].
+    4. O ator digita o texto a compor o ticket [RN13].
     5. O sistema envia o documento para o gabinete selecionado.
     6. O caso de uso é encerrado.
 
 **Fluxo alternativo:** Não existem fluxos alternativos para este caso de uso.
 
-**Fluxo de exceção FE01:**
-
-Caso não exista nenhum gabinete cadastrado [RN01]:
-
-    1. O sistema informa ao ator que não existe nenhum gabinete cadastrado.
-    2. O sistema vai para o último passo do fluxo alternativo que estava (somente FA01, FA02 e FA03).
+**Fluxo de exceção: **Não existem Fluxos de Exceção para este caso de uso.
 
 # UC4 - Manter Contato
 
@@ -174,51 +148,34 @@ Caso não exista nenhum gabinete cadastrado [RN01]:
 
 **Ator Primário:** Organizador de Contatos
 
-**Ator(es) Secundário(s):** Não existem.
-
-**Pré-condições:** O ator deve estar logado no sistema
+**Pré-condições:** 
+- O ator deve estar logado no sistema. 
+- Devem haver contatos no sistema
 
 **Pós-condições:** O sistema deve realizar as funções CRUD de acordo com o fluxo selecionado pelo usuário.
-
-**Regras de Negócio:** 
-
-**[RN01]** - Para que um contato seja deletado ou removido, deve haver algum contato cadastrado no sistema.
 
 **Fluxo básico:**
 
 O fluxo básico se inicia quando o ator seleciona a opção de criar um contato no sistema.
 
     1. O ator preenche as informações do contato.
+    2. O sistema verifica as informações. [Ver RN11]
     2. O sistema salva o contato.
     3. O fluxo básico é encerrado.
 
-**Fluxo alternativo [FA01]:**
-
-O **[FA01]** se inicia quando o ator seleciona a opção de editar um contato.
+**Fluxo alternativo [FA01]: Editar Contatos**
 
     1. O ator preenche os campos que deseja atualizar.
     2. O sistema atualiza os campos preenchidos.
     3. O sistema pula para o passo 3 do fluxo básico
 
-**Fluxo alternativo [FA02]:**
-
-O **[FA02]** se inicia quando o ator seleciona a opção de remover um contato.
+**Fluxo alternativo [FA02]: Remover Contatos**
 
     1. O ator seleciona os contatos que deseja remover.
     2. O sistema verifica se o ator deseja remover os contatos selecionados e os remove.
     3. O sistema pula para o passo 3 do fluxo básico.
 
-**Fluxo alternativo [FA03]:**
-
-O **[FA03]** se inicia quando o ator seleciona a opção de deletar um contato.
-
-    1. O ator seleciona os contatos que deseja deletar.
-    2. O sistema verifica se o ator deseja deletar os contatos selecionados e os deleta.
-    3. O sistema pula para o passo 3 do fluxo básico.
-
-**Fluxo de exceção [FE01]:**
-
-O **[FE01]** se inicia se o ator selecionar o **[FA02]** ou o **[FA03]** sem um contato previamente cadastrado no sistema.
+**Fluxo de exceção [FE01]: Visualizar contatos sem prévia existência de um**
 
     1. O sistema informa que não há contatos cadastrados.
     2. O sistema pula para o passo 3 do fluxo básico.
