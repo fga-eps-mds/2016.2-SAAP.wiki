@@ -45,17 +45,17 @@
 # Índice
 
 1. [Introdução](#introdução)
-2. [Referências](#referências)
-3. [Descrição do Problema](#descrição-do-problema)
-4. [Sentença de Posição do Produto](#sentença-de-posição-do-produto)
-5. [Resumo dos Envolvidos](#resumo-dos-envolvidos)
-6. [Resumo dos Usuários](#resumo-dos-usuários)
-7. [Ambiente do Usuário](#ambiente-do-usuário)
-8. [Alternativas e Concorrência](#alternativas-e-concorrência)
-9. [Perspectiva do Produto](#perspectiva-do-produto)
-10. [Suposições e Dependências](#suposições-e-dependências)
-11. [Principais Requisitos](#principais-requisitos)
-12. [Recursos do Produto](#recursos-do-produto)
+2. [Descrição do Problema](#descrição-do-problema)
+3. [Sentença de Posição do Produto](#sentença-de-posição-do-produto)
+4. [Resumo dos Envolvidos](#resumo-dos-envolvidos)
+5. [Resumo dos Usuários](#resumo-dos-usuários)
+6. [Ambiente do Usuário](#ambiente-do-usuário)
+7. [Alternativas e Concorrência](#alternativas-e-concorrência)
+8. [Perspectiva do Produto](#perspectiva-do-produto)
+9. [Suposições e Dependências](#suposições-e-dependências)
+10. [Principais Requisitos](#principais-requisitos)
+11. [Recursos do Produto](#recursos-do-produto)
+12. [Referências Bibliográficas](#referências-bibliográficas)
 
 # Introdução
 
@@ -121,7 +121,7 @@ O usuário, como cidadão cadastrado no sistema, pode participar ativamente junt
 
 [Clique aqui para voltar ao índice](#Índice)
 
-A proposta do produto é oferecer ao usuário a melhor experiência de uso possível. Deseja-se desenvolver uma interface limpa, objetiva e de fácil interação com o usuário, assim tentando ao máximo propor clareza às funcionalidades da aplicação. O SAAP estará disponível na plataforma digital, e será necessário um navegador, como o Google Chrome ou o Mozilla Firefox para acessá-lo.  
+O SAAP é uma aplicação web e estará disponível para acesso através da internet, onde será necessário um navegador, como o Google Chrome ou o Mozilla Firefox.
 
 ## Alternativas e Concorrência
 
@@ -149,9 +149,11 @@ O Gespar é um sistema de gestão parlamentar que tem por foco facilitar o geren
 
 [Clique aqui para voltar ao índice](#Índice)
 
-A atividade parlamentar abrange inumeras interações entre pessoas, grupos e organizações com parlamentares, nas diversas Casas Legislativas do país. Além disso, inclui também serviços de escritório como emissão de mala direta, correspondências, cadastro de demandas, acompanhamento de projetos e entre outros serviços. Faz-se necessário, portanto, um sistema que gerêncie essas interações e serviços e o SAAP - Serviço de Apoio a Atividade Parlamentar supre justamente essa necessidade.
+A atividade parlamentar abrange inumeras interações entre pessoas, grupos e organizações com parlamentares, nas diversas Casas Legislativas do país. Além disso, inclui também serviços de escritório como emissão de mala direta, correspondências, cadastro de demandas, acompanhamento de projetos e entre outros serviços. Faz-se necessário, portanto, um sistema que gerêncie essas interações e serviços e o SAAP - Sistema de Apoio à Atividade Parlamentar supre justamente essa necessidade.
 
-O objetivo do SAAP é fornecer um conjunto de funcionalidades integradas que facilite e melhore as tarefas realizada pelos parlamentares. 
+O objetivo do SAAP é fornecer um conjunto de funcionalidades integradas que facilite e melhore as tarefas realizada pelos parlamentares e que permita que o cidadão se comunique com os parlamentares.
+
+O sistema promoverá tais facilidades através de ferramentas as quais permitirão que o parlamentar gerencie sua agenda de eventos, contatos, envie documentos (cartas e ofícios), emita boletins eletrônicos para seus contatos etc. O cidadão terá a possibilidade de entrar em contato com os parlamentares através do envio de tickets, e o parlamentar que recebeu o ticket terá a opção de respondê-lo.
 
 ## Suposições e Dependências
 
