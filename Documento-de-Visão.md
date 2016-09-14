@@ -75,7 +75,7 @@ O usuário, como cidadão cadastrado no sistema, pode participar ativamente junt
 
 |**O problema de** |Falta de organização das atividades realizadas pelos parlamentares. |
 | :---: | :---: |
-| **Afeta** | Parlamentares e partes que interagem com eles. |
+| **Afeta** | Parlamentares, cidadãos e pessoas jurídicas que interagem com eles. |
 | **Cujo impacto é** | Dificuldade de interação entre parlamentares, pessoas, grupos e organizações. |
 | **Uma boa solução seria** | Construir um software que gerencie essas interações de forma eficaz. |
 
