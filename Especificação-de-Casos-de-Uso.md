@@ -18,64 +18,45 @@
 
 **Ator(es) Secundário(s):** Administrador do Sistema.
 
-**Pré-condições:** O ator deve estar logado no sistema caso seja um Administrador de Sistema. Caso contrário, não há pré-condições.
+**Pré-condições:** 
+- O ator deve estar logado no sistema caso seja um Administrador de Sistema. Caso contrário, não há pré-condições.
+-  Para se cadastrar, é necessário que o cidadão não possua um cadastro válido no sistema
 
 **Pós-condições:** Cadastro válido de um cidadão específico no sistema.
-
-**Regras de Negócio:** 
-
-**[RN01]** - Para se cadastrar, é necessário que o cidadão não possua um cadastro válido no sistema.
-
-**[RN02]** - Apenas o Administrador de Sistema pode deletar o cadastro de um cidadão.
 
 **Fluxo básico:**
 
 O fluxo básico começa quando o ator seleciona a opção de criar um cadastro como cidadão no sistema.
 
-    1. O ator preenche as informações requisitadas pelo sistema.
-    2. O sistema valida as informações fornecidas e cria o cadastro do ator.
-    3. O sistema mostra ao usuário a tela de login.
-    4. O fluxo básico é encerrado.
+    1. O ator acessa a página principal do sistema.[Ver FA01~FA03]
+    2. O ator acessa a área de cadastro.
+    3. O ator preenche as informações requisitadas pelo sistema.[Ver RN01]
+    4. O sistema valida as informações fornecidas .[Ver RN04~RN05, Ver FE01]
+    4. O sistema cria o usuário.
+    5. O sistema mostra ao usuário a tela de login.
+    6. O fluxo básico é encerrado.
 
-**Fluxo alternativo FA01:**
+**Fluxo alternativo FA01: Alterar Dados**
 
-O fluxo alternativo FA01 começa com o ator logado, quando este seleciona a opção de editar o cadastro.
+    1. O ator realiza o login no sistema.
+    2. O ator redireciona-se a página de dados.
+    3. O ator atualiza os campos que quer alterar.[Ver RN02]
+    4. O sistema valida as alterações e as salva.[Ver RN03]
+    5. O sistema pula para o passo 6 do fluxo básico.
 
-    1. O ator atualiza os campos que quer alterar.
-    2. O sistema valida as alterações e as salva.
-    3. O sistema pula para o passo 4 do fluxo básico.
+**Fluxo alternativo FA02: Excluir Conta**
 
-**Fluxo alternativo FA02:**
+    1. O ator realiza o login no sistema.
+    2. O ator redireciona-se a página de dados.
+    3. O ator seleciona a opção de excluir conta.
+    4. O sistema solicita a senha do usuário para remover o cadastro.[Ver RN06]
+    5. O sistema realiza o logout do usuário e remove seu cadastro.
+    6. O sistema pula para o passo 6 do fluxo básico.
 
-O fluxo alternativo FA02 começa com o ator logado, quando este seleciona a opção de remover o cadastro.
-
-    1. O sistema valida que o usuário quer remover o cadastro.
-    2. O sistema realiza o logout do usuário e remove seu cadastro.
-    3. O sistema pula para o passo 4 do fluxo básico.
-
-**Fluxo alternativo FA03:**
-
-O fluxo alternativo FA03 começa com o ator logado, quando este seleciona a opção de deletar o cadastro.
-
-    1. O sistema checa as credenciais do ator[RN02].
-    2. O ator seleciona os cadastros que deseja deletar.
-    3. O sistema valida que o ator deseja deletar os cadastros selecionados.
-    4. O sistema deleta os cadastros permanentemente.
-    5. O sistema pula para o passo 4 do fluxo básico.
-
-**Fluxo de exceção FE01:**
-
-Ocorre caso a **[RN01]** não seja cumprida no fluxo básico.
+**Fluxo de exceção FE01: Usuário não único**
 
     1. O sistema informa ao usuário que este já possui um cadastro válido no sistema.
     2. O sistema pula para o passo 3 do fluxo básico.
-
-**Fluxo de Exceção FE02:**
-
-Ocorre caso a **[RN02]** não seja cumprida no **[FA03]**.
-
-    1. O sistema informa que o ator não possui as permissões necessárias para realizar esse tipo de ação.
-    2. O sistema pula para o passo 4 do fluxo básico.
 
 # UC2 - Manter Organizador
 
