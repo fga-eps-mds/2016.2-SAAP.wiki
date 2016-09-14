@@ -10,4 +10,4 @@
 |RN06| As informações para criar um novo Organizador são: ************|
 |RN07| O novo Organizador deve ser único no sistema |
 |RN08| As informações editáveis para Organizadores são: *************|
-|RN0X| Apenas o Administrador de Sistema pode deletar o cadastro de um cidadão.|
+|RN09| Apenas o Administrador de Sistema pode deletar o cadastro de um cidadão.|
