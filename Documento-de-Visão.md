@@ -99,23 +99,23 @@ O usuário, como cidadão cadastrado no sistema, pode participar ativamente junt
 
 |**Nome** | **Descrição** | **Responsabilidades** |
 | :-----: | :-----------: | :-------------------: | 
-| Cliente | Requerente do produto | Oferecer dados e informações relevantes para melhor obtenção das condições, exigências e restrições do software a fim de resolver o problema proposto. |
+| Interlegis | Requerente do produto | Oferecer dados e informações relevantes para melhor obtenção das condições, exigências e restrições do software a fim de resolver o problema proposto. |
 | Equipe de desenvolvedores | Estudantes da disciplina de Métodos de Desenvolvimento de Software na Universidade de Brasília | Desenvolvimento do projeto para entrega do produto descrito neste documento. |
 | Equipe de Gestão do Projeto | Estudantes de disciplina de Gestão de Portifólios e Projetos de Software na Universidade de Brasília | Auxiliar o desenvolvimento do projeto, fazendo com que os erros sejam minimizados. |
-| Coachs | Monitores das disciplinas de Métodos de Desenvolvimento de Software e Gestão de Portifólio e Projetos de Software | Monitora as equipes de Desenvolvimento e de gestão do projeto. |
+| Coaches | Monitores das disciplinas de Métodos de Desenvolvimento de Software e Gestão de Portifólio e Projetos de Software | Monitora as equipes de Desenvolvimento e de gestão do projeto. |
 | Professores | Professores da disciplina e convidados. | Acompanhar a evolução do software e das equipes envolvidas. |
 
 ## Resumo dos Usuários
 
 [Clique aqui para voltar ao índice](#Índice)
 
-|**Nome** | **Descrição**  | **Responsabilidades** | **Envolvido** |
-| :-----: | :------------: | :-------------------: | :-----------: | 
-| Administrador do Sistema | É um usuário designado pela Casa Legislativa | Responsável por gerenciar (criar, visualizar, editar e delatar) os gabinetes e Administradores de Gabinete. | Designado pela Casa Legislativa |
-| Administrador de Gabinete | É o usuário parlamentar | Responsável por enviar e buscar boletins eletrônicos, gerenciar (criar, visualizar, editar e delatar) organizadores e templates, enviar e buscar documentos, enviar e responder tickets. | Parlamentar |
-| Organizador de Agenda | É um usuário designado pelo parlamentar | Responsável por gerenciar a agenda do parlamentar com a utilização das funcionalidades de tarefas e eventos. | Designado pelo parlamentar |
-| Organizador de Contatos | É um usuário designado pelo parlamentar | Responsável por gerenciar a lista de contatos do parlamentar. | Designado pelo parlamentar |
-| Cidadão | É o usuário que utiliza o sistema para entrar em contato com os parlamentares. | Responsável por acessar os gabinetes, podendo enviar tickets para os parlamentares. | Cidadãos |
+|**Nome** | **Responsabilidades** | **Envolvido** |
+| :-----: | :-------------------: | :-----------: | 
+| Administrador do Sistema | Responsável por gerenciar (criar, visualizar, editar e delatar) os gabinetes e Administradores de Gabinete. | Designado pela Casa Legislativa |
+| Administrador de Gabinete | Responsável por enviar e buscar boletins eletrônicos, gerenciar (criar, visualizar, editar e delatar) organizadores e templates, enviar e buscar documentos, enviar e responder tickets. | Parlamentar |
+| Organizador de Agenda | Responsável por gerenciar a agenda do parlamentar (tarefas e eventos). | Designado pelo parlamentar |
+| Organizador de Contatos | Responsável por gerenciar a lista de contatos do parlamentar. | Designado pelo parlamentar |
+| Cidadão | Responsável por acessar os gabinetes, podendo enviar tickets para os parlamentares. | Cidadãos |
 
 ## Ambiente do Usuário
 
@@ -129,7 +129,7 @@ O SAAP é uma aplicação web e estará disponível para acesso através da inte
 
 ### Principal Concorrente: Gespar
 
-O Gespar é um sistema de gestão parlamentar que tem por foco facilitar o gerenciamento de processos e interações entre pessoas na Casa Legislativa. O sistema inclui várias funcionalidades de suporte, que estão descritas abaixo em uma tabela comparativa, tomando como referência o SAAP.
+Através de uma análise feita, encontramos o Gespar como concorrente do SAAP. O Gespar é um sistema de gestão parlamentar que tem por foco facilitar o gerenciamento de processos e interações entre pessoas na Casa Legislativa. O sistema inclui várias funcionalidades de suporte, que estão descritas abaixo em uma tabela comparativa, tomando como referência o SAAP.
 
 | Funcionalidades | **Gespar** | **SAAP** | 
 | :-------------: | :--------: | :------: |
@@ -199,11 +199,11 @@ Aqui são abordadas brevemente descrições acerca dos recursos do software:
 
 [Clique aqui para voltar ao índice](#Índice)
 
-* Manipulação de Processos ;
+* Manipulação de Processos;
 * Gerenciamento de Contatos;
 * Mala Direta;
-* Manipulação de Vistas ;
-* Manipulação de Agenda ;
+* Manipulação de Visitas;
+* Manipulação de Agenda;
 * Manipulação de Tarefas;
 * Impressão de relatórios;
 * Boletim (e­-mails enviados a grupos de pessoas);
