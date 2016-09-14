@@ -61,13 +61,11 @@
 
 [Clique aqui para voltar ao índice](#Índice)
 
-A finalidade deste documento é coletar, analisar e definir as características e necessidades de alto nível do Sistema de Apoio à Atividade Parlamentar. Ele se concentra nos recursos necessários aos envolvidos e aos usuários-alvo e nas razões que levam a essas necessidades.
+A finalidade deste documento é coletar, analisar e definir as características e necessidades de alto nível do Sistema de Apoio à Atividade Parlamentar(SAAP). Ele se concentra nos recursos necessários aos envolvidos e aos usuários-alvo e nas razões que levam a essas necessidades.
 
-## Referências
+O SAAP é um sistema administrativo específico para casas legislativas, que visa facilitar a interação entre parlamentares e terceiros(pessoa física ou jurídica). O software visa permitir também o gerenciamento de contatos e atividades do parlamentar, bem como facilitar a comunicação entre o parlamentar e seus contatos.
 
-[Clique aqui para voltar ao índice](#Índice)
-
-> https://app.assembla.com/spaces/modelo_projeto_uml/wiki/Documento_de_Vis%C3%A3o_
+O usuário, como cidadão cadastrado no sistema, pode participar ativamente junto à casa legislativa, mandando sugestões de pauta e projetos, bem como acompanhar o progresso das sugestões aceitas.
 
 # Posicionamento
 
@@ -208,3 +206,9 @@ Aqui são abordadas brevemente descrições acerca dos recursos do software:
 * Configuração de Layout e Personalização;
 * Gerenciamento de Áreas de Trabalho (espaços onde cada parlamentar pode gerir seus conteúdos - processos, agendas, documentos etc.);
 * Importação e Exportação das Áreas de Trabalho.
+
+## Referências Bibliográficas
+
+[Clique aqui para voltar ao índice](#Índice)
+
+> https://app.assembla.com/spaces/modelo_projeto_uml/wiki/Documento_de_Vis%C3%A3o_
