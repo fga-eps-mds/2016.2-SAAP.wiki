@@ -202,4 +202,88 @@
 ##2. 
 
 
+#  Enivar Ticket
 
+## 1. Campos Corretamente Preenchidos
+
+**Descrição:**
+* O ator preenche corretamente as informações requisitadas.
+
+**Pré-Condição:**
+* Estar devidamente cadastrado no sistema.
+* Estar devidamente logado no sistema.
+
+**Pós-Condição:** 
+* Ticket é enviado com sucesso.
+
+## 2. Enviar Ticket Com Campos Obrigatórios Todos em Branco
+
+**Descrição:**
+* O sistema deverá retornar uma mensagem de erro notificando a existência de 
+  um campo, cujo preenchimento é obrigatório, em branco.
+
+**Pré-Condição:**
+* Estar devidamente cadastrado no sistema.
+* Estar devidamente logado no sistema.
+* Não preencher os campos obrigatórios de envio do ticket.
+
+**Pós-Condição:** 
+* Envio de Ticket não é efetuado.
+* Mensagem de erro informando que campos obrigatórios foram deixados em branco.
+
+
+**Dados Necessários:**
+* Tipo 
+* Assunto
+* Descrição
+
+## 3. Cadastrar com Tipo em Branco:
+
+**Descrição:**
+* O sistema deverá retornar uma mensagem de erro notificando que o Tipo não foi preenchido.
+
+**Pré-Condição:**
+* Estar devidamente cadastrado no sistema.
+* Estar devidamente logado no sistema.
+* Não preencher o campo Tipo.
+
+**Pós-Condição:** 
+* Envio de Ticket não é efetuado.
+* Mensagem de erro informando que o Tipo foi deixado em branco.
+
+**Dados Necessários:**
+*Tipo.
+
+## 4. Cadastrar com Assunto em Branco:
+
+**Descrição:**
+* O sistema deverá retornar uma mensagem de erro notificando que o Assunto não foi preenchido.
+
+**Pré-Condição:**
+* Estar devidamente cadastrado no sistema.
+* Estar devidamente logado no sistema.
+* Não preencher o campo Assunto.
+
+**Pós-Condição:** 
+* Envio de Ticket não é efetuado.
+* Mensagem de erro informando que o Assunto foi deixado em branco.
+
+**Dados Necessários:**
+*Assunto.
+
+## 5. Cadastrar com a Descrição em Branco:
+
+**Descrição:**
+* O sistema deverá retornar uma mensagem de erro notificando que a Descrição não foi preenchida.
+
+**Pré-Condição:**
+* Estar devidamente cadastrado no sistema.
+* Estar devidamente logado no sistema.
+* Não preencher o campo Descrição.
+
+**Pós-Condição:** 
+* Envio de Ticket não é efetuado.
+* Mensagem de erro informando que a Descrição foi deixada em branco.
+
+**Dados Necessários:**
+*Descrição.
