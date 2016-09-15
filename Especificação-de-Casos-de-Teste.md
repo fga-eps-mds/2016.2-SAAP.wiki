@@ -185,6 +185,17 @@
 **Dados Necessários:**
 * Unidade Federativa.
 
+#Manter Contato
+
+## 1. Campos Corretamente Preenchidos
+
+**Descrição:**
+* O ator preenche corretamente as informações requisitadas
+
+**Pré-Condição:**
+* Esta logado no sistema
+* Devem haver um ou mais contatos no sistema
+
 
 
 
