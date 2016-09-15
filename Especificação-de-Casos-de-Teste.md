@@ -457,3 +457,431 @@
 
 **Dados Necessários:**
 * Descrição.
+
+#  Manter Organizador
+
+## 1. Campos Corretamente Preenchidos
+
+**Descrição:**
+* O ator preenche corretamente as informações requisitadas.
+
+**Pré-Condição:**
+* Não estar cadastrado no sistema.
+
+**Pós-Condição:** 
+* Cadastro válido de um organizador de contatos é efetuado.
+
+## 2. Cadastrar Contados Com Campos em Branco
+
+**Descrição:**
+* O sistema deverá retornar uma mensagem de erro notificando a existência de um campo em branco ao efetuar o cadastro.
+
+**Pré-Condição:**
+* Não estar cadastrado no sistema.
+* Não preencher um dos campos de cadastro.
+
+**Pós-Condição:**
+* Cadastro de Contatos não é efetuado.
+* Mensagem de erro informando o campo que foi deixado em branco.
+* Mensagem de alerta "Campo obrigatório em branco".
+
+**Pós-Condição:**
+* Cadastro de Contatos não é efetuado.
+* Mensagem de erro informando o campo que foi deixado em branco.
+* Mensagem de alerta "Campo obrigatório em branco".
+
+**Dados Necessários:**
+* Nome Completo.
+* Telefone Celular.
+* Telefone Residencial.
+* Telefone Comercial.
+* Fax.
+* Endereço.
+* Cidade.
+* Estado.
+* CEP.
+* Email. 
+* Data de Nascimento.
+* Sexo.
+* CPF.
+* RG.
+* Município.
+* Unidade Federativa.
+* Título.
+* Título de Eleitor.
+* Zona.
+* Seção.
+* Profissão.
+* Cargo.
+* Empresa.
+* Nome do Dependente.
+* Aniversário do Dependente.
+* Parentesco do Dependente.
+* Partido do Dependente.
+* Data de Filiação do Dependente.
+
+## 3. Cadastro com Email inválido
+
+**Descrição:**
+* O sistema deverá retornar uma mensagem de erro notificando que o email fornecido não foi preenchido corretamente.
+
+**Pré-Condição:**
+* Não estar cadastrado no sistema.
+* Não preencher corretamente o campo de email.
+
+**Pós-Condição:**
+* Cadastro de Cidadão não é efetuado.
+* Mensagem de erro informando o campo que o email foi preenchido incorretamente.
+* Mensagem de alerta "Campo obrigatório em branco".
+
+**Dados Necessários:**
+* Email.
+
+## 4. Cadastrar com Nome de Usuário Existente:
+
+**Descrição:**
+* O sistema deverá retornar uma mensagem de erro notificando que o nome de usuário informado já existe.
+
+**Pré-Condição:**
+* Não estar cadastrado no sistema.
+* Preencher o campo de Nome de Usuário com um usuário já existente.
+
+**Pós-Condição:**
+* Cadastro de Organizador não é efetuado.
+* Mensagem de erro informando que o Nome de Usuário já está em uso.
+
+**Dados Necessários:**
+* Nome de Usuário.
+
+## 5. Cadastrar com Data de Nascimento em Branco:
+
+**Descrição:**
+* O sistema deverá retornar uma mensagem de erro notificando que a data de nascimento não foi preenchida.
+
+**Pré-Condição:**
+* Não estar cadastrado no sistema.
+* Não preencher o campo de Data de Nascimento.
+
+**Pós-Condição:**
+* Cadastro de Organizador não é efetuado.
+* Mensagem de erro informando que a data de nascimento não foi fornecida.
+
+**Dados Necessários:**
+* Data de Nascimento.
+
+## 6. Cadastrar com Campo de Sexo em Branco:
+
+**Descrição:**
+* O sistema deverá retornar uma mensagem de erro notificando que o campo de sexo não foi preenchido.
+
+**Pré-Condição:**
+* Não estar cadastrado no sistema.
+* Não preencher o campo de Sexo.
+
+**Pós-Condição:**
+* Cadastro de Contato não é efetuado.
+* Mensagem de erro informando que o sexo não foi fornecido.
+
+**Dados Necessários:**
+* Sexo.
+
+## 7. Cadastrar com Endereço Em Branco:
+
+**Descrição:**
+* O sistema deverá retornar uma mensagem de erro notificando que o campo referente ao Endereço não foi preenchido.
+
+**Pré-Condição:**
+* Não estar cadastrado no sistema.
+* Não preencher o campo de Endereço.
+
+**Pós-Condição:**
+* Cadastro de Contato não é efetuado.
+* Mensagem de erro informando que o campo do Endereço não foi preenchido.
+
+**Dados Necessários:**
+* Endereço.
+
+## 8. Cadastrar com Cidade Em Branco:
+
+**Descrição:**
+* O sistema deverá retornar uma mensagem de erro notificando que o campo referente ao Cidade não foi preenchido.
+
+**Pré-Condição:**
+* Não estar cadastrado no sistema.
+* Não preencher o campo de Cidade.
+
+**Pós-Condição:**
+* Cadastro de Contato não é efetuado.
+* Mensagem de erro informando que o campo do Cidade não foi preenchido.
+
+**Dados Necessários:**
+* Cidade.
+
+## 9. Cadastrar com Estado Em Branco:
+
+**Descrição:**
+* O sistema deverá retornar uma mensagem de erro notificando que o campo referente ao Estado não foi preenchido.
+
+**Pré-Condição:**
+* Não estar cadastrado no sistema.
+* Não preencher o campo de Estado.
+
+**Pós-Condição:**
+* Cadastro de Contato não é efetuado.
+* Mensagem de erro informando que o campo do Estado não foi preenchido.
+
+**Dados Necessários:**
+* Estado.
+
+## 10. Cadastrar com CEP Em Branco:
+
+**Descrição:**
+* O sistema deverá retornar uma mensagem de erro notificando que o campo referente ao CEP não foi preenchido.
+
+**Pré-Condição:**
+* Não estar cadastrado no sistema.
+* Não preencher o campo de CEP.
+
+**Pós-Condição:**
+* Cadastro de Contato não é efetuado.
+* Mensagem de erro informando que o campo do CEP não foi preenchido.
+
+**Dados Necessários:**
+* CEP.
+
+## 11. Cadastrar com RG em Branco:
+
+**Descrição:**
+* O sistema deverá retornar uma mensagem de erro notificando que o usuário não preencheu o campo referente a RG.
+
+**Pré-Condição:**
+* Não estar cadastrado no sistema.
+* Não preencher o campo de RG.
+
+**Pós-Condição:**
+* Cadastro de Organizador não é efetuado.
+* Mensagem de erro informando que o campo de RG está em branco.
+
+**Dados Necessários:**
+* RG.
+
+## 12. Cadastrar com CPF em Branco:
+
+**Descrição:**
+* O sistema deverá retornar uma mensagem de erro notificando que o usuário não preencheu o campo referente a CPF.
+
+**Pré-Condição:**
+* Não estar cadastrado no sistema.
+* Não preencher o campo de CPF.
+
+**Pós-Condição:**
+* Cadastro de Organizador não é efetuado.
+* Mensagem de erro informando que o campo de CPF está em branco.
+
+**Dados Necessários:**
+* CPF.
+
+## 13. Cadastro com CPF inválido
+
+**Descrição:**
+* O sistema deverá retornar uma mensagem de erro notificando que o CPF fornecido foi preenchido com menos que 11 dígitos..
+
+**Pré-Condição:**
+* Não estar cadastrado no sistema.
+* Não preencher corretamente o campo de CPF.
+
+**Pós-Condição:**
+* Cadastro de Contato não é efetuado.
+* Mensagem de erro informando que o campo CPF foi preenchido incorretamente.
+* Mensagem de alerta "Campo obrigatório em branco".
+
+**Dados Necessários:**
+* CPF.
+
+## 14. Cadastro com Telefone Celular inválido
+
+**Descrição:**
+* O sistema deverá retornar uma mensagem de erro notificando que o Celular fornecido foi preenchido com menos que 9 dígitos.
+
+**Pré-Condição:**
+* Não estar cadastrado no sistema.
+* Não preencher corretamente o campo de Celular.
+
+**Pós-Condição:**
+* Cadastro de Contato não é efetuado.
+* Mensagem de erro informando que o campo Celular foi preenchido incorretamente.
+* Mensagem de alerta "Campo Inválido".
+
+**Dados Necessários:**
+* Telefone Celular.
+
+## 15. Cadastro com Telefone Residencial inválido
+
+**Descrição:**
+* O sistema deverá retornar uma mensagem de erro notificando que o Residencial fornecido foi preenchido com menos que 8 dígitos.
+
+**Pré-Condição:**
+* Não estar cadastrado no sistema.
+* Não preencher corretamente o campo de Residencial.
+
+**Pós-Condição:**
+* Cadastro de Contato não é efetuado.
+* Mensagem de erro informando que o campo Residencial foi preenchido incorretamente.
+* Mensagem de alerta "Campo Inválido".
+
+**Dados Necessários:**
+* Telefone Residencial.
+
+
+## 15. Cadastro com Telefone Comercial inválido
+
+**Descrição:**
+* O sistema deverá retornar uma mensagem de erro notificando que o Comercial fornecido foi preenchido com menos que 8 dígitos.
+
+**Pré-Condição:**
+* Não estar cadastrado no sistema.
+* Não preencher corretamente o campo de Comercial.
+
+**Pós-Condição:**
+* Cadastro de Contato não é efetuado.
+* Mensagem de erro informando que o campo Comercial foi preenchido incorretamente.
+* Mensagem de alerta "Campo Inválido".
+
+**Dados Necessários:**
+* Telefone Comercial.
+
+## 16. Cadastro com DDD de Telefone Celular inválido
+
+**Descrição:**
+* O sistema deverá retornar uma mensagem de erro notificando que o DDD fornecido foi preenchido com menos que 2 dígitos.
+
+**Pré-Condição:**
+* Não estar cadastrado no sistema.
+* Não preencher corretamente o campo de DDD.
+
+**Pós-Condição:**
+* Cadastro de Contato não é efetuado.
+* Mensagem de erro informando que o campo DDD foi preenchido incorretamente.
+* Mensagem de alerta "Campo Inválido".
+
+**Dados Necessários:**
+*DDD.
+
+## 17. Cadastro com DDD de Telefone Residencial inválido
+
+**Descrição:**
+* O sistema deverá retornar uma mensagem de erro notificando que o DDD fornecido foi preenchido com menos que 2 dígitos.
+
+**Pré-Condição:**
+* Não estar cadastrado no sistema.
+* Não preencher corretamente o campo de DDD.
+
+**Pós-Condição:**
+* Cadastro de Contato não é efetuado.
+* Mensagem de erro informando que o campo DDD foi preenchido incorretamente.
+* Mensagem de alerta "Campo Inválido".
+
+**Dados Necessários:**
+*DDD.
+
+
+## 18. Cadastro com DDD de Telefone Comercial inválido
+
+**Descrição:**
+* O sistema deverá retornar uma mensagem de erro notificando que o DDD fornecido foi preenchido com menos que 2 dígitos.
+
+**Pré-Condição:**
+* Não estar cadastrado no sistema.
+* Não preencher corretamente o campo de DDD.
+
+**Pós-Condição:**
+* Cadastro de Contato não é efetuado.
+* Mensagem de erro informando que o campo DDD foi preenchido incorretamente.
+* Mensagem de alerta "Campo Inválido".
+
+**Dados Necessários:**
+*DDD.
+
+# 19. Cadastro com DDD de FAX inválido
+
+**Descrição:**
+* O sistema deverá retornar uma mensagem de erro notificando que o DDD fornecido foi preenchido com menos que 2 dígitos.
+
+**Pré-Condição:**
+* Não estar cadastrado no sistema.
+* Não preencher corretamente o campo de DDD.
+
+**Pós-Condição:**
+* Cadastro de Contato não é efetuado.
+* Mensagem de erro informando que o campo DDD foi preenchido incorretamente.
+* Mensagem de alerta "Campo Inválido".
+
+**Dados Necessários:**
+*DDD.
+
+## 20. Cadastro com FAX inválido
+
+**Descrição:**
+* O sistema deverá retornar uma mensagem de erro notificando que o Comercial fornecido foi preenchido com menos que 8 dígitos.
+
+**Pré-Condição:**
+* Não estar cadastrado no sistema.
+* Não preencher corretamente o campo de Comercial.
+
+**Pós-Condição:**
+* Cadastro de Contato não é efetuado.
+* Mensagem de erro informando que o campo Comercial foi preenchido incorretamente.
+* Mensagem de alerta "Campo Inválido".
+
+**Dados Necessários:**
+* Telefone Comercial.
+
+## 21. Cadastrar com DDD de Celular em Branco:
+
+**Descrição:**
+* O sistema deverá retornar uma mensagem de erro notificando que o usuário não preencheu o campo referente a DDD.
+
+**Pré-Condição:**
+* Não estar cadastrado no sistema.
+* Não preencher o campo de DDD.
+
+**Pós-Condição:**
+* Cadastro de Organizador não é efetuado.
+* Mensagem de erro informando que o campo de DDD está em branco.
+
+**Dados Necessários:**
+* DDD.
+
+
+## 22. Cadastrar com DDD de Telefone Residencial em Branco:
+
+**Descrição:**
+* O sistema deverá retornar uma mensagem de erro notificando que o usuário não preencheu o campo referente a DDD.
+
+**Pré-Condição:**
+* Não estar cadastrado no sistema.
+* Não preencher o campo de DDD.
+
+**Pós-Condição:**
+* Cadastro de Organizador não é efetuado.
+* Mensagem de erro informando que o campo de DDD está em branco.
+
+**Dados Necessários:**
+* DDD.
+
+
+## 23. Cadastrar com DDD de Telefone Comercial em Branco:
+
+**Descrição:**
+* O sistema deverá retornar uma mensagem de erro notificando que o usuário não preencheu o campo referente a DDD.
+
+**Pré-Condição:**
+* Não estar cadastrado no sistema.
+* Não preencher o campo de DDD.
+
+**Pós-Condição:**
+* Cadastro de Organizador não é efetuado.
+* Mensagem de erro informando que o campo de DDD está em branco.
+
+**Dados Necessários:**
+* DDD.
