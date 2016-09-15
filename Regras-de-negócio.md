@@ -11,3 +11,7 @@
 |RN07| O novo Organizador deve ser único no sistema |
 |RN08| As informações editáveis para Organizadores são: *************|
 |RN09| Apenas o Administrador de Sistema pode deletar o cadastro de um cidadão.|
+|RN10| Apenas o Administrador de Sistema pode deletar um Organizador de Contatos|
+|RN11| |
+|RN12| O título deve possuir: Título e Corpo. |
+|RN13| O Corpo do título não pode ser nulo|
