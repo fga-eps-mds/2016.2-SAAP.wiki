@@ -252,7 +252,7 @@
 * Mensagem de erro informando que o Tipo foi deixado em branco.
 
 **Dados Necessários:**
-*Tipo.
+* Tipo.
 
 ## 4. Cadastrar com Assunto em Branco:
 
@@ -269,7 +269,7 @@
 * Mensagem de erro informando que o Assunto foi deixado em branco.
 
 **Dados Necessários:**
-*Assunto.
+* Assunto.
 
 ## 5. Cadastrar com a Descrição em Branco:
 
