@@ -286,4 +286,4 @@
 * Mensagem de erro informando que a Descrição foi deixada em branco.
 
 **Dados Necessários:**
-*Descrição.
+* Descrição.
