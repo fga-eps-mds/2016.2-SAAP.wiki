@@ -57,7 +57,7 @@
 **Dados Necessários:**
 * Email.
 
-## 4. Cadastrar com Confirmação de Email Incorreta:
+## 4. Cadastrar com Confirmação de Email Incorreta
 
 **Descrição:**
 * O sistema deverá retornar uma mensagem de erro notificando que o email confirmado não confere com o email fornecido.
@@ -73,7 +73,7 @@
 **Dados Necessários:**
 * Email.
 
-## 5. Cadastrar com Nome de Usuário Existente:
+## 5. Cadastrar com Nome de Usuário Existente
 
 **Descrição:**
 * O sistema deverá retornar uma mensagem de erro notificando que o nome de usuário informado já existe.
@@ -89,7 +89,7 @@
 **Dados Necessários:**
 * Nome de Usuário.
 
-## 6. Cadastrar Senha Incorreta:
+## 6. Cadastrar Senha Incorreta
 
 **Descrição:**
 * O sistema deverá retornar uma mensagem de erro notificando que a senha fornecida possui menos de 6 caracteres.
@@ -105,7 +105,7 @@
 **Dados Necessários:**
 * Senha.
 
-## 7. Cadastrar com Confirmação de Senha Incorreta:
+## 7. Cadastrar com Confirmação de Senha Incorreta
 
 **Descrição:**
 * O sistema deverá retornar uma mensagem de erro notificando que a senha confirmada não confere com a senha fornecida.
@@ -121,7 +121,7 @@
 **Dados Necessários:**
 * Senha.
 
-## 8. Cadastrar com Data de Nascimento em Branco:
+## 8. Cadastrar com Data de Nascimento em Branco
 
 **Descrição:**
 * O sistema deverá retornar uma mensagem de erro notificando que a data de nascimento não foi preenchida.
@@ -137,7 +137,7 @@
 **Dados Necessários:**
 * Data de Nascimento.
 
-## 9. Cadastrar com Campo de Sexo em Branco:
+## 9. Cadastrar com Campo de Sexo em Branco
 
 **Descrição:**
 * O sistema deverá retornar uma mensagem de erro notificando que o campo de sexo não foi preenchido.
@@ -153,7 +153,7 @@
 **Dados Necessários:**
 * Sexo.
 
-## 10. Cadastrar com Município Em Branco:
+## 10. Cadastrar com Município Em Branco
 
 **Descrição:**
 * O sistema deverá retornar uma mensagem de erro notificando que o campo referente ao Município não foi preenchido.
@@ -169,7 +169,7 @@
 **Dados Necessários:**
 * Município.
 
-## 11. Cadastrar com Unidade Federativa em Branco:
+## 11. Cadastrar com Unidade Federativa em Branco
 
 **Descrição:**
 * O sistema deverá retornar uma mensagem de erro notificando que o usuário não selecionou uma Unidade Federativa.
@@ -244,7 +244,7 @@
 **Dados Necessários:**
 * Email.
 
-## 4. Cadastrar com Confirmação de Email Incorreta:
+## 4. Cadastrar com Confirmação de Email Incorreta
 
 **Descrição:**
 * O sistema deverá retornar uma mensagem de erro notificando que o email confirmado não confere com o email fornecido.
@@ -260,7 +260,7 @@
 **Dados Necessários:**
 * Email.
 
-## 5. Cadastrar com Nome de Usuário Existente:
+## 5. Cadastrar com Nome de Usuário Existente
 
 **Descrição:**
 * O sistema deverá retornar uma mensagem de erro notificando que o nome de usuário informado já existe.
@@ -276,7 +276,7 @@
 **Dados Necessários:**
 * Nome de Usuário.
 
-## 6. Cadastrar Senha Incorreta:
+## 6. Cadastrar Senha Incorreta
 
 **Descrição:**
 * O sistema deverá retornar uma mensagem de erro notificando que a senha fornecida possui menos de 6 caracteres.
@@ -292,7 +292,7 @@
 **Dados Necessários:**
 * Senha.
 
-## 7. Cadastrar com Confirmação de Senha Incorreta:
+## 7. Cadastrar com Confirmação de Senha Incorreta
 
 **Descrição:**
 * O sistema deverá retornar uma mensagem de erro notificando que a senha confirmada não confere com a senha fornecida.
@@ -308,7 +308,7 @@
 **Dados Necessários:**
 * Senha.
 
-## 8. Cadastrar com Data de Nascimento em Branco:
+## 8. Cadastrar com Data de Nascimento em Branco
 
 **Descrição:**
 * O sistema deverá retornar uma mensagem de erro notificando que a data de nascimento não foi preenchida.
@@ -324,7 +324,7 @@
 **Dados Necessários:**
 * Data de Nascimento.
 
-## 9. Cadastrar com Campo de Sexo em Branco:
+## 9. Cadastrar com Campo de Sexo em Branco
 
 **Descrição:**
 * O sistema deverá retornar uma mensagem de erro notificando que o campo de sexo não foi preenchido.
@@ -340,7 +340,7 @@
 **Dados Necessários:**
 * Sexo.
 
-## 10. Cadastrar com Município Em Branco:
+## 10. Cadastrar com Município Em Branco
 
 **Descrição:**
 * O sistema deverá retornar uma mensagem de erro notificando que o campo referente ao Município não foi preenchido.
@@ -356,7 +356,7 @@
 **Dados Necessários:**
 * Município.
 
-## 11. Cadastrar com Unidade Federativa em Branco:
+## 11. Cadastrar com Unidade Federativa em Branco
 
 **Descrição:**
 * O sistema deverá retornar uma mensagem de erro notificando que o usuário não selecionou uma Unidade Federativa.
@@ -407,7 +407,7 @@
 * Assunto
 * Descrição
 
-## 3. Cadastrar com Tipo em Branco:
+## 3. Cadastrar com Tipo em Branco
 
 **Descrição:**
 * O sistema deverá retornar uma mensagem de erro notificando que o Tipo não foi preenchido.
@@ -424,7 +424,7 @@
 **Dados Necessários:**
 * Tipo.
 
-## 4. Cadastrar com Assunto em Branco:
+## 4. Cadastrar com Assunto em Branco
 
 **Descrição:**
 * O sistema deverá retornar uma mensagem de erro notificando que o Assunto não foi preenchido.
@@ -441,7 +441,7 @@
 **Dados Necessários:**
 * Assunto.
 
-## 5. Cadastrar com a Descrição em Branco:
+## 5. Cadastrar com a Descrição em Branco
 
 **Descrição:**
 * O sistema deverá retornar uma mensagem de erro notificando que a Descrição não foi preenchida.
@@ -469,9 +469,9 @@
 * Não estar cadastrado no sistema.
 
 **Pós-Condição:** 
-* Cadastro válido de um organizador de contatos é efetuado.
+* Cadastro válido de Contato é efetuado.
 
-## 2. Cadastrar Contados Com Campos em Branco
+## 2. Cadastrar Contato Com Campos em Branco
 
 **Descrição:**
 * O sistema deverá retornar uma mensagem de erro notificando a existência de um campo em branco ao efetuar o cadastro.
@@ -481,7 +481,7 @@
 * Não preencher um dos campos de cadastro.
 
 **Pós-Condição:**
-* Cadastro de Contatos não é efetuado.
+* Cadastro de Contato não é efetuado.
 * Mensagem de erro informando o campo que foi deixado em branco.
 * Mensagem de alerta "Campo obrigatório em branco".
 
@@ -505,8 +505,6 @@
 * Sexo.
 * CPF.
 * RG.
-* Município.
-* Unidade Federativa.
 * Título.
 * Título de Eleitor.
 * Zona.
@@ -530,14 +528,14 @@
 * Não preencher corretamente o campo de email.
 
 **Pós-Condição:**
-* Cadastro de Cidadão não é efetuado.
+* Cadastro de Contato não é efetuado.
 * Mensagem de erro informando o campo que o email foi preenchido incorretamente.
 * Mensagem de alerta "Campo obrigatório em branco".
 
 **Dados Necessários:**
 * Email.
 
-## 4. Cadastrar com Nome de Usuário Existente:
+## 4. Cadastrar com Nome de Usuário Existente
 
 **Descrição:**
 * O sistema deverá retornar uma mensagem de erro notificando que o nome de usuário informado já existe.
@@ -547,13 +545,13 @@
 * Preencher o campo de Nome de Usuário com um usuário já existente.
 
 **Pós-Condição:**
-* Cadastro de Organizador não é efetuado.
+* Cadastro de Contato não é efetuado.
 * Mensagem de erro informando que o Nome de Usuário já está em uso.
 
 **Dados Necessários:**
 * Nome de Usuário.
 
-## 5. Cadastrar com Data de Nascimento em Branco:
+## 5. Cadastrar com Data de Nascimento em Branco
 
 **Descrição:**
 * O sistema deverá retornar uma mensagem de erro notificando que a data de nascimento não foi preenchida.
@@ -563,13 +561,13 @@
 * Não preencher o campo de Data de Nascimento.
 
 **Pós-Condição:**
-* Cadastro de Organizador não é efetuado.
+* Cadastro de Contato não é efetuado.
 * Mensagem de erro informando que a data de nascimento não foi fornecida.
 
 **Dados Necessários:**
 * Data de Nascimento.
 
-## 6. Cadastrar com Campo de Sexo em Branco:
+## 6. Cadastrar com Campo de Sexo em Branco
 
 **Descrição:**
 * O sistema deverá retornar uma mensagem de erro notificando que o campo de sexo não foi preenchido.
@@ -585,7 +583,7 @@
 **Dados Necessários:**
 * Sexo.
 
-## 7. Cadastrar com Endereço Em Branco:
+## 7. Cadastrar com Endereço Em Branco
 
 **Descrição:**
 * O sistema deverá retornar uma mensagem de erro notificando que o campo referente ao Endereço não foi preenchido.
@@ -601,7 +599,7 @@
 **Dados Necessários:**
 * Endereço.
 
-## 8. Cadastrar com Cidade Em Branco:
+## 8. Cadastrar com Cidade Em Branco
 
 **Descrição:**
 * O sistema deverá retornar uma mensagem de erro notificando que o campo referente ao Cidade não foi preenchido.
@@ -617,7 +615,7 @@
 **Dados Necessários:**
 * Cidade.
 
-## 9. Cadastrar com Estado Em Branco:
+## 9. Cadastrar com Estado Em Branco
 
 **Descrição:**
 * O sistema deverá retornar uma mensagem de erro notificando que o campo referente ao Estado não foi preenchido.
@@ -633,7 +631,7 @@
 **Dados Necessários:**
 * Estado.
 
-## 10. Cadastrar com CEP Em Branco:
+## 10. Cadastrar com CEP Em Branco
 
 **Descrição:**
 * O sistema deverá retornar uma mensagem de erro notificando que o campo referente ao CEP não foi preenchido.
@@ -649,7 +647,7 @@
 **Dados Necessários:**
 * CEP.
 
-## 11. Cadastrar com RG em Branco:
+## 11. Cadastrar com RG em Branco
 
 **Descrição:**
 * O sistema deverá retornar uma mensagem de erro notificando que o usuário não preencheu o campo referente a RG.
@@ -659,13 +657,13 @@
 * Não preencher o campo de RG.
 
 **Pós-Condição:**
-* Cadastro de Organizador não é efetuado.
+* Cadastro de Contato não é efetuado.
 * Mensagem de erro informando que o campo de RG está em branco.
 
 **Dados Necessários:**
 * RG.
 
-## 12. Cadastrar com CPF em Branco:
+## 12. Cadastrar com CPF em Branco
 
 **Descrição:**
 * O sistema deverá retornar uma mensagem de erro notificando que o usuário não preencheu o campo referente a CPF.
@@ -675,7 +673,7 @@
 * Não preencher o campo de CPF.
 
 **Pós-Condição:**
-* Cadastro de Organizador não é efetuado.
+* Cadastro de Contato não é efetuado.
 * Mensagem de erro informando que o campo de CPF está em branco.
 
 **Dados Necessários:**
@@ -732,94 +730,7 @@
 **Dados Necessários:**
 * Telefone Residencial.
 
-
-## 15. Cadastro com Telefone Comercial inválido
-
-**Descrição:**
-* O sistema deverá retornar uma mensagem de erro notificando que o Comercial fornecido foi preenchido com menos que 8 dígitos.
-
-**Pré-Condição:**
-* Não estar cadastrado no sistema.
-* Não preencher corretamente o campo de Comercial.
-
-**Pós-Condição:**
-* Cadastro de Contato não é efetuado.
-* Mensagem de erro informando que o campo Comercial foi preenchido incorretamente.
-* Mensagem de alerta "Campo Inválido".
-
-**Dados Necessários:**
-* Telefone Comercial.
-
-## 16. Cadastro com DDD de Telefone Celular inválido
-
-**Descrição:**
-* O sistema deverá retornar uma mensagem de erro notificando que o DDD fornecido foi preenchido com menos que 2 dígitos.
-
-**Pré-Condição:**
-* Não estar cadastrado no sistema.
-* Não preencher corretamente o campo de DDD.
-
-**Pós-Condição:**
-* Cadastro de Contato não é efetuado.
-* Mensagem de erro informando que o campo DDD foi preenchido incorretamente.
-* Mensagem de alerta "Campo Inválido".
-
-**Dados Necessários:**
-*DDD.
-
-## 17. Cadastro com DDD de Telefone Residencial inválido
-
-**Descrição:**
-* O sistema deverá retornar uma mensagem de erro notificando que o DDD fornecido foi preenchido com menos que 2 dígitos.
-
-**Pré-Condição:**
-* Não estar cadastrado no sistema.
-* Não preencher corretamente o campo de DDD.
-
-**Pós-Condição:**
-* Cadastro de Contato não é efetuado.
-* Mensagem de erro informando que o campo DDD foi preenchido incorretamente.
-* Mensagem de alerta "Campo Inválido".
-
-**Dados Necessários:**
-*DDD.
-
-
-## 18. Cadastro com DDD de Telefone Comercial inválido
-
-**Descrição:**
-* O sistema deverá retornar uma mensagem de erro notificando que o DDD fornecido foi preenchido com menos que 2 dígitos.
-
-**Pré-Condição:**
-* Não estar cadastrado no sistema.
-* Não preencher corretamente o campo de DDD.
-
-**Pós-Condição:**
-* Cadastro de Contato não é efetuado.
-* Mensagem de erro informando que o campo DDD foi preenchido incorretamente.
-* Mensagem de alerta "Campo Inválido".
-
-**Dados Necessários:**
-*DDD.
-
-# 19. Cadastro com DDD de FAX inválido
-
-**Descrição:**
-* O sistema deverá retornar uma mensagem de erro notificando que o DDD fornecido foi preenchido com menos que 2 dígitos.
-
-**Pré-Condição:**
-* Não estar cadastrado no sistema.
-* Não preencher corretamente o campo de DDD.
-
-**Pós-Condição:**
-* Cadastro de Contato não é efetuado.
-* Mensagem de erro informando que o campo DDD foi preenchido incorretamente.
-* Mensagem de alerta "Campo Inválido".
-
-**Dados Necessários:**
-*DDD.
-
-## 20. Cadastro com FAX inválido
+## 16. Cadastro com Telefone Comercial inválido
 
 **Descrição:**
 * O sistema deverá retornar uma mensagem de erro notificando que o Comercial fornecido foi preenchido com menos que 8 dígitos.
@@ -836,7 +747,124 @@
 **Dados Necessários:**
 * Telefone Comercial.
 
-## 21. Cadastrar com DDD de Celular em Branco:
+## 17. Cadastro com DDD de Telefone Celular inválido
+
+**Descrição:**
+* O sistema deverá retornar uma mensagem de erro notificando que o DDD fornecido foi preenchido com menos que 2 dígitos.
+
+**Pré-Condição:**
+* Não estar cadastrado no sistema.
+* Não preencher corretamente o campo de DDD.
+
+**Pós-Condição:**
+* Cadastro de Contato não é efetuado.
+* Mensagem de erro informando que o campo DDD foi preenchido incorretamente.
+* Mensagem de alerta "Campo Inválido".
+
+**Dados Necessários:**
+*DDD.
+
+## 18. Cadastro com DDD de Telefone Residencial inválido
+
+**Descrição:**
+* O sistema deverá retornar uma mensagem de erro notificando que o DDD fornecido foi preenchido com menos que 2 dígitos.
+
+**Pré-Condição:**
+* Não estar cadastrado no sistema.
+* Não preencher corretamente o campo de DDD.
+
+**Pós-Condição:**
+* Cadastro de Contato não é efetuado.
+* Mensagem de erro informando que o campo DDD foi preenchido incorretamente.
+* Mensagem de alerta "Campo Inválido".
+
+**Dados Necessários:**
+*DDD.
+
+## 19. Cadastro com DDD de Telefone Comercial inválido
+
+**Descrição:**
+* O sistema deverá retornar uma mensagem de erro notificando que o DDD fornecido foi preenchido com menos que 2 dígitos.
+
+**Pré-Condição:**
+* Não estar cadastrado no sistema.
+* Não preencher corretamente o campo de DDD.
+
+**Pós-Condição:**
+* Cadastro de Contato não é efetuado.
+* Mensagem de erro informando que o campo DDD foi preenchido incorretamente.
+* Mensagem de alerta "Campo Inválido".
+
+**Dados Necessários:**
+*DDD.
+
+## 20. Cadastro com DDD de FAX inválido
+
+**Descrição:**
+* O sistema deverá retornar uma mensagem de erro notificando que o DDD fornecido foi preenchido com menos que 2 dígitos.
+
+**Pré-Condição:**
+* Não estar cadastrado no sistema.
+* Não preencher corretamente o campo de DDD.
+
+**Pós-Condição:**
+* Cadastro de Contato não é efetuado.
+* Mensagem de erro informando que o campo DDD foi preenchido incorretamente.
+* Mensagem de alerta "Campo Inválido".
+
+**Dados Necessários:**
+*DDD.
+
+## 21. Cadastro com FAX inválido
+
+**Descrição:**
+* O sistema deverá retornar uma mensagem de erro notificando que o Comercial fornecido foi preenchido com menos que 8 dígitos.
+
+**Pré-Condição:**
+* Não estar cadastrado no sistema.
+* Não preencher corretamente o campo de Comercial.
+
+**Pós-Condição:**
+* Cadastro de Contato não é efetuado.
+* Mensagem de erro informando que o campo Comercial foi preenchido incorretamente.
+* Mensagem de alerta "Campo Inválido".
+
+**Dados Necessários:**
+* Telefone Comercial.
+
+## 22. Cadastrar com DDD de Celular em Branco
+
+**Descrição:**
+* O sistema deverá retornar uma mensagem de erro notificando que o usuário não preencheu o campo referente a DDD.
+
+**Pré-Condição:**
+* Não estar cadastrado no sistema.
+* Não preencher o campo de DDD.
+
+**Pós-Condição:**
+* Cadastro de Contato não é efetuado.
+* Mensagem de erro informando que o campo de DDD está em branco.
+
+**Dados Necessários:**
+* DDD.
+
+## 23. Cadastrar com DDD de Telefone Residencial em Branco
+
+**Descrição:**
+* O sistema deverá retornar uma mensagem de erro notificando que o usuário não preencheu o campo referente a DDD.
+
+**Pré-Condição:**
+* Não estar cadastrado no sistema.
+* Não preencher o campo de DDD.
+
+**Pós-Condição:**
+* Cadastro de Contato não é efetuado.
+* Mensagem de erro informando que o campo de DDD está em branco.
+
+**Dados Necessários:**
+* DDD.
+
+## 24. Cadastrar com DDD de Telefone Comercial em Branco
 
 **Descrição:**
 * O sistema deverá retornar uma mensagem de erro notificando que o usuário não preencheu o campo referente a DDD.
@@ -853,35 +881,218 @@
 * DDD.
 
 
-## 22. Cadastrar com DDD de Telefone Residencial em Branco:
+## 25. Cadastrar com Título não selecionado
 
 **Descrição:**
-* O sistema deverá retornar uma mensagem de erro notificando que o usuário não preencheu o campo referente a DDD.
+* O sistema deverá retornar uma mensagem de erro notificando que o usuário não selecionou um título.
 
 **Pré-Condição:**
 * Não estar cadastrado no sistema.
-* Não preencher o campo de DDD.
+* Não selecionar o campo de Título.
 
 **Pós-Condição:**
-* Cadastro de Organizador não é efetuado.
-* Mensagem de erro informando que o campo de DDD está em branco.
+* Cadastro de Contato não é efetuado.
+* Mensagem de erro informando que o campo de Título não foi selecionado.
+* Mensagem de alerta: "Selecione um título".
 
 **Dados Necessários:**
-* DDD.
+* Título.
 
-
-## 23. Cadastrar com DDD de Telefone Comercial em Branco:
+## 26. Cadastrar com Título de Eleitor em Branco
 
 **Descrição:**
-* O sistema deverá retornar uma mensagem de erro notificando que o usuário não preencheu o campo referente a DDD.
+* O sistema deverá retornar uma mensagem de erro notificando que o usuário não preencheu o campo referente a Título de Eleitor.
 
 **Pré-Condição:**
 * Não estar cadastrado no sistema.
-* Não preencher o campo de DDD.
+* Não preencher o campo de Título de Eleitor.
 
 **Pós-Condição:**
-* Cadastro de Organizador não é efetuado.
-* Mensagem de erro informando que o campo de DDD está em branco.
+* Cadastro de Contato não é efetuado.
+* Mensagem de erro informando que o campo de Título de Eleitor está em branco.
 
 **Dados Necessários:**
-* DDD.
+* Título de Eleitor.
+
+## 27. Cadastro com Título de Eleitor inválido
+
+**Descrição:**
+* O sistema deverá retornar uma mensagem de erro notificando que o Título de Eleitor fornecido foi preenchido com menos que 12 caracteres.
+
+**Pré-Condição:**
+* Não estar cadastrado no sistema.
+* Não preencher corretamente o campo de Título de Eleitor.
+
+**Pós-Condição:**
+* Cadastro de Contato não é efetuado.
+* Mensagem de erro informando que o campo Título de Eleitor foi preenchido incorretamente.
+* Mensagem de alerta "Campo inválido".
+
+**Dados Necessários:**
+* Título de Eleitor.
+
+## 28. Cadastrar com Zona em Branco
+
+**Descrição:**
+* O sistema deverá retornar uma mensagem de erro notificando que o usuário não preencheu o campo referente a Zona.
+
+**Pré-Condição:**
+* Não estar cadastrado no sistema.
+* Não preencher o campo de Zona.
+
+**Pós-Condição:**
+* Cadastro de Contato não é efetuado.
+* Mensagem de erro informando que o campo de Zona está em branco.
+
+**Dados Necessários:**
+* Zona Eleitoral.
+ 
+ 
+## 29. Cadastrar com Seção em Branco
+
+**Descrição:**
+* O sistema deverá retornar uma mensagem de erro notificando que o usuário não preencheu o campo referente a Seção.
+
+**Pré-Condição:**
+* Não estar cadastrado no sistema.
+* Não preencher o campo de Seção.
+
+**Pós-Condição:**
+* Cadastro de Contato não é efetuado.
+* Mensagem de erro informando que o campo Seção está em branco.
+
+**Dados Necessários:**
+* Título de Eleitor.
+
+## 30. Cadastrar com Profissão em Branco
+
+**Descrição:**
+* O sistema deverá retornar uma mensagem de erro notificando que o usuário não preencheu o campo referente a Profissão.
+
+**Pré-Condição:**
+* Não estar cadastrado no sistema.
+* Não preencher o campo de Profissão.
+
+**Pós-Condição:**
+* Cadastro de Contato não é efetuado.
+* Mensagem de erro informando que o campo Profissão está em branco.
+
+**Dados Necessários:**
+* Profissão.
+
+
+## 31. Cadastrar com Cargo em Branco
+
+**Descrição:**
+* O sistema deverá retornar uma mensagem de erro notificando que o usuário não preencheu o campo referente a Cargo.
+
+**Pré-Condição:**
+* Não estar cadastrado no sistema.
+* Não preencher o campo de Cargo.
+
+**Pós-Condição:**
+* Cadastro de Contato não é efetuado.
+* Mensagem de erro informando que o campo Cargo está em branco.
+
+**Dados Necessários:**
+* Cargo.
+
+
+## 32. Cadastrar com Empresa em Branco
+
+**Descrição:**
+* O sistema deverá retornar uma mensagem de erro notificando que o usuário não preencheu o campo referente a Empresa.
+
+**Pré-Condição:**
+* Não estar cadastrado no sistema.
+* Não preencher o campo de Empresa.
+
+**Pós-Condição:**
+* Cadastro de Contato não é efetuado.
+* Mensagem de erro informando que o campo Empresa está em branco.
+
+**Dados Necessários:**
+* Empresa.
+
+## 33. Cadastrar com Nome do Dependente em Branco
+
+**Descrição:**
+* O sistema deverá retornar uma mensagem de erro notificando que o usuário não preencheu o campo referente a Nome.
+
+**Pré-Condição:**
+* Não estar cadastrado no sistema.
+* Não preencher o campo de Nome.
+
+**Pós-Condição:**
+* Cadastro de Contato não é efetuado.
+* Mensagem de erro informando que o campo Nome está em branco.
+
+**Dados Necessários:**
+* Nome do Dependente.
+
+
+## 34. Cadastrar com Aniversário do Dependente em Branco
+
+**Descrição:**
+* O sistema deverá retornar uma mensagem de erro notificando que o usuário não preencheu o campo referente a Aniversário.
+
+**Pré-Condição:**
+* Não estar cadastrado no sistema.
+* Não preencher o campo de Aniversário.
+
+**Pós-Condição:**
+* Cadastro de Contato não é efetuado.
+* Mensagem de erro informando que o campo Aniversário está em branco.
+
+**Dados Necessários:**
+* Aniversário do Dependente.
+
+
+## 35. Cadastrar com Parentesco do Dependente em Branco
+
+**Descrição:**
+* O sistema deverá retornar uma mensagem de erro notificando que o usuário não preencheu o campo referente a Parentesco.
+
+**Pré-Condição:**
+* Não estar cadastrado no sistema.
+* Não preencher o campo de Parentesco.
+
+**Pós-Condição:**
+* Cadastro de Contato não é efetuado.
+* Mensagem de erro informando que o campo Parentesco está em branco.
+
+**Dados Necessários:**
+* Parentesco do Dependente.
+
+## 36. Cadastrar com Partido do Dependente em Branco
+
+**Descrição:**
+* O sistema deverá retornar uma mensagem de erro notificando que o usuário não preencheu o campo referente a Partido.
+
+**Pré-Condição:**
+* Não estar cadastrado no sistema.
+* Não preencher o campo de Partido.
+
+**Pós-Condição:**
+* Cadastro de Contato não é efetuado.
+* Mensagem de erro informando que o campo Partido está em branco.
+
+**Dados Necessários:**
+* Partido do Dependente.
+
+
+## 37. Cadastrar com Data de Filiação do Dependente em Branco
+
+**Descrição:**
+* O sistema deverá retornar uma mensagem de erro notificando que o usuário não preencheu o campo referente a Data de Filiação.
+
+**Pré-Condição:**
+* Não estar cadastrado no sistema.
+* Não preencher o campo de Data de Filiação.
+
+**Pós-Condição:**
+* Cadastro de Contato não é efetuado.
+* Mensagem de erro informando que o campo Data de Filiação está em branco.
+
+**Dados Necessários:**
+* Data de Filiação do Dependente.
