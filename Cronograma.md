@@ -1,7 +1,5 @@
-![Cronograma](https://docs.google.com/uc?authuser=0&id=0B0uzJNhWz_wtRmdGMzllSVM2VUU&export=download)
+![Cronograma](http://i.imgur.com/x3Hx4bZ.png)
 
-[Jpg](https://drive.google.com/file/d/0B0uzJNhWz_wtRmdGMzllSVM2VUU/view)
+[png](http://i.imgur.com/x3Hx4bZ.png)
 
 [//]: # ([PDF](here))
-
-[ganttproject](https://drive.google.com/file/d/0B0uzJNhWz_wtZ0h4Mm8xUHpQbzg/view)
