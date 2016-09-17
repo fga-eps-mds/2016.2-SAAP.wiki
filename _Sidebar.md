@@ -33,8 +33,8 @@
         * [[Tracking Qualidade]]
     * [[Plano de Gerenciamento de Configuração de Software]]
         * **Gerenciamento de Custo**
-        * [[Plano de Gerenciamento de Custo]] 
-        * [[Controle dos Custos]] 
+        * [[Plano de Gerenciamento de Custo]]
+        * [[Controle e registro dos Custos]] 
 * **Manuais**
     * [[Políticas de Branchs]]
         * **Configurar Ambiente**
