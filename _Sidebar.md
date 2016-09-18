@@ -43,7 +43,7 @@
         * [[Troubleshoot/Problemas de pasta compartilhada (Vagrant)]]
         * [[Configurar Ambiente Virtualenv]]
 * **Planilhas de acompanhamento**
-    * [[Horas de Trabalho]]
+    * [Horas de Trabalho](https://docs.google.com/spreadsheets/d/1duIBRrwJvghFcTvbtFQi-xbfiD7h7LwyCMujmu2W_aI/edit?usp=sharing)
     * [[Horários Livres]]
     * [[Quadro de Conhecimento]]
     * [[Presença em Encontros]]
