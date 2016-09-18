@@ -15,6 +15,8 @@ Alterações no cronograma também alteram a planilha de horas, que passa a prev
 
 Tarefas atrazadas replanejadas no Cronograma são destacadas nas planilhas e isso é refletido nos custos.
 
+Dessa forma, a aplicação do Plano de Gerencia de tempo passou a ser possível, estimando horas pessimistas e otimistas para as tarefas sincronizadas com o cronograma.
+
 ![horas2](http://i.imgur.com/niM4LLx.png)
 [png](http://i.imgur.com/niM4LLx.png)
 
