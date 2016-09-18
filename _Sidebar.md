@@ -23,6 +23,7 @@
     * [[Plano de Gerenciamento de Escopo]]
         * [[Tracking Escopo]] 
     * [[Plano de Gerenciamento de Tempo]]
+        * [[Tracking Tempo]]
         * [[Cronograma]]
             * [[Tracking Cronograma]]
     * [[Plano de Gerenciamento de Recursos Humanos]]
