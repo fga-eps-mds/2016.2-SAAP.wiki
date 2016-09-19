@@ -12,5 +12,5 @@
 |RN08| As informações editáveis para Organizadores são: E-mail, senha, município e unidade federativa. |
 |RN09| Apenas o Administrador de Sistema pode deletar o cadastro de um Cidadão. |
 |RN10| Apenas o Administrador de Sistema pode deletar um Organizador de Contatos. |
-|RN11| O título deve possuir: Título e Corpo. |
+|RN11| O ticket deve possuir: Título e Corpo. |
 |RN12| O Corpo do título não pode ser nulo. |
