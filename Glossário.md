@@ -14,4 +14,5 @@ Na construção de software é comum que o escopo não seja de conhecimento comu
 | Ticket| Tipo de mensagem que os cidadãos enviam ao parlamentar com reclamações, sugestões e dúvidas. | - |
 | Contato| Informações de pessoas que ficam armazenadas que permitem comunicação. | - |
 | Parlamentar | Um membro de um parlamento, o qual exerce o poder legislativo. | - |
+| Mala Direta| Recurso que permite enviar um mesmo padrão de texto a diversos contatos com opções personalizadas. | - |
 
