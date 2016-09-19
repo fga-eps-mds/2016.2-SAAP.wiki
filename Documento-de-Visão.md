@@ -41,7 +41,8 @@
 >  01 de Setembro de 2016 | 1.7 | Glossário | **Vinícius**
 >
 >  05 de Setembro de 2016 | 1.8 | Atualizando Resumo dos Usuários, adicionando índice, corrigindo formatações e Markdown | **Mateus de Morais**
-
+>
+>  19 de Setembro de 2016 | 1.9 | Revisão de requisitos e Sentença de Posição de Produto | **Renata**
 # Índice
 
 1. [Introdução](#introdução)
