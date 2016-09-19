@@ -13,5 +13,5 @@ Na construção de software é comum que o escopo não seja de conhecimento comu
 | Boletim Eletrônico| Tipo de texto de caráter informativo que pode ser enviado a vários contatos. | - |  
 | Ticket| Tipo de mensagem que os cidadãos enviam ao parlamentar com reclamações, sugestões e dúvidas. | - |
 | Contato| Informações de pessoas que ficam armazenadas que permitem comunicação. | - |
-| Parlamentares | Um membro de um parlamento, o qual exerce o poder legislativo. | - |
+| Parlamentar | Um membro de um parlamento, o qual exerce o poder legislativo. | - |
 
