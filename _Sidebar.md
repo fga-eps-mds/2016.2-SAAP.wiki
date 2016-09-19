@@ -15,6 +15,7 @@
     * [[Postmortem]]
 * **GPP**
     * [[Termo de Abertura]]
+    * [[Gerência de Requisitos]]
     * [[Plano de Treinamento]]
     * [[Plano de Interação com Coachs]]
     * [[EAP]]
