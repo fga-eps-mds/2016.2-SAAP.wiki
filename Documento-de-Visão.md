@@ -85,9 +85,9 @@ O usuário, como cidadão cadastrado no sistema, pode participar ativamente junt
 
 | **Para** | Casas Legislativas do país |
 | :---: | :---: |
-| **Que** | Quiserem gerenciar as informações com facilidade e eficácia, |
+| **Que** | Quiserem gerenciar informações e atividades do contexto parlamentar com facilidade e eficácia, |
 | **O Sistema de Apoio à Atividade Parlamentar** | É um software |
-| **Que** | Gerencia interações de atividades entre parlamentares e pessoas, grupos e organizações. |
+| **Que** | Gerencia atividades de comunicação entre parlamentares e pessoas, grupos e organizações e eventos. |
 | **Ao contrário de** | O estado atual que requer um esforço para gerenciar as informações sem padrão lógico, |
 | **Nosso produto** | Controla as informações de maneira fácil e eficaz, gerando diversos relatórios padronizados, o que mantém os envolvidos com acesso seguro e fiel às informações coletadas. |
 
@@ -149,7 +149,7 @@ Através de uma análise feita, encontramos o Gespar como concorrente do SAAP. O
 
 [Clique aqui para voltar ao índice](#Índice)
 
-A atividade parlamentar abrange inumeras interações entre pessoas, grupos e organizações com parlamentares, nas diversas Casas Legislativas do país. Além disso, inclui também serviços de escritório como emissão de mala direta, correspondências, cadastro de demandas, acompanhamento de projetos e entre outros serviços. Faz-se necessário, portanto, um sistema que gerêncie essas interações e serviços e o SAAP - Sistema de Apoio à Atividade Parlamentar supre justamente essa necessidade.
+A atividade parlamentar abrange inúmeras interações entre pessoas, grupos e organizações com parlamentares, nas diversas Casas Legislativas do país. Além disso, inclui também serviços de escritório como emissão de mala direta, correspondências, cadastro de demandas, acompanhamento de projetos e entre outros serviços. Faz-se necessário, portanto, um sistema que gerencie essas interações e serviços e o SAAP - Sistema de Apoio à Atividade Parlamentar supre justamente essa necessidade.
 
 O objetivo do SAAP é fornecer um conjunto de funcionalidades integradas que facilite e melhore as tarefas realizada pelos parlamentares e que permita que o cidadão se comunique com os parlamentares.
 
@@ -178,22 +178,22 @@ Aqui são abordadas brevemente descrições acerca dos recursos do software:
 | RF03 | O sistema deverá permitir que o usuário delete sua conta | RF01 | Alta |
 | RF04 | O sistema deverá permitir que o usuário visualize seus próprios dados | RF01 | Alta |
 | RF05 | O sistema deverá permitir que o usuário faça login | RF01 | Alta |
-| RF06 | O sistema deverá permitir que o usuário crie documentos | RF05 | Média |
-| RF07 | O sistema deverá permitir que o usuário exclua documentos | RF06 | Média |
-| RF08 | O sistema deverá permitir que o usuário visualize os documentos | RF06 | Média |
-| RF09 | O sistema deverá permitir que o usuário edite os documentos | RF06 | Média |
-| RF10 | O sistema deverá permitir que o usuário crie tarefas na agenda | RF05 | Média |
-| RF11 | O sistema deverá permitir que o usuário exclua tarefas | RF10 | Média |
-| RF12 | O sistema deverá permitir que o usuário visualize as tarefas | RF10 | Média |
-| RF13 | O sistema deverá permitir que o usuário edite as tarefas | RF10 | Média |
-| RF14 | O sistema deverá permitir que o usuário crie os contatos | RF05 | Alta |
-| RF15 | O sistema deverá permitir que o usuário exclua os contatos | RF14 | Alta |
-| RF16 | O sistema deverá permitir que o usuário visualize os contatos | RF14 | Alta |
-| RF17 | O sistema deverá permitir que o usuário edite os contatos | RF14 | Alta |
-| RF18 | O sistema deverá permitir que o usuário crie boletins | RF05 | Média |
-| RF19 | O sistema deverá permitir que o usuário exclua boletins | RF18 | Média |
-| RF20 | O sistema deverá permitir que o usuário visualize boletins | RF18 | Média |
-| RF21 | O sistema deverá permitir que o usuário edite os contatos | RF18 | Alta |
+| RF06 | O sistema deverá permitir que o organizador de gabinete crie documentos | RF05 | Média |
+| RF07 | O sistema deverá permitir que o organizador de gabinete exclua documentos | RF06 | Média |
+| RF08 | O sistema deverá permitir que o organizador de gabinete visualize os documentos | RF06 | Média |
+| RF09 | O sistema deverá permitir que o organizador de gabinete edite os documentos | RF06 | Média |
+| RF10 | O sistema deverá permitir que o organizador de agenda e de gabinete crie tarefas na agenda | RF05 | Média |
+| RF11 | O sistema deverá permitir que o organizador de agenda e de gabinete exclua tarefas | RF10 | Média |
+| RF12 | O sistema deverá permitir que o organizador de agenda e de gabinete visualize as tarefas | RF10 | Média |
+| RF13 | O sistema deverá permitir que o organizador de agenda edite as tarefas | RF10 | Média |
+| RF14 | O sistema deverá permitir que o organizador de contato crie os contatos | RF05 | Alta |
+| RF15 | O sistema deverá permitir que o organizador de contato exclua os contatos | RF14 | Alta |
+| RF16 | O sistema deverá permitir que o organizador de contato e de gabinete visualize os contatos | RF14 | Alta |
+| RF17 | O sistema deverá permitir que o organizador de contato edite os contatos | RF14 | Alta |
+| RF18 | O sistema deverá permitir que o organizador de gabinete crie boletins | RF05 | Média |
+| RF19 | O sistema deverá permitir que o organizador de gabinete exclua boletins | RF18 | Média |
+| RF20 | O sistema deverá permitir que o organizador de gabinete visualize boletins | RF18 | Média |
+| RF21 | O sistema deverá permitir que o organizador de gabinete edite os contatos | RF18 | Alta |
 
 # Recursos do Produto
 
