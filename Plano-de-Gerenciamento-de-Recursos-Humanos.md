@@ -25,6 +25,6 @@ Para que o desenvolvimento do projeto ocorresse de forma nivelada, foram realiza
 * Arquitetura MVC
 * Documentação requerida pelo método de desenvolvimento (RUP)
 
-# 5. Gerenciamento de Equipe
+# 5. Monitoramento e Gerenciamento da Equipe
  Durante a primeira etapa do projeto, que inclui as fases de Iniciação e Elaboração, os gerentes de projeto irão acompanhar a produção dos documentos por parte da equipe de desenvolvimento durante as reuniões presenciais fixas previstas no [cronograma](https://github.com/fga-gpp-mds/2016.2-Time09/wiki/Cronograma), e também reuniões online extras por meio da ferramenta _Hangouts_. A equipe de gerência também será responsável por monitorar o esforço da equipe de desenvolvimento, através do _Google Drive_, por meio de uma planilha de horas trabalhadas. 
 
