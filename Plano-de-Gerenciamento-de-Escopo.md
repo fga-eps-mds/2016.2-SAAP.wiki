@@ -33,4 +33,4 @@ A EAP do projeto pode ser encontrada no link:
 
 As mudanças de escopo que ocorrerem no decorrer do projeto serão tratadas da seguinte maneira:
 
-![](http://imgur.com/a/W06Xh)
+![](http://i.imgur.com/iRtlC7h.png)
