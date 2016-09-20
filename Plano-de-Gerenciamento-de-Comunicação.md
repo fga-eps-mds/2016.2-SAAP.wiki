@@ -31,17 +31,25 @@ Todos as pessoas, grupos ou entidades que influem para o sucesso do projeto.
 
 # Ferramentas utilizadas para a comunicação 
 
-### Telegram
+## Comunicação Interna
 
-Principal ferramenta de comunicação entre o grupo de Gerência e de Desenvolvimento. Promove comunicação rápida e direta com gerência de documentos e links 
+* Telegram
 
-### Github 
+Principal ferramenta de comunicação entre o grupo de Gerência e de Desenvolvimento. Promove comunicação rápida e direta com gerência de documentos e links. 
 
-Central de comunicação e notificação entre os responsáveis do projeto e as partes interessadas. 
-
-### Email 
+* Email 
 
 Responsável por comunicação direta, que não precisa ser pública, com os principais stakeholders.
+
+* Google Drive
+
+Ferramenta utilizada para armazenamento, compartilhamento e produção de documentos.
+
+## Comunicação Externa
+
+* Github 
+
+Central de comunicação e notificação entre os responsáveis do projeto e as partes interessadas. 
 
 # Gerência de Reuniões 
 
