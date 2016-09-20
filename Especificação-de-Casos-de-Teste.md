@@ -818,19 +818,19 @@
 ## 21. Cadastro com FAX inválido
 
 **Descrição:**
-* O sistema deverá retornar uma mensagem de erro notificando que o Comercial fornecido foi preenchido com menos que 8 dígitos.
+* O sistema deverá retornar uma mensagem de erro notificando que o FAX fornecido foi preenchido com menos que 8 dígitos.
 
 **Pré-Condição:**
 * Não estar cadastrado no sistema.
-* Não preencher corretamente o campo de Comercial.
+* Não preencher corretamente o campo de FAX.
 
 **Pós-Condição:**
 * Cadastro de Contato não é efetuado.
-* Mensagem de erro informando que o campo Comercial foi preenchido incorretamente.
+* Mensagem de erro informando que o campo FAX foi preenchido incorretamente.
 * Mensagem de alerta "Campo Inválido".
 
 **Dados Necessários:**
-* Telefone Comercial.
+* FAX.
 
 ## 22. Cadastrar com DDD de Celular em Branco
 
