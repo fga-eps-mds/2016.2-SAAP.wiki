@@ -66,7 +66,11 @@ Toda reunião do projeto SAAP deve ser previamente planejada e então executada 
 - Monitorar ações e comunicar erros e progressos.
 - Informar brevemente os interessados sobre o andamento do projeto.
 
-# Gerência de problemas 
+### Monitoramento de Comunicação
+
+O processo de monitorar as comunicações ocorrerá durante todo o decorrer de todo o ciclo de vida do projeto, de forma a assegurar que as necessidades de informação das partes interessadas do projeto sejam atendidas. O principal benefício deste processo é a garantia de um fluxo aceitável de informações entre todos os participantes das comunicações, em tempo real, ou com o mínimo de atraso possível.
+
+# Gerência e Controle de Problemas 
 
 O gerente de projeto deve registrar os problemas, dúvidas e questões para documentar e monitorar a solução. Todas as questões ou problemas devem ser classificados com base em urgência ou impacto potencial. 
 
