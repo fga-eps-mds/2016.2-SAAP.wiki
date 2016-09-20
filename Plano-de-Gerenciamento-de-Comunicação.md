@@ -1,9 +1,9 @@
-# Plano de Gerencia de Comunicações 
+# 1. Plano de Gerencia de Comunicações 
 
 Neste documento é estabelecido o processo de comunicação entre contratante e contratado. Este processo visa garantir a coleta, distribuição e armazenamento das informações do projeto em andamento para que todos os envolvidos estejam cientes das situações. 
 
 
-## Partes Interessadas
+## 1.1. Partes Interessadas
 
 Todos as pessoas, grupos ou entidades que influem para o sucesso do projeto. 
 
@@ -20,7 +20,7 @@ Todos as pessoas, grupos ou entidades que influem para o sucesso do projeto.
 | Gabriela Gama | Arquiteta de Sofware | Coordena as atividades técnicas para a construção dos componentes, interações e elementos das interfaces entre os Grupos. |
 | Matheus | Testador | Conduz e registra o resultado dos testes |
 
-## Informações a serem comunicadas 
+## 1.2. Informações a serem comunicadas 
 
 | Informação | Criticidade de Notificação |
 | --- | --- |
@@ -29,9 +29,9 @@ Todos as pessoas, grupos ou entidades que influem para o sucesso do projeto.
 |  Mudanças no Escopo | Alta |
 |  Desistência dos Membros da Equipe | Média |
 
-# Ferramentas utilizadas para a comunicação 
+# 2. Ferramentas utilizadas para a comunicação 
 
-## Comunicação Interna
+## 2.1. Comunicação Interna
 
 * Telegram
 
@@ -45,32 +45,32 @@ Responsável por comunicação direta, que não precisa ser pública, com os pri
 
 Ferramenta utilizada para armazenamento, compartilhamento e produção de documentos.
 
-## Comunicação Externa
+## 2.2. Comunicação Externa
 
 * Github 
 
 Central de comunicação e notificação entre os responsáveis do projeto e as partes interessadas. 
 
-# Gerência de Reuniões 
+# 3. Gerência de Reuniões 
 
 Toda reunião do projeto SAAP deve ser previamente planejada e então executada e monitorada seguindo boas práticas e definições abaixo: 
 
-## Pré-Reunião 
+## 3.1. Pré-Reunião 
  
 - Definir pauta
 - Escolher Participantes 
 - Identificar as informações 
 
-### Pós-Reunião 
+## 3.2. Pós-Reunião 
 
 - Monitorar ações e comunicar erros e progressos.
 - Informar brevemente os interessados sobre o andamento do projeto.
 
-### Monitoramento de Comunicação
+## 3.3. Monitoramento de Comunicação
 
 O processo de monitorar as comunicações ocorrerá durante todo o decorrer de todo o ciclo de vida do projeto, de forma a assegurar que as necessidades de informação das partes interessadas do projeto sejam atendidas. O principal benefício deste processo é a garantia de um fluxo aceitável de informações entre todos os participantes das comunicações, em tempo real, ou com o mínimo de atraso possível.
 
-# Gerência e Controle de Problemas 
+## 3.4. Gerência e Controle de Problemas 
 
 O gerente de projeto deve registrar os problemas, dúvidas e questões para documentar e monitorar a solução. Todas as questões ou problemas devem ser classificados com base em urgência ou impacto potencial. 
 
