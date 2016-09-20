@@ -55,22 +55,22 @@ Central de comunicação e notificação entre os responsáveis do projeto e as 
 
 Toda reunião do projeto SAAP deve ser previamente planejada e então executada e monitorada seguindo boas práticas e definições abaixo: 
 
-## 3.1. Pré-Reunião 
+### Pré-Reunião 
  
 - Definir pauta
 - Escolher Participantes 
 - Identificar as informações 
 
-## 3.2. Pós-Reunião 
+### Pós-Reunião 
 
 - Monitorar ações e comunicar erros e progressos.
 - Informar brevemente os interessados sobre o andamento do projeto.
 
-## 3.3. Monitoramento de Comunicação
+## 3.1. Monitoramento de Comunicação
 
 O processo de monitorar as comunicações ocorrerá durante todo o decorrer de todo o ciclo de vida do projeto, de forma a assegurar que as necessidades de informação das partes interessadas do projeto sejam atendidas. O principal benefício deste processo é a garantia de um fluxo aceitável de informações entre todos os participantes das comunicações, em tempo real, ou com o mínimo de atraso possível.
 
-## 3.4. Gerência e Controle de Problemas 
+## 3.2. Gerência e Controle de Problemas 
 
 O gerente de projeto deve registrar os problemas, dúvidas e questões para documentar e monitorar a solução. Todas as questões ou problemas devem ser classificados com base em urgência ou impacto potencial. 
 
