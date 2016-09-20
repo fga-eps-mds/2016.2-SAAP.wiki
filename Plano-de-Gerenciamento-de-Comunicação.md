@@ -55,13 +55,13 @@ Central de comunicação e notificação entre os responsáveis do projeto e as 
 
 Toda reunião do projeto SAAP deve ser previamente planejada e então executada e monitorada seguindo boas práticas e definições abaixo: 
 
-### Pré-Reunião 
+* Pré-Reunião 
  
 - Definir pauta
 - Escolher Participantes 
 - Identificar as informações 
 
-### Pós-Reunião 
+* Pós-Reunião 
 
 - Monitorar ações e comunicar erros e progressos.
 - Informar brevemente os interessados sobre o andamento do projeto.
