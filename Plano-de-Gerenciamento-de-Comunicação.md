@@ -10,12 +10,12 @@ Todos as pessoas, grupos ou entidades que influem para o sucesso do projeto.
 | Nome | Papel |Descrição | 
 | ---  | --- | --- |
 |Marcio Mazza | Chefe do SPDT - COTIN - ILB/Interlegis |Atual Responsável pelo Sistema de Apoio à Atividade Parlamentar |
-| Gustavo Sabino  | Gerente de Projeto | aloca recursos, ajusta as prioridades, coordena interações com clientes e usuários e geralmente mantém a equipe do projeto concentrada na meta certa. |
-| Lucas Severo  | Gerente de Configuração de Software | disponibiliza o ambiente e a infra-estrutura geral de Gerenciamento de Configuração (CM) para a equipe de desenvolvimento do produto. |
+| Gustavo Sabino  | Gerente de Projeto | Aloca recursos, ajusta as prioridades, coordena interações com clientes e usuários e geralmente mantém a equipe do projeto concentrada na meta certa. |
+| Lucas Severo  | Gerente de Configuração de Software | Disponibiliza o ambiente e a infra-estrutura geral de Gerenciamento de Configuração (CM) para a equipe de desenvolvimento do produto. |
 | Anna Martins | Gerente de Testes | O papel envolve defesa da qualidade e dos testes, planejamento e gerenciamento de recursos e resolução de problemas que representam um obstáculo para o esforço de teste |
-| Halê Valente | Gerente de Implantação | planeja a transição do produto para a comunidade de usuários e registra este processo em vários documentos associados. |
-| André Bedran | Design de Teste | tem a responsabilidade geral pelo êxito do esforço de teste |
-| Renata Souza | Revisora de Arquitetura |  responsável por revisar os planos de Arquitetura do Software. |
+| Halê Valente | Gerente de Implantação | Planeja a transição do produto para a comunidade de usuários e registra este processo em vários documentos associados. |
+| André Bedran | Design de Teste | Tem a responsabilidade geral pelo êxito do esforço de teste |
+| Renata Souza | Revisora de Arquitetura |  Responsável por revisar os planos de Arquitetura do Software. |
 | Vinícius Rodrigues | Designer |  Define as responsabilidades, as operações, os atributos e os relacionamentos de uma ou de várias classes e determina como eles serão ajustados para o ambiente de implementação. |
 | Gabriela Gama | Arquiteta de Sofware | Coordena as atividades técnicas para a construção dos componentes, interações e elementos das interfaces entre os Grupos. |
 | Matheus | Testador | Conduz e registra o resultado dos testes |
