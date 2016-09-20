@@ -1,4 +1,4 @@
-# 1. Plano de Gerencia de Comunicações 
+> # 1. Plano de Gerencia de Comunicações 
 
 Neste documento é estabelecido o processo de comunicação entre contratante e contratado. Este processo visa garantir a coleta, distribuição e armazenamento das informações do projeto em andamento para que todos os envolvidos estejam cientes das situações. 
 
@@ -57,14 +57,14 @@ Toda reunião do projeto SAAP deve ser previamente planejada e então executada 
 
 * Pré-Reunião 
  
-- Definir pauta
-- Escolher Participantes 
-- Identificar as informações 
+>  Definir pauta
+>  Escolher Participantes 
+>  Identificar as informações 
 
 * Pós-Reunião 
 
-- Monitorar ações e comunicar erros e progressos.
-- Informar brevemente os interessados sobre o andamento do projeto.
+>  Monitorar ações e comunicar erros e progressos.
+>  Informar brevemente os interessados sobre o andamento do projeto.
 
 ## 3.1. Monitoramento de Comunicação
 
