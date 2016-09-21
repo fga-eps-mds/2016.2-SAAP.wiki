@@ -6,9 +6,6 @@
 ##Tela de Cadastro
 ![Cadastro](http://s10.postimg.org/bdme70um1/6___cadastro_screen.png)
 
-##Tela de Perfil de Usuário
-![Perfil](http://s10.postimg.org/ltxwvm48p/1___perfil_screen.png)
-
 ##Tela de Alteração de Senha
 ![Password](http://s10.postimg.org/4khfx0eex/4___mudar_senha_screen.png)
 
