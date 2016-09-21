@@ -44,3 +44,7 @@ O primeiro Merge Request desse caso de uso alcançou a meta.
 Mas MDS ainda seguiu resolvendo as issues para alcançar a meta.
 
 ![issues-nota](http://i.imgur.com/nhfISKF.png)
+
+# Cobertura Final
+
+![cob-fin](http://i.imgur.com/Gog3fil.png)
