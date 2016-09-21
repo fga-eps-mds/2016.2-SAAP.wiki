@@ -33,7 +33,7 @@ A EAP do projeto pode ser encontrada no link:
 
 As mudanças de escopo que ocorrerem no decorrer do projeto serão tratadas da seguinte maneira:
 
-![](http://i.imgur.com/z2JYGVb.png)
+![](http://i.imgur.com/1593hQz.png)
 
 * Solicitar Mudança : Aqui o solicitante irá requerer a mudança de escopo desejada ou necessária.
 * Aprovação da Mudança : Para iniciar o estágio de desenvolvimento do novo escopo, é necessário que a equipe de gerenciamento aprove a modificação.
