@@ -1,6 +1,6 @@
 # Primeiro Merge Request
 
-Seguindo o Plano de Gerenciamento de Qualidade, Merge requests só são aceitos de passam nos critérios de aceitação estabelecidos. Além disso, é estimulada a correção do código até que se alcansem as metas de qualidade do Plano.
+Seguindo o Plano de Gerenciamento de Qualidade, Merge requests só são aceitos de passam nos critérios de aceitação estabelecidos. Além disso, é estimulada a correção do código até que se alcancem as metas de qualidade do Plano.
 
 No primeiro Merge request o estatus foi o seguinte:
 
@@ -24,3 +24,13 @@ A nota geral subiu para a nota máxima, superando o critério de aceitação e c
 
 ![nota-arquivo](http://i.imgur.com/O0m1zVv.png)
 O mesmo aconteceu para a nota individual do arquivo autenticacao/views.py
+
+# Merge Requests Ticket
+
+Todos os Merge Requests do caso de uso de Enviar Ticket foram aceitos já com nota geral máxima. 
+
+![ticket-nota](http://i.imgur.com/VaOZ69M.png)
+
+O mesmo para nota individual de arquivos, considerando duplicação e complexidade ciclomática.
+
+![ticket-nota](http://i.imgur.com/Nm15qNr.png)
