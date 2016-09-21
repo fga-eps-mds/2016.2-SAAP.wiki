@@ -1,5 +1,5 @@
-![Cronograma](http://i.imgur.com/x3Hx4bZ.png)
+![Cronograma](http://i.imgur.com/lPdUNOY.png)
 
-[png](http://i.imgur.com/x3Hx4bZ.png)
+[png](http://i.imgur.com/lPdUNOY.png)
 
 [//]: # ([PDF](here))
