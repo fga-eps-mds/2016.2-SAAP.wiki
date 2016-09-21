@@ -10,6 +10,7 @@
     * [[Especificação de Casos de Teste]]
     * [[Documento de Arquitetura]]
     * [[Protótipos de baixa fidelidade]]
+    * [[Protótipos de alta fidelidade]]
     * [[Especificação Suplementar]]
     * [[Glossário]]
     * [[Postmortem]]
