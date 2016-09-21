@@ -24,6 +24,7 @@
     * [[Plano de Gerenciamento de Riscos]]
         * [[Tracking Riscos]] 
     * [[Plano de Gerenciamento de Escopo]]
+        * [[Tracking Escopo]] 
     * [[Plano de Gerenciamento de Tempo]]
         * [[Tracking Tempo]]
         * [[Cronograma]]
