@@ -35,9 +35,14 @@ As mudanças de escopo que ocorrerem no decorrer do projeto serão tratadas da s
 
 ![](http://i.imgur.com/1593hQz.png)
 
-** * Solicitar Mudança :**  Aqui o solicitante irá requerer a mudança de escopo desejada ou necessária.
-** * Aprovação da Mudança :**  Para iniciar o estágio de desenvolvimento do novo escopo, é necessário que a equipe de gerenciamento aprove a modificação.
-** * Realizar Mudança : **  Caso a equipe de gerenciamento aprove a modificação, ela será enviada à equipe de desenvolvimento, para que seja realizada.
-** * Modificação na Solicitação de Mudança :** Caso a modificação no escopo não seja aprovada pela equipe de gerenciamento, ela será devolvida ao solicitante, para que o mesmo possa reajustá-la para retornar ao estágio de aprovação da modificação.
-** * Validação de Mudança Realizada :** Uma vez aprovada e desenvolvida a mudança no escopo do projeto, é necessário validá-la com o proprietário do produto.
-** * Modificação da Mudança :** Caso o proprietário do produto não aprove a modificação no escopo do projeto, o mesmo será retornado à equipe de desenvolvimento, para que sejam corrigidas as falhas.
+**Solicitar Mudança:** Aqui o solicitante irá requerer a mudança de escopo desejada ou necessária.
+
+**Aprovação da Mudança:** Para iniciar o estágio de desenvolvimento do novo escopo, é necessário que a equipe de gerenciamento aprove a modificação.
+
+**Realizar Mudança:** Caso a equipe de gerenciamento aprove a modificação, ela será enviada à equipe de desenvolvimento, para que seja realizada.
+
+**Modificação na Solicitação de Mudança:** Caso a modificação no escopo não seja aprovada pela equipe de gerenciamento, ela será devolvida ao solicitante, para que o mesmo possa reajustá-la para retornar ao estágio de aprovação da modificação.
+
+**Validação de Mudança Realizada:** Uma vez aprovada e desenvolvida a mudança no escopo do projeto, é necessário validá-la com o proprietário do produto.
+
+**Modificação da Mudança:** Caso o proprietário do produto não aprove a modificação no escopo do projeto, o mesmo será retornado à equipe de desenvolvimento, para que sejam corrigidas as falhas.
