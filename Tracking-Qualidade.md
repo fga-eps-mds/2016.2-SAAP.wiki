@@ -5,10 +5,22 @@ Seguindo o Plano de Gerenciamento de Qualidade, Merge requests só são aceitos 
 No primeiro Merge request o estatus foi o seguinte:
 
 ![pr-status](http://i.imgur.com/9itz7wr.png)
-Status do pull request mostrando que a build está passando na integração contínua, mas tem 8 issues relacionadas a duplicação de código e complexidade ciclomática.
+Status do Merge Request mostrando que a build está passando na integração contínua, mas tem 8 issues relacionadas a duplicação de código e complexidade ciclomática.
 
 ![arquivo-nota](http://i.imgur.com/udvRDFQ.png)
 Todos os problemas presentes no arquivo views.py do app autenticacao.
 
 ![nota-geral](http://i.imgur.com/obBUh04.png)
 A nota geral coleta foi bem abaixo do critério de aceitação, assim como a nota individual do arquivo que possui as issues. Dessa maneira o Merge Request foi recusado até que MDS resolvesse esses problemas.
+
+
+## Correções e Revisão
+
+Após correções, o status do Merge Request foi o seguinte:
+
+![nota-geral](http://i.imgur.com/bQYXffQ.png)
+
+A nota geral subiu para a nota máxima, superando o critério de aceitação e chegando na meta.
+
+![nota-arquivo](http://i.imgur.com/O0m1zVv.png)
+O mesmo aconteceu para a nota individual do arquivo autenticacao/views.py
