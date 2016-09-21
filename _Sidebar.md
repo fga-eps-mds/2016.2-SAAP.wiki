@@ -12,6 +12,7 @@
     * [[Protótipos de baixa fidelidade]]
     * [[Protótipos de alta fidelidade]]
     * [[Especificação Suplementar]]
+    * [[Relatório de Execução de testes]]
     * [[Glossário]]
     * [[Postmortem]]
 * **GPP**
