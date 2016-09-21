@@ -34,3 +34,13 @@ Todos os Merge Requests do caso de uso de Enviar Ticket foram aceitos já com no
 O mesmo para nota individual de arquivos, considerando duplicação e complexidade ciclomática.
 
 ![ticket-nota](http://i.imgur.com/Nm15qNr.png)
+
+# Merge Reuests de Manter Contato
+
+O primeiro Merge Request desse caso de uso alcançou a meta.
+
+![contato-nota](http://i.imgur.com/TOlWoRX.png)
+
+Mas MDS ainda seguiu resolvendo as issues para alcançar a meta.
+
+![issues-nota](http://i.imgur.com/nhfISKF.png)
