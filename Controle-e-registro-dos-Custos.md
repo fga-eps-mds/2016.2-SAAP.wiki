@@ -23,3 +23,12 @@ Com relação ao gráfico acima e a iteração 3, as mesmas conclusões podem se
 Na terceira iteração replanejamos as tarefas atrasadas da segunda, finalizamos essas tarefas e mais algumas realmente planejadas para a terceira, mas ainda tivemos tarefas atrasadas. Tivemos um valor real muito próximo do planejado, mas ainda tivemos valor agregado menor por atrasar outra tarefa.
 
 Consideramos mudar o Escopo, mas mantivemos a mesma quantidade de Casos de Uso. Decidimos implementar o caso de uso de enviar ticket e de manter contato sem a camada de administração e permissões, e exibindo tickets e contatos para o organizador de contatos. [tracking de escopo](https://github.com/fga-gpp-mds/2016.2-SAAP/wiki/Tracking-Escopo)
+
+
+# Registro
+
+[Valores Acumulados](https://docs.google.com/spreadsheets/d/1duIBRrwJvghFcTvbtFQi-xbfiD7h7LwyCMujmu2W_aI/edit#gid=2007745050)
+
+[Horas e Custos](https://docs.google.com/spreadsheets/d/1duIBRrwJvghFcTvbtFQi-xbfiD7h7LwyCMujmu2W_aI/edit#gid=1506759299)
+
+[Gráficos](https://docs.google.com/spreadsheets/d/1duIBRrwJvghFcTvbtFQi-xbfiD7h7LwyCMujmu2W_aI/edit#gid=33935686)
