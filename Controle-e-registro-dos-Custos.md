@@ -24,6 +24,24 @@ Na terceira iteração replanejamos as tarefas atrasadas da segunda, finalizamos
 
 Consideramos mudar o Escopo, mas mantivemos a mesma quantidade de Casos de Uso. Decidimos implementar o caso de uso de enviar ticket e de manter contato sem a camada de administração e permissões, e exibindo tickets e contatos para o organizador de contatos. [tracking de escopo](https://github.com/fga-gpp-mds/2016.2-SAAP/wiki/Tracking-Escopo)
 
+# Quarta Iteração
+
+Na quarta iteração, com escopo replanejado, o status foi o seguinte:
+
+![it4-custo](http://i.imgur.com/y7ulTOg.png)
+
+O valor real ainda foi bem maior que o agregado e que o planejado, indicando que fizemos horas extras para entregar as tarefas, mas isso aumenta o custo do cliente. O valor agregado foi finalmente igual ao planejado, em parte por que houve mais esforço, mas em parte também pelo replanejamento de escopo.
+
+![cv-sv](http://i.imgur.com/UlXpbuw.png)
+
+No gráfico acima, já que no final SV=0, finalmente o projeto parou de estar atrasado, mas os custos ainda continuam altos para o cliente.
+
+![spi-cpi](http://i.imgur.com/eyTBOad.png)
+
+Avaliando o SPI no gráfico acima é possível ver que o projeto nunca ficou adiantado, estando no prazo na iteração 1 e na 4 somente.
+
+E avaliando o CPI, é possível ver que o projeto só teve custos abaixo do planejado na iteração 1, tendo custos acima em todo o resto do projeto.
+
 
 # Registro
 
