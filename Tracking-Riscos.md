@@ -2,7 +2,7 @@
 
  Após a identificação de riscos citados em [[Plano de Gerenciamento de Riscos]] a equipe de gerência identificou os seguintes fatores que influenciaram o projeto ao longo de certas atividades. 
 
-## Pouco entendimento da linguagem de programação adotada 
+## 1- Pouco entendimento da linguagem de programação adotada 
 
  Como mencionado no plano de riscos, este era um risco com probabilidade média entretanto veio a ocorrer. O time de desenvolvimento demonstrou dificuldade em evoluir o aprendizado, atrasando a implementação do primeiro caso de uso. 
  
@@ -15,13 +15,13 @@ Foi adotada uma politica de estudos semanais para que os membros pudessem se int
 Após identificarmos que o andamento do projeto estava comprometido por esse risco, foi feito um acompanhamento mais intenso sobre o time. De modo que as duvidas surgentes foram sanadas em breves períodos de tempo. Também estivermos disponíveis para ajudá-los nas dúvidas. 
 
 
-## Atraso na entrega  de funcionalidades
+## 2 - Atraso na entrega  de funcionalidades
 O atraso no projeto foi gerado por divergências entre as especificações e os interesses do projeto,  o entendimento da descrição de casos de uso e implementações erradas. 
 
-### Tentativas de Prevenções
+###Tentativas de Prevenções
 
 No inicio foram instituídos desafios relacionados à construção do produto, de maneira que cada desafio contribuísse significativamente para o avanço do projeto. 
 
-### Ação Reativa
+###Ação Reativa
 
 As atividades foram replanejadas para encaixar-se aos interesses do projeto, levando-se em consideração os prazos finais, custos e qualidade previamente definidas. 
