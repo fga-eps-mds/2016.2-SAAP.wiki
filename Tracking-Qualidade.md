@@ -8,7 +8,7 @@ No primeiro Merge request o estatus foi o seguinte:
 Status do Merge Request mostrando que a build está passando na integração contínua, mas tem 8 issues relacionadas a duplicação de código e complexidade ciclomática.
 
 ![arquivo-nota](http://i.imgur.com/udvRDFQ.png)
-Todos os problemas presentes no arquivo views.py do app autenticacao.
+Todos os problemas estão presentes no arquivo views.py do app autenticacao.
 
 ![nota-geral](http://i.imgur.com/obBUh04.png)
 A nota geral coleta foi bem abaixo do critério de aceitação, assim como a nota individual do arquivo que possui as issues. Dessa maneira o Merge Request foi recusado até que MDS resolvesse esses problemas.
