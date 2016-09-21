@@ -16,7 +16,10 @@ No gráfico anterior não era possível verificar direito o status da iteração
 
 Com relação ao gráfico acima e a iteração 3, as mesmas conclusões podem ser tiradas. SV<0, então tarefas estão atrasadas, e CV<0, então pouco produto foi gerado pelo valor pago pelo projeto.
 
-
-
+# Terceira iteração
 
 ![it3-custo](http://i.imgur.com/UEHi6CK.png)
+
+Na terceira iteração replanejamos as tarefas atrasadas da segunda, finalizamos essas tarefas e mais algumas realmente planejadas para a terceira, mas ainda tivemos tarefas atrasadas. Tivemos um valor real muito próximo do planejado, mas ainda tivemos valor agregado menor por atrasar outra tarefa.
+
+Consideramos mudar o Escopo, mas mantivemos a mesma quantidade de Casos de Uso. Decidimos implementar o caso de uso de enviar ticket e de manter contato sem a camada de administração e permissões, e exibindo tickets e contatos para o organizador de contatos. [tracking de escopo](https://github.com/fga-gpp-mds/2016.2-SAAP/wiki/Tracking-Escopo)
