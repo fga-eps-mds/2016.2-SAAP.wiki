@@ -2,7 +2,7 @@
 
 Acesse a demo do site rodando aqui http://bit.ly/saap-dev
 
-Crie contas de cidadao e utilize o organizador de contatos padrão:
+Crie contas de cidadão e utilize o organizador de contatos padrão:
 
 org-contatos: organizador
 
