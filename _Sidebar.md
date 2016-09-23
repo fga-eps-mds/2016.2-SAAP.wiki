@@ -47,7 +47,7 @@
         * [[Configurar Ambiente Virtualenv]]
 * **Planilhas de acompanhamento**
     * [Horas de Trabalho](https://docs.google.com/spreadsheets/d/1duIBRrwJvghFcTvbtFQi-xbfiD7h7LwyCMujmu2W_aI/edit?usp=sharing)
-    * [Valores Acumulados](https://docs.google.com/spreadsheets/d/1duIBRrwJvghFcTvbtFQi-xbfiD7h7LwyCMujmu2W_aI/edit?usp=sharing)
+    * [Valores Acumulados](https://docs.google.com/spreadsheets/d/1duIBRrwJvghFcTvbtFQi-xbfiD7h7LwyCMujmu2W_aI/edit#gid=2007745050)
     * [Horários Livres](https://docs.google.com/spreadsheets/d/1RDB17ifJF107lksrkXqbSrxyePFm_W_X6EHFvLYJ_Nw/edit?usp=sharing)
     * [Quadro de Conhecimento](https://docs.google.com/spreadsheets/d/1cmI6XPO1adOSkVfwM6pD8fZJPctFsSVHY-AvToyiO-0/edit?usp=sharing)
     * [Presença em Encontros](https://docs.google.com/spreadsheets/d/1b6sBvr-nCA5DDCLJnLsqti98Njfy2THb2bIpKgUUtGs/edit?usp=sharing)
