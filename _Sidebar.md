@@ -55,3 +55,5 @@
     * [[Pauta 20-ago]]
     * [[Pauta 27-ago]]
     * [[Ata 30-ago]]
+* **Apresentações** 
+    *[Release 1](https://docs.google.com/presentation/d/15RDHSZc8cKpelNGfFpNkPZzcC7bk2nhqhP0bRqpkf7w/edit?usp=sharing)
