@@ -8,7 +8,7 @@ Os métodos utilizados pelo grupo para o gerenciamento de custo, serão os três
 É o processo de desenvolvimento de uma estimativa de custos, que ocorrerá com base nas horas trabalhadas pela equipe e no custo das atividades a serem executadas durante o projeto.
 
 ### 2.1.1 Custos com Recursos Humanos
-De acordo com o Relatório de Gestão da UnB do ano de 2015, o custo anual de um aluno da Faculdade do Gama é de R$11.020,00. Cada crédito na instituição corresponde a 15 horas mensais, e o curso de Engenharia de Software possui 240 créditos, totalizando 3.600 horas totais. Levando-se em consideração que o tempo recomendado para a formatura no curso é de 5 anos, chega-se no total de 720 horas anuais. Ao dividir o custo anual de um aluno pela quantidade de horas anuais do curso, chega-se no custo de R$15,30 por hora.rso 
+De acordo com o Relatório de Gestão da UnB do ano de 2015, o custo anual de um aluno da Faculdade do Gama é de R$11.020,00. Cada crédito na instituição corresponde a 15 horas mensais, e o curso de Engenharia de Software possui 240 créditos, totalizando 3.600 horas totais. Levando-se em consideração que o tempo recomendado para a formatura no curso é de 5 anos, chega-se no total de 720 horas anuais. Ao dividir o custo anual de um aluno pela quantidade de horas anuais do curso, chega-se no custo de R$15,30 por hora. 
 
 | Recurso | Descrição | Valor (R$) | Unidade |
 |---------|-----------|------------|---------|
