@@ -2,7 +2,7 @@
     * [[Equipe]]
     * [[Ferramentas]]
     * [[Licença]]
-* **[[R1]]
+* **[[R1]]**
 * **MDS**
     * [[Regras de negócio]]
     * [[Documento de Visão]]
