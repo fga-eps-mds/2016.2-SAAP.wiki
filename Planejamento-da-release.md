@@ -11,7 +11,7 @@
 |HU5|Gerenciar Organizador de Contatos|8|
 |HU6|Criar e Enviar Ofícios e Malas Diretas|20|
 |HU7|Gerenciar Templates de Documentos|?|
-|HU8|Buscar por Documento|?|
+|HU8|Buscar e Reutilizar Documento Existente|?|
 
 ## Histórias Técnicas
 
