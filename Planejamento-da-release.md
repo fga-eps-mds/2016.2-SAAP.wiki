@@ -17,8 +17,9 @@
 
 | Código                  | Nome | Pontuação |
 |-----------------------|----------|-------|
-|HT1|Testes de views e models de autenticacao da R1||
+|HT1|Testes de views de autenticacao da R1||
 |HT2|Testes funcionais da r1||
+|HT3|Testes de models de autenticacao da R1||
 
 ## Descrições e Critérios de Aceitação
 
