@@ -1,14 +1,24 @@
 # Derivação de requisitos
 
 ## Épica 1
+* Administração de gabinete
 
 ### Feature 1
+* Gerenciar Boletim Eletrônico
+* Gerenciar Tickets 
+* Importar Gabinete
 
 #### Histórias
 
+
 ## Épica 2
+* Administração de RH do gabinete
 
 ### Feature 2
+* Gerenciar Agenda
+* Gerenciar Tarefas
+* Gerenciar Eventos
+* Criar cidadão
 
 #### Histórias
 
