@@ -4,9 +4,10 @@
 * Administração de gabinete
 
 ### Feature 1
-* Gerenciar Boletim Eletrônico
-* Gerenciar Tickets 
-* Importar Gabinete
+* Gerenciar Documentos(1)
+* Gerenciar Tickets(2)
+* Gerenciar Boletim Eletrônico(3) 
+* Importar Gabinete(4)
 
 #### Histórias
 
