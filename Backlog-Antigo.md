@@ -1,3 +1,5 @@
+| Código                  | Nome | Pontuação |
+|-----------------------|----------|-------|
 |HU1|Gerenciar Gabinete|13|
 |HU2|Gerenciar Administrador de Gabinete|😳8|
 |HU3|Criar e Enviar Boletim Eletrônico|20|
