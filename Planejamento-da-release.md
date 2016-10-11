@@ -9,7 +9,7 @@
 |HU1|Deletar ticket|2|
 |HU2|Publicar ticket|5|
 |HU3|Página do vereador|3|
-|HU4|Criar grupos de contatos||
+|HU4|Criar grupos de contatos|5|
 |HU5|Enviar Documento (carta e oficio)|8|
 |HU6|Exportar Documentos pra pdf|?|
 |HU7|Enviar Documentos usando templates|?|
