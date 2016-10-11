@@ -12,6 +12,7 @@
 |HU6|Criar e Enviar Ofícios e Malas Diretas|20|
 |HU7|Gerenciar Templates de Documentos|?|
 |HU8|Buscar e Reutilizar Documento Existente|?|
+|HU9|Gerenciar Ticket|?|
 
 ## Histórias Técnicas
 
