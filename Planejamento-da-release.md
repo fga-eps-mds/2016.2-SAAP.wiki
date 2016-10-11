@@ -9,7 +9,7 @@
 |HU1|Deletar ticket|?|
 |HU2|Publicar ticket|?|
 |HU3|Página do vereador|?|
-|HU4|Enviar Boletim eletrônico|?|
+|HU4|Enviar Ofícios e Malas Diretas|?|
 |HU5|Criar grupos de contatos|?|
 
 ## Histórias Técnicas
