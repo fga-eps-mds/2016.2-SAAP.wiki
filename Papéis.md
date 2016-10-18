@@ -12,6 +12,7 @@ O Time de Desenvolvimento é composto por aqueles que criam os incrementos no pr
 | Data                  | Disciplina | Nome         |
 |-----------------------|:----------:|--------------|
 |xx/xx|GPP||
+|xx/xx|GPP||
 |xx/xx|GPP|Halê Valente|
 |15/10|GPP|Lucas Severo|
 
