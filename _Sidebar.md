@@ -2,6 +2,7 @@
     * [[Equipe]]
     * [[Ferramentas]]
     * [[Licença]]
+    * [[Glosário]]
 * **[[R1]]**
 * **R2**
     * [[Planejamento da release]]
