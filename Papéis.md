@@ -1,5 +1,3 @@
-# Papéis
-
 ## Product Owner
 Ele é o que conhece o negócio e a necessidade do usuário final. De posse deste conhecimento, ele pode priorizar as necessidades do usuário e decidir o que mais agrega valor ao negócio, para que seja entregue primeiro.
 
