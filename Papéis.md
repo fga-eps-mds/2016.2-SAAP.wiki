@@ -10,7 +10,7 @@ O Time de Desenvolvimento é composto por aqueles que criam os incrementos no pr
 #Quadro dos PO
 >
 | Data                  | Disciplina | Nome         |
-|-----------------------|:----------:|
+|-----------------------|:----------:|--------------|
 |xx/xx|GPP||
 |xx/xx|GPP|Halê Valente|
 |15/10|GPP|Lucas Severo|
@@ -18,6 +18,8 @@ O Time de Desenvolvimento é composto por aqueles que criam os incrementos no pr
 
 # Quadro dos Scrum Master
 >
+| Data                  | Disciplina | Nome         |
+|-----------------------|:----------:|--------------|
 |xx/xx|MDS|André Felipe Fleck Bedran|
 |xx/xx|MDS|André Felipe Fleck Bedran|
 |08/15|MDS|Vinícius Rodrigues Oliveira|
