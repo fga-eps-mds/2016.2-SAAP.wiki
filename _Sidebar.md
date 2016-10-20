@@ -7,6 +7,7 @@
 * **R2**
     * [[Planejamento da release]]
     * [[Acompanhamento do projeto]]
+       * [[Sprint 0]]
     * [[Papéis]]
     * [[Gerenciamento de Requisitos]]
     * [[Controle de Qualidade]]
