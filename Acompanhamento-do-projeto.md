@@ -8,7 +8,7 @@
 
 ## Gráfico de Burndown
 
-## Explicação das tarefas atrazadas e movimentação de pontos (replanejamentos)
+## Explicação das tarefas atrasadas e movimentação de pontos (replanejamentos)
 
 # Velocity
 
