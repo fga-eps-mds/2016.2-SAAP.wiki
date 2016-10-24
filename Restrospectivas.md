@@ -2,17 +2,33 @@
 
 ### Bom
 
+* Melhor entendimento da situação do projeto.
+* Fácil entendimento da metodologia por parte de MDS.
+
 ### A Melhorar
 
+* Realização das atividades delegeadas.
+* Disponibilidade para reuniões.
+
 ### A Descartar
+
+_Não se aplica._
 
 # Sprint 1
 
 ### Bom
 
+* Fechamento das issues.
+* Esforço da equipe.
+ 
 ### A Melhorar
 
+* Desenvolvimento de Testes.
+* Disponibilidade para pareamento.
+
 ### A Descartar
+
+* Desenvolvimento sem testes.
 
 # Sprint 2
 
