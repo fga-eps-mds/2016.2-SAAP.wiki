@@ -11,11 +11,13 @@
 |HU3|Página do vereador|3|
 |HU4|Criar grupos de contatos|5|
 |HU5|Enviar Documento (carta e oficio)|8|
-|HU6|Exportar Documentos pra pdf|?|
-|HU7|Enviar Documentos usando templates|?|
-|HU8|Enviar Mala direta|?|
-|HU9|Exportar Mala direta pra pdf|?|
-|HU10|Enviar Mala direta usando templates|?|
+|HU6|Exportar Documentos pra pdf|8|
+|HU7|Enviar Documentos como email (corpo do email)|8|
+|HU8|Enviar Documentos usando templates|?|
+|HU9|Enviar Mala direta|8|
+|HU10|Exportar Mala direta pra pdf|5|
+|HU11|Enviar Mala Direta como email (corpo do email)|?|
+|HU12|Enviar Mala direta usando templates|?|
 
 
 ## Histórias Técnicas
