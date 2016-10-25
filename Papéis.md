@@ -33,7 +33,7 @@ O Time de Desenvolvimento é composto por aqueles que criam os incrementos no pr
 A partir da Sprint 4, foi adotada um divisão de 2 times dentro da equipe, com o objetivo de diminuir a dispersão da comunicação entre o grupo, e criar um ambiente de competitividade entre os dois, para que aumentasse as produtividade. As duas equipes contaram com um Scrum Master para cada e seus respectivos desenvolvedores. Foi também designado um integrante da equipe para atuar no papel de PMO(_Project Manager and Owner_), que terá a função de ser PO para ambos os times e coletar as releases das sprints de cada equipe e dirigir o ART. 
 
 ### Sprint 4
-
+>
 | PMO | Scrum Master - Equipe 1 | Scrum Master - Equipe 2  | Data |
 |-----|-------------------------|--------------------------|------|
 |Gustavo Sabino| Gabriela Alves| Anna Larissa Martins|25/10|
