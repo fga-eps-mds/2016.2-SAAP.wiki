@@ -52,9 +52,23 @@ _Não se aplica._
 
 ### Bom
 
+* Proatividade da equipe.
+* Melhora no monitoramento das atividades durante a sprint.
+* Burndown melhor desenvolvido.
+
 ### A Melhorar
 
+* Nem todos as issues foram fechadas.
+* Tarefas muito grandes. 
+* Falta de disponibilidade para pareamentos.
+* Comprometimento com a reunião semanal.
+* Falta de produtividade fora das reuniẽs.
+* Falha no domínio de git e GCS.
+* Falta de comunicação entre responsáveis por tarefas dependentes.
+
 ### A Descartar
+
+_Não Se Aplica_
 
 # Sprint 4
 
