@@ -1,6 +1,7 @@
 # Histórias (Milestones) e Kanban
 
 [Histórias](https://github.com/Treinamento-MDS/Sistema-de-Apoio-Atividade-Parlamentar/milestones?state=closed)
+
 Foi definido que as histórias de usuário seriam as Milestones do repositório de MDS, já que temos como associar Issues a elas e definir uma data para entrega.
 
 [Kanban](https://github.com/Treinamento-MDS/Sistema-de-Apoio-Atividade-Parlamentar/projects/1)
