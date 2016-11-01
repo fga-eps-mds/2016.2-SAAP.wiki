@@ -24,10 +24,10 @@
 
 | Código                  | Nome | Pontuação |
 |-----------------------|----------|-------|
-|HT1|Testes de views de autenticacao da R1||
-|HT2|Testes funcionais da r1||
-|HT3|Testes de models de autenticacao da R1||
-|HT4|atualizar templates com relacao aos feedbacks||
+|HT1|Testes de views de autenticacao da R1|8|
+|HT2|Testes funcionais da r1|13|
+|HT3|Testes de models de autenticacao da R1|3|
+|HT4|atualizar templates com relacao aos feedbacks|5|
 
 ## Descrições e Critérios de Aceitação
 
