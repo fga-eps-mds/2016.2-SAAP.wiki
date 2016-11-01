@@ -28,11 +28,3 @@
 |HT2|Testes funcionais da r1|13|
 |HT3|Testes de models de autenticacao da R1|3|
 |HT4|atualizar templates com relacao aos feedbacks|5|
-
-## Descrições e Critérios de Aceitação
-
-### US001. Criar contatos para uma agenda de um gabinte
-
-Eu, como organizador de contatos, desejo.....
-
-**Critérios de Aceitação:**
