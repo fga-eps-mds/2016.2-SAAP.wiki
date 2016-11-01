@@ -20,7 +20,7 @@ Não usávamos Milestones, e sim labels para definir as histórias, mas percebem
 |-------------------|----------|----------|---------|--------|--------|--------|--------|--------|
 |Pontos Planejados  |     22   |    31    |   23    |        |        |        |        |        |
 |Dívida Técnica     |     0    |    26    |   13    |        |        |        |        |        |
-|Pontos Executados  |     9    |    13    |         |        |        |        |        |        |
+|Pontos Executados  |     9    |    13    |   36    |        |        |        |        |        |
 
 ## Gráfico de Burndown
 
