@@ -36,7 +36,7 @@ A partir da Sprint 4, foi adotada um divisão de 2 times dentro da equipe, com o
 >
 | PMO | Scrum Master - Equipe 1 | Scrum Master - Equipe 2  | Data |
 |-----|-------------------------|--------------------------|------|
-|Gustavo Sabino| Gabriela Alves| Anna Larissa Martins|25/10|
+|Gustavo Sabino| Gabriela Alves| Mateus de Morais|25/10|
 ||||
 ||||
 ||||
