@@ -18,9 +18,9 @@ Não usávamos Milestones, e sim labels para definir as histórias, mas percebem
 
 |                   | Sprint 0 | Sprint 1 | Sprint 2|Sprint 3|Sprint 4|Sprint 5|Sprint 6|Sprint 7|
 |-------------------|----------|----------|---------|--------|--------|--------|--------|--------|
-|Pontos Planejados  |     22   |    31    |   23    |        |        |        |        |        |
-|Dívida Técnica     |     0    |    26    |   13    |        |        |        |        |        |
-|Pontos Executados  |     9    |    13    |   36    |        |        |        |        |        |
+|Pontos Planejados  |     22   |    31    |   23    |   42   |        |        |        |        |
+|Dívida Técnica     |     0    |    26    |   13    |   8    |        |        |        |        |
+|Pontos Executados  |     9    |    13    |   36    |   0    |        |        |        |        |
 
 ## Gráfico de Burndown
 
