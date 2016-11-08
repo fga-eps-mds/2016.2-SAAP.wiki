@@ -18,7 +18,7 @@ Não usávamos Milestones, e sim labels para definir as histórias, mas percebem
 
 |                   | Sprint 0 | Sprint 1 | Sprint 2|Sprint 3|Sprint 4|Sprint 5|Sprint 6|Sprint 7|
 |-------------------|----------|----------|---------|--------|--------|--------|--------|--------|
-|Pontos Planejados  |     24   |    10  |   29    |   18   |      |        |        |        |
+|Pontos Planejados  |     24   |    10  |   29    |   21   |      |        |        |        |
 |Dívida Técnica Acumulada|     0    |    13    |   13    |   0    |       |        |        |        |
 |Pontos Executados  |     11    |    10    |   42    |   0    |        |        |        |        |
 
