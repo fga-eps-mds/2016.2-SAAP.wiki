@@ -18,7 +18,7 @@
 |HU10|Enviar Mala direta|8|
 |HU11|Exportar Mala direta pra pdf|5|
 |HU12|Enviar Mala Direta como email (corpo do email)|3|
-|HU13|Enviar Mala direta usando templates|?|
+|HU13|Criar Administrador do Sistema|8|
 
 
 
