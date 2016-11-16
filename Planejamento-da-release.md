@@ -19,6 +19,7 @@
 |HU11|Exportar Mala direta pra pdf|5|
 |HU12|Enviar Mala Direta como email (corpo do email)|3|
 |HU13|Criar Administrador do Sistema|8|
+|HU14|Implementar Gabinete no Sistema|13|
 
 
 
