@@ -30,9 +30,9 @@ Não usávamos Milestones, e sim labels para definir as histórias, mas percebem
 
 |                   | Sprint 0 | Sprint 1 | Sprint 2|Sprint 3|Sprint 4|Sprint 5|Sprint 6|Sprint 7|
 |-------------------|----------|----------|---------|--------|--------|--------|--------|--------|
-|Pontos Planejados  |          |          |         |        |        |        |        |        |
-|Pontos Executados  |          |          |         |        |        |        |        |        |
-|Velocity           |          |          |         |        |        |        |        |        |
+|Pontos Planejados  |     24     |     10     |    29     |   34     |    8    |    x    |    x    |    x    |
+|Pontos Executados  |     11     |     10     |     42    |    26    |    16    |    x    |    x    |    x    |
+|Velocity           |     11     |     10,5     |     21    |    22,25    |    21    |    x    |    x    |    x   |
 
 ## Gráfico de Velocity
 
