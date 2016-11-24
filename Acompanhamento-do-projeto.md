@@ -16,11 +16,11 @@ Não usávamos Milestones, e sim labels para definir as histórias, mas percebem
 
 # Burndown
 
-|                   | Sprint 0 | Sprint 1 | Sprint 2|Sprint 3|Sprint 4|Sprint 5|Sprint 6|Sprint 7|
-|-------------------|----------|----------|---------|--------|--------|--------|--------|--------|
-|Pontos Planejados  |     24   |    10  |   29    |   34   |   8   |        |        |        |
-|Dívida Técnica Acumulada|     0    |    13    |   13    |   0    |   8    |        |        |        |
-|Pontos Executados  |     11    |    10    |   42    |   26    |        |        |        |        |
+|                   | Sprint 0 | Sprint 1 | Sprint 2|Sprint 3|Sprint 4|
+|-------------------|----------|----------|---------|--------|--------|
+|Pontos Planejados  |     24   |    10  |   29    |   34   |   8   |
+|Dívida Técnica Acumulada|     0    |    13    |   13    |   0    |   8    |
+|Pontos Executados  |     11    |    10    |   42    |   26    |    16    |
 
 ## Gráfico de Burndown
 
@@ -28,11 +28,11 @@ Não usávamos Milestones, e sim labels para definir as histórias, mas percebem
 
 # Velocity
 
-|                   | Sprint 0 | Sprint 1 | Sprint 2|Sprint 3|Sprint 4|Sprint 5|Sprint 6|Sprint 7|
-|-------------------|----------|----------|---------|--------|--------|--------|--------|--------|
-|Pontos Planejados  |     24     |     10     |    29     |   34     |    8    |    x    |    x    |    x    |
-|Pontos Executados  |     11     |     10     |     42    |    26    |    16    |    x    |    x    |    x    |
-|Velocity           |     11     |     10,5     |     21    |    22,25    |    21    |    x    |    x    |    x   |
+|                   | Sprint 0 | Sprint 1 | Sprint 2|Sprint 3|Sprint 4|
+|-------------------|----------|----------|---------|--------|--------|
+|Pontos Planejados  |     24     |     10     |    29     |   34     |    8    |
+|Pontos Executados  |     11     |     10     |     42    |    26    |    16    |
+|Velocity           |     11     |     10,5     |     21    |    22,25    |    21    |
 
 ## Gráfico de Velocity
 
