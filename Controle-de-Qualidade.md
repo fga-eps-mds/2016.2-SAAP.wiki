@@ -36,6 +36,7 @@ Para alcançar os critérios, diversas refatorações foram efetuadas:
 ![](http://i.imgur.com/mCjXW1T.png)
 ![](http://i.imgur.com/xJaQrFS.png)
 ![](http://i.imgur.com/KIZeeuz.png)
+![](http://i.imgur.com/KGD4TyP.png)
 
 
 
