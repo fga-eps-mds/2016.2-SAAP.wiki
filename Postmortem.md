@@ -6,7 +6,7 @@ O objetivo desta seção é formalizar e registrar um histórico das decisões q
 ### 2. Pontos Positivos
 
 
-#### 3. Pontos Negativos
+### 3. Pontos Negativos
 
 
 ### 4. Considerações sobre o produto final
