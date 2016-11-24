@@ -32,7 +32,12 @@ Algo similar ocorreu com os seguintes PRs:
 
 Para alcançar os critérios, diversas refatorações foram efetuadas:
 
+![](http://i.imgur.com/7igS86m.png)
+![](http://i.imgur.com/mCjXW1T.png)
+![](http://i.imgur.com/xJaQrFS.png)
 ![](http://i.imgur.com/KIZeeuz.png)
+
+
 
 
 
