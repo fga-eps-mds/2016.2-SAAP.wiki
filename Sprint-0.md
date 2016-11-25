@@ -1,9 +1,12 @@
 **Período:** 06-Outubro — 13-Outubro (Uma semana)
 
 **Pontos Planejados**: 24
+
 **Pontos Adicionados**: 0
 
 **Pontos Totais**: 24
+
+**Pontos Executados**: 11
 
 ##Papéis
 Abaixo apresentamos a função de cada integrante da equipe nessa sprint.
