@@ -3,11 +3,14 @@
 
 Acesse a demo do site rodando aqui http://bit.ly/saap-dev
 
-Crie contas de cidadão e utilize o organizador de contatos padrão:
+Usuários:
+user1
+adm_sys
+adm_gab_1
+adm_gab_2
+organizador
 
-org-contatos: organizador
-
-senha: 123456
+Todas as senhas: 123456
 
 # Evolução do SAAP - Interlegis
 
