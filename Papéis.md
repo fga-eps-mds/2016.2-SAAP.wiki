@@ -13,7 +13,7 @@ O Time de Desenvolvimento é composto por aqueles que criam os incrementos no pr
 >
 | Data                  | Disciplina | Nome         |
 |-----------------------|:----------:|--------------|
-|24/10|GPP|Halê Valente|
+|24/09|GPP|Halê Valente|
 |01/10|MDS|André Bedran |
 |08/10|GPP|Lucas Severo|
 |15/10|GPP|Lucas Severo|
@@ -23,7 +23,7 @@ O Time de Desenvolvimento é composto por aqueles que criam os incrementos no pr
 >
 | Data                  | Disciplina | Nome         |
 |-----------------------|:----------:|--------------|
-|24/10|MDS|André Bedran|
+|24/09|MDS|André Bedran|
 |01/10|MDS|Lucas Severo|
 |08/10|MDS|Vinícius Rodrigues Oliveira|
 |15/10|GPP|Gustavo Sabino|
