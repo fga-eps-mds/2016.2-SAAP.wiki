@@ -11,9 +11,9 @@
 ---
 
 ##Backlog da Sprint
-* **HU1** - Deletar Ticket [HU1](https://github.com/Treinamento-MDS/Sistema-de-Apoio-Atividade-Parlamentar/milestone/1?closed=1)
-* **HU2** - Publicar Ticket na página do vereador [HU2](https://github.com/Treinamento-MDS/Sistema-de-Apoio-Atividade-Parlamentar/milestone/2?closed=1) 
-* **HU3** - Página do vereador  [HU3](https://github.com/Treinamento-MDS/Sistema-de-Apoio-Atividade-Parlamentar/milestone/3?closed=1)
+* **HT1** - Testes de views de autenticacao da R1 
+* **HT2** - Testes funcionais da r1
+* **HT3** - Testes de models de autenticacao da R1
 
 ---
 ##Papéis   
