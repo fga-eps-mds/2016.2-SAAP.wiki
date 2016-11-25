@@ -13,12 +13,14 @@ Os pontos que será identificados a baixo foram o que nos rendeu um resultado po
 |Colaboração|A colaboração dos integrantes foi de extrema importância para o sucesso.|
 |Decisões|Decisões coletivas sendo mais aceitas que as decisões individuais.|
 |Iteração com o Cliente|Ótima comunicação com o cliente, deixando-nos mais perto do projeto.|
-|Plataforma utilizada|Estudo por meio de |
+|Plataforma utilizada| Como os integrantes de GPP todos sabiam Django-Python tornou mais simples para passar para os integrantes de MDS |
+|||
 
 ### 3. Pontos Negativos
 
 |**Ponto**|**Notas**|
 |---------|--------------|
+|  |  |
 
 ### 4. Considerações sobre o produto final
 
