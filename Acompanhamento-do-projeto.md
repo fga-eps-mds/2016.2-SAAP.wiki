@@ -33,8 +33,9 @@
 ###Sprint 3  
 ![Imgur](http://i.imgur.com/Sn9UDzY.jpg)  
 ###Sprint 4  
-![](http://i.imgur.com/mhidtyH.png)
-
+![](http://i.imgur.com/mhidtyH.png)  
+###Geral
+Para visualizar o burndown geral do projeto acesse esse [link](https://docs.google.com/spreadsheets/d/1-HmUzWEeia8S3WpwGZbV8YoHUU7J0BH3ji42IotRm4Q/edit#gid=0)
 
 ---
 
