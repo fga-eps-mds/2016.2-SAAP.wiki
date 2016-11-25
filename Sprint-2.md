@@ -37,7 +37,7 @@ Cada membro da Equipe decide quais Atividades irão trabalhar durante o dia, den
 ##Métricas do Time
 
 ###Burn Down
-![Burn Down 2](http://i.imgur.com/Gv8R2iH.png)
+![Burn Down 2](http://i.imgur.com/IHRZIPU.png)
 
 
 ###Velocity
