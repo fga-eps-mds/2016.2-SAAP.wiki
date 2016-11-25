@@ -22,7 +22,7 @@
 |Dívida Técnica Acumulada|     0    |    13    |   13    |   0    |   8    |
 |Pontos Executados  |     11    |    10    |   42    |   26    |    8    |
 
-## Gráfico de Burndown
+## Gráficos de Burndown
 
 ###Sprint 0  
 ![Burn Down 0](http://i.imgur.com/Gv8R2iH.png)  
