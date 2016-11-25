@@ -62,6 +62,3 @@
 
 ###Velocity
 ![Imgur](http://i.imgur.com/VELdujU.jpg)
-
-
-###EVM
