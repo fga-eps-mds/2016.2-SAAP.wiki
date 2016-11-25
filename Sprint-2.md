@@ -10,10 +10,10 @@
 
 ---
 ##Backlog da Sprint
-* **HU** - 
-* **HU** -   
-* **HU** - 
-
+* **HU4** - Criar grupos de contatos
+* **HU5** - Enviar Documento (carta e oficio) 
+* **HU6** - Exportar Documentos pra pdf
+* **HU7** - Enviar Documentos como email
 ---
 
 ##Papéis
