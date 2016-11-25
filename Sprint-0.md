@@ -25,6 +25,7 @@ Cada membro da Equipe decide quais Atividades irão trabalhar durante o dia, den
 
 ###Pareamento Fixo
 | Gabriela | Mateus |
+|------------------|-------------|
 | Vinícius | Lucas |
 | Renata | André |
 
