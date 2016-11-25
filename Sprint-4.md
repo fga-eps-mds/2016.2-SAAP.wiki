@@ -6,7 +6,7 @@
 
 **Pontos Totais**: 16
 
-**Pontos Executados**: 16
+**Pontos Executados**: 8
 
 ---
 ##Backlog da Sprint
