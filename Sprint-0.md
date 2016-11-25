@@ -16,7 +16,8 @@
 * **HU3** - Página do vereador  
 
 ---
-##Papéis Abaixo apresentamos a função de cada integrante da equipe nessa sprint.
+##Papéis   
+Abaixo apresentamos a função de cada integrante da equipe nessa sprint.  
 |![Imgur](http://i.imgur.com/OvYAUCws.jpg)|![Imgur](http://i.imgur.com/vrZxlods.jpg) |
 |------------------|-------------|
 | Halê Valente    |  André Bedran   |
