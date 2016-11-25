@@ -11,17 +11,21 @@
 ##Papéis
 Abaixo apresentamos a função de cada integrante da equipe nessa sprint.
 
-| Papel            | Responsável |
+|![Imgur](http://i.imgur.com/wxGWNX5s.jpg)|![Imgur](http://i.imgur.com/vrZxlods.jpg) |
 |------------------|-------------|
-| Scrum Master     | André Bedran     |
-| Product Owner    | Lucas Severo   |
-| Desenvolvimento  | Vinícius |
-| Desenvolvimento  | Renata |
-| Desenvolvimento  | Gustavo |
-| Desenvolvimento  | Gabriela |
-| Desenvolvimento  | Mateus |
-| Desenvolvimento  | Halê |
-| Desenvolvimento  | Anna |
+| Lucas Severo    |  André Bedran   |
+| **Product Owner**    | **Scrum Master**  |  
+  
+  
+| Time de desenvolvimento|      |
+|-----------------|--------------|
+|Vinícus|![Imgur](http://i.imgur.com/KvvPKQ5s.jpg)|
+|Mateus|![Imgur](http://i.imgur.com/js8pCSNs.jpg)|
+|Anna|![Imgur](http://i.imgur.com/5tqGx7Qs.jpg)|
+|Gabriela|![Imgur](http://i.imgur.com/BA0X90As.jpg)|
+|Gustavo|![Imgur](http://i.imgur.com/iSKrTd5s.jpg)|
+|Renata|![Imgur](http://i.imgur.com/NJEfx5Bs.jpg)|
+|Halê|![Imgur](http://i.imgur.com/OvYAUCws.jpg)|
 
 
 ##Pareamento
