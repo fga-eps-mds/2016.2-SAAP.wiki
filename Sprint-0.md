@@ -1,4 +1,4 @@
-**Período:** 24-Setembro — 01-Outubro (Uma semana)
+**Período:** 06-Outubro — 13-Outubro (Uma semana)
 
 **Pontos Planejados**: 24
 **Pontos Adicionados**: 0
@@ -17,12 +17,22 @@ Abaixo apresentamos a função de cada integrante da equipe nessa sprint.
 | Desenvolvimento  | Gustavo |
 | Desenvolvimento  | Gabriela |
 | Desenvolvimento  | Mateus |
+| Desenvolvimento  | Lucas |
 
 ##Pareamento
+
+Cada membro da Equipe decide quais Atividades irão trabalhar durante o dia, dentro do escopo definido para cada Sprint. Os membros decidem também como farão o Pareamento, nessa semana decidimos por adotar com alguns membros um pareamento fixo, mas não significa que eles não podem parear com outros membros da equipe. 
+
+###Pareamento Fixo
+| Gabriela | Mateus |
+| Vinícius | Lucas |
+| Renata | André |
 
 ##Métricas do Time
 
 ###Burn Down
+
+
 
 ###Velocity
 
