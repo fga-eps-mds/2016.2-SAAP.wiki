@@ -32,9 +32,9 @@ Cada membro da Equipe ficou responsável por decidir em quais Atividades irão t
 
 | Membro 1 | Membro 2 |
 |------------------|-------------|
-| -- | -- |
-| -- | -- |
-| -- | -- |
+| Mateus | Andre |
+| Renata | Gabriela |
+| Halê | Vinicius |
 
 ##Métricas do Time
 
