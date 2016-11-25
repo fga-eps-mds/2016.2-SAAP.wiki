@@ -12,7 +12,7 @@
 
 ##Backlog da Sprint
 * **HT1** - Testes de views de autenticacao da R1 
-* **HT2** - Testes funcionais da r1
+* **HT2** - Testes funcionais da R1
 * **HT3** - Testes de models de autenticacao da R1
 
 ---
