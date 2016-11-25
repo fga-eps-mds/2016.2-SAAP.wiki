@@ -12,8 +12,8 @@
 
 ##Backlog da Sprint
 * **HU1** - Deletar Ticket 
-> classmethod para deleção de tickets 
 * **HU2** - Publicar Ticket na página do vereador  
+* **HU3** - Página do vereador  
 
 ---
 ##Papéis Abaixo apresentamos a função de cada integrante da equipe nessa sprint.
