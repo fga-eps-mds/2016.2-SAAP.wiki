@@ -2,7 +2,7 @@
 
 **Pontos Planejados**: 24
 
-**Pontos Adicionados**: 0
+**Dividas Técnicas**: 0
 
 **Pontos Totais**: 24
 
