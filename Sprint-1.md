@@ -54,5 +54,4 @@ Cada membro da Equipe ficou responsável por decidir em quais Atividades irão t
 
 
 ###Velocity
-
-###EVM
+![Velocity 1](http://i.imgur.com/NEIyjic.jpg)
