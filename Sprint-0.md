@@ -44,7 +44,7 @@ Cada membro da Equipe decide quais Atividades irão trabalhar durante o dia, den
 
 ###Quadro de Pareamento  
  
-![Imgur](http://i.imgur.com/DOQkcBIm.png)
+![Imgur](http://i.imgur.com/DOQkcBIh.png)
 
 ---
 
