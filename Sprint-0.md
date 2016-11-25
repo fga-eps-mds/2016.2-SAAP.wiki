@@ -44,16 +44,7 @@ Cada membro da Equipe decide quais Atividades irão trabalhar durante o dia, den
 
 ###Quadro de Pareamento  
  
-|     | Gabriela | Mateus | Vinícius | Lucas | Anna     | Gustavo| Renata   | André |
-|-------|-------|------|-----|----|----|-----|----|---|
-| **Gabriela** |   X   |  * |    |    |   |    |    |  |
-| **Mateus** |      |   X   |    |    |   |    |    |  |  |
-| **Vinícius** |       |    |  X   |    |   |    |    |   |
-| **Lucas** |      |    |  *  | X   |   |    |    |   |
-| **Anna**     |       |    |    |    | X  |    |    |   |
-| **Gustavo**|      |    |    |    | *  |  X   |    |   |
-| **Renata**   |       |    |    |    |   |    |  X   |  * |
-| **André** |      |    |    |    |   |    |   | X  |
+![Imgur](http://i.imgur.com/DOQkcBIm.png)
 
 ---
 
