@@ -1,24 +1,29 @@
-**Período:** 4-Out — 10-Out (Uma semana)
+**Período:** 24-Setembro — 01-Outubro (Uma semana)
 
-**Pontos Planejados**: 26
-
+**Pontos Planejados**: 24
 **Pontos Adicionados**: 0
 
-**Pontos Totais**: 26
+**Pontos Totais**: 24
 
+##Papéis
 Abaixo apresentamos a função de cada integrante da equipe nessa sprint.
 
 | Papel            | Responsável |
 |------------------|-------------|
 | Scrum Master     | André Bedran     |
-| Product Owner    | --    |
+| Product Owner    | Halê Valente    |
+| Desenvolvimento  | Vinícius |
+| Desenvolvimento  | Renata |
+| Desenvolvimento  | Gustavo |
+| Desenvolvimento  | Gabriela |
+| Desenvolvimento  | Mateus |
 
-###Pareamento
+##Pareamento
 
-###Métricas do Time
+##Métricas do Time
 
-####Burn Down
+###Burn Down
 
-####Velocity
+###Velocity
 
-####EVM
+###EVM
