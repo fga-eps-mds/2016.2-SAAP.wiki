@@ -10,9 +10,9 @@
 
 ---
 ##Backlog da Sprint
-* **HU1** - Deletar Ticket 
-* **HU2** - Publicar Ticket na página do vereador  
-* **HU3** - Página do vereador  
+* **HU** - 
+* **HU** -   
+* **HU** - 
 
 ---
 
