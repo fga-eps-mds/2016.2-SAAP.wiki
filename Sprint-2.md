@@ -1,4 +1,4 @@
-**Período:** 20-Outubro — 01-Novembro (Uma semana)
+**Período:** 20-Outubro — 01-Novembro (Duas semana)
 
 **Pontos Planejados**: 29
 
