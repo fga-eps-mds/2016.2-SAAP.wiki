@@ -59,6 +59,5 @@ Em GPP e MDS iremos migrar o SAAP de python/zope para python/django para facilit
     
     http://ftp.interlegis.gov.br/pub/interlegis/STC/saap/
     
-    http://www.interlegis.leg.br/produtos_servicos/tecnologia/produtos/saap/20030310102413/20030310102539
-
-    [Apresentação em slide do projeto](https://docs.google.com/presentation/d/15RDHSZc8cKpelNGfFpNkPZzcC7bk2nhqhP0bRqpkf7w/edit#slide=id.p28)
+    http://www.interlegis.leg.br/produtos_servicos/tecnologia/produtos/saap/20030310102413/20030310102539  
+   [Apresentação em slide do projeto](https://docs.google.com/presentation/d/15RDHSZc8cKpelNGfFpNkPZzcC7bk2nhqhP0bRqpkf7w/edit#slide=id.p28)
