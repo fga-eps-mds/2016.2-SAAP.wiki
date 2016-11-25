@@ -22,19 +22,23 @@ O sistema é desenvolvido de forma evolutiva e incorpora as sugestões e recomen
 Em GPP e MDS iremos migrar o SAAP de python/zope para python/django para facilitar manutenibilidade e qualidade do código e evoluir incluindo novas funcionalidades.
 #Integrantes
 >
-| Nome                  | Disciplina | E-mail                     | Github              |
-|-----------------------|:----------:|----------------------------|---------------------|
-|André Felipe Fleck Bedran|MDS|affbedran@gmail.com|github.com/affbedran|
-|Mateus de Morais Amaro da Silva|MDS|mateusmorais@hotmail.com.br|github.com/mateusdemorais|
-|Vinícius Rodrigues Oliveira|MDS|vinifladf@gmail.com|github.com/vinicinolivera|
-|Renata F. Sousa|MDS|renata.rfsouza@gmail.com|github.com/Renatafsouza|
-|Gabriela Alves da Gama|MDS|gabrielaalvesdagama@gmail.com|github.com/gag2502| 
-||||| 
-|Lucas Severo Alves|GPP|lucassalves65@gmail.com|github.com/aldarionsevero|
-|Hale Valente Silva|GPP|halevalente@gmail.com|github.com/halevalente|
-|Anna Larissa|GPP|annalarissa.mmm@gmail.com|github.com/annalari|
-|Gustavo Sabino|GPP|gustavo.sabino@hotmail.com|github.com/Rapifire| 
+| MDS  | Nome                  | E-mail                     | Github              |
+|-----|-----------------------|:----------:|---------------------|
+|![Imgur](http://i.imgur.com/vrZxlods.jpg)|André Felipe Fleck Bedran|affbedran@gmail.com|[affbedran](github.com/affbedran)|
+|![Imgur](http://i.imgur.com/js8pCSNs.jpg)|Mateus de Morais Amaro da Silva|mateusmorais@hotmail.com.br|[mateusdemorais](github.com/mateusdemorais)|
+|![Imgur](http://i.imgur.com/KvvPKQ5s.jpg)|Vinícius Rodrigues Oliveira|vinifladf@gmail.com|[vinicinolivera](github.com/vinicinolivera)|
+|![Imgur](http://i.imgur.com/NJEfx5Bs.jpg)|Renata F. Sousa|renata.rfsouza@gmail.com|[Renatafsouza](github.com/Renatafsouza)|
+|![Imgur](http://i.imgur.com/BA0X90As.jpg)|Gabriela Alves da Gama|gabrielaalvesdagama@gmail.com|[gag2502](github.com/gag2502)|  
 
+>   
+|GPP| Nome                  | E-mail                     | Github              |
+|----|-----------------------|:----------:|---------------------|
+|![Imgur](http://i.imgur.com/wxGWNX5s.jpg)|Lucas Severo Alves|lucassalves65@gmail.com|[aldarionsevero](github.com/aldarionsevero)|
+|![Imgur](http://i.imgur.com/OvYAUCws.jpg)|Hale Valente Silva|halevalente@gmail.com|[halevalente](github.com/halevalente)|
+|![Imgur](http://i.imgur.com/5tqGx7Qs.jpg)|Anna Larissa|annalarissa.mmm@gmail.com|[annalari](github.com/annalari)|
+|![Imgur](http://i.imgur.com/iSKrTd5s.jpg)|Gustavo Sabino|gustavo.sabino@hotmail.com|[Rapifire](github.com/Rapifire)| 
+
+>
 | Nome                  | Disciplina | E-mail                     | Github              |
 |-----------------------|:----------:|----------------------------|---------------------|
 |Marcelo Cristiano| MDS|marceloabk@hotmail.com|@marceloabk|
