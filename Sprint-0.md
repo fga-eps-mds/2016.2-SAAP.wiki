@@ -17,8 +17,7 @@
 
 ---
 ##Papéis Abaixo apresentamos a função de cada integrante da equipe nessa sprint.
-
-| Papel            |  |
+|||
 |------------------|-------------|
 |![Imgur](http://i.imgur.com/OvYAUCws.jpg)|![Imgur](http://i.imgur.com/vrZxlods.jpg) |
 | Halê Valente    |  André Bedran   |
@@ -47,14 +46,14 @@ Cada membro da Equipe decide quais Atividades irão trabalhar durante o dia, den
  
 |     | Gabriela | Mateus | Vinícius | Lucas | Anna     | Gustavo| Renata   | André |
 |-------|-------|------|-----|----|----|-----|----|---|
-| Gabriela |   X   |  * |    |    |   |    |    |  |
-| Mateus |      |   X   |    |    |   |    |    |  |  |
-| Vinícius |       |    |  X   |    |   |    |    |   |
-| Lucas |      |    |  *  | X   |   |    |    |   |
-| Anna     |       |    |    |    | X  |    |    |   |
-| Gustavo|      |    |    |    | *  |  X   |    |   |
-| Renata   |       |    |    |    |   |    |  X   |  * |
-| André |      |    |    |    |   |    |   | X  |
+| **Gabriela** |   X   |  * |    |    |   |    |    |  |
+| **Mateus** |      |   X   |    |    |   |    |    |  |  |
+| **Vinícius** |       |    |  X   |    |   |    |    |   |
+| **Lucas** |      |    |  *  | X   |   |    |    |   |
+| **Anna**     |       |    |    |    | X  |    |    |   |
+| **Gustavo**|      |    |    |    | *  |  X   |    |   |
+| **Renata**   |       |    |    |    |   |    |  X   |  * |
+| **André** |      |    |    |    |   |    |   | X  |
 
 ---
 
