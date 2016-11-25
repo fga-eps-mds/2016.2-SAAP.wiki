@@ -14,6 +14,8 @@
 * **HU5** - Enviar Documento (carta e oficio) 
 * **HU6** - Exportar Documentos pra pdf
 * **HU7** - Enviar Documentos como email
+* **HT2** - Testes funcionais da R1
+
 ---
 
 ##Papéis
