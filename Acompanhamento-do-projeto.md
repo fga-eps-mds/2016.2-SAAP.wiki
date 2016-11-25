@@ -24,11 +24,16 @@
 
 ## Gráfico de Burndown
 
-###Sprint 0
-###Sprint 1 
-###Sprint 2
-###Sprint 3
-###Sprint 4
+###Sprint 0  
+![Burn Down 0](http://i.imgur.com/Gv8R2iH.png)  
+###Sprint 1  
+![Burn Down 1](http://i.imgur.com/rSpeIpa.png)  
+###Sprint 2  
+![Burn Down 2](http://i.imgur.com/IHRZIPU.png)
+###Sprint 3  
+![Imgur](http://i.imgur.com/Sn9UDzY.jpg)  
+###Sprint 4  
+![](http://i.imgur.com/mhidtyH.png)
 
 
 ---
