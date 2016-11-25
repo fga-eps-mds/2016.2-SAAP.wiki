@@ -1,5 +1,5 @@
 # Grupo 9 GPP/MDS (SAAP - Interlegis)
-![Imgur](http://i.imgur.com/mgZKIHU.png)    
+![Imgur](http://i.imgur.com/Mp7rUnU.jpg)    
 
 Acesse a demo do site rodando aqui http://bit.ly/saap-dev
 
