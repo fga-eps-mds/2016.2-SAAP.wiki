@@ -44,5 +44,9 @@ EVM pode ser visualizado no link abaixo:
 
 [EVM](https://docs.google.com/spreadsheets/d/1_m04gSMIfzYbV98TpkfS7dqTFd-cLTic3f59OFdDu9k/edit?usp=sharing)
 
+# Quadro de confiança
 
+Ao final da última sprint, temos o quadro de confiança abaixo que expressa o quão seguros em relação ás ferramentas e tecnologias utilizadas o grupo está atualmente. Percebe-se que o grupo conseguiu, em geral, nivelar conhecimento por meio de pareamentos e de trocas de aprendizado.
+
+![Imgur](http://i.imgur.com/qN73Nk6.png)
 
