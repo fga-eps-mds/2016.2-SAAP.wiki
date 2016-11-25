@@ -24,7 +24,12 @@
 
 ## Gráfico de Burndown
 
-## Explicação das tarefas atrasadas e movimentação de pontos (replanejamentos)
+###Sprint 0
+###Sprint 1 
+###Sprint 2
+###Sprint 3
+###Sprint 4
+
 
 ---
 
