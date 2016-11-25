@@ -1,4 +1,4 @@
-# Wiki do Grupo 9 GPP/MDS (SAAP - Interlegis)
+# Grupo 9 GPP/MDS (SAAP - Interlegis)
 
 Acesse a demo do site rodando aqui http://bit.ly/saap-dev
 
