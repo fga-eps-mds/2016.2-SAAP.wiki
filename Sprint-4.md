@@ -62,7 +62,7 @@ Cada membro da Equipe decide quais Atividades irão trabalhar durante o dia, den
 ![](http://i.imgur.com/dBPpkG1.png)
 
 ###Velocity
-![](http://i.imgur.com/iH8pgfB.png)
+[Imgur](http://i.imgur.com/VELdujU.jpg)
 
 
 ###EVM
