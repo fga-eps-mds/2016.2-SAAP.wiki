@@ -12,23 +12,35 @@
 
 A partir desta Sprint, foi adotada um divisão de 2 times dentro da equipe, com o objetivo de diminuir a dispersão da comunicação entre o grupo, e criar um ambiente de competitividade entre os dois, para que aumentasse as produtividade. As duas equipes contaram com um Scrum Master para cada e seus respectivos desenvolvedores. Foi também designado um integrante da equipe para atuar no papel de PMO(_Project Manager and Owner_), que terá a função de ser PO para ambos os times e coletar as releases das sprints de cada equipe e dirigir o ART. 
 
-### Equipe 1
-| Papel            | Responsável |
-|------------------|-------------|
-| Scrum Master     | Gabriela    |
-| Project Manager and Owner | Gustavo |
-| Desenvolvedores | Vinícius |
-| Desenvolvedores | Andŕé |
-| Desenvolvedores | Lucas |
+### Equipe 1  
 
-### Equipe 2
-| Papel            | Responsável |
+| ![Imgur](http://i.imgur.com/iSKrTd5s.jpg)|![Imgur](http://i.imgur.com/BA0X90As.jpg)|
 |------------------|-------------|
-| Scrum Master     | Mateus    |
-| Project Manager and Owner | Gustavo |
-| Desenvolvedores | Renata |
-| Desenvolvedores | Halê |
-| Desenvolvedores | Anna |
+| Gustavo   |  Gabriela   |
+| **Product Manager and Owner**    | **Scrum Master**  |  
+  
+  
+| Time de desenvolvimento|      |
+|-----------------|--------------|
+|Vinícus|![Imgur](http://i.imgur.com/KvvPKQ5s.jpg)|
+|André|![Imgur](http://i.imgur.com/vrZxlods.jpg)|
+|Lucas|![Imgur](http://i.imgur.com/wxGWNX5s.jpg)|
+
+
+### Equipe 2  
+
+|![Imgur](http://i.imgur.com/iSKrTd5s.jpg)|![Imgur](http://i.imgur.com/js8pCSNs.jpg) |
+|------------------|-------------|
+| Gustavo   |  Mateus   |
+| **Product Manager and Owner**    | **Scrum Master**  |  
+      
+| Time de desenvolvimento|      |
+|-----------------|--------------|
+|Anna|![Imgur](http://i.imgur.com/5tqGx7Qs.jpg)|
+|Renata|![Imgur](http://i.imgur.com/NJEfx5Bs.jpg)|
+|Halê|![Imgur](http://i.imgur.com/OvYAUCws.jpg)|
+
+
 
 ##Pareamento
 
