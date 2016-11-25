@@ -10,10 +10,12 @@
 
 ---
 ##Backlog da Sprint
-* **HU** - 
-* **HU** -   
-* **HU** - 
-
+* **HU8** - Criar administrador de gabinete 
+* **HU9** -  Enviar Documentos usando templates
+* **HU10** - Enviar Mala direta
+* **HU11** - Exportar Mala direta pra pdf
+* **HU12** - Enviar Mala Direta como email (corpo do email)
+* **HU14** - Implementar Gabinete no Sistema
 ---
 
 ##Papéis
