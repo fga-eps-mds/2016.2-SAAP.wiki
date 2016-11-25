@@ -20,7 +20,7 @@
 |-------------------|----------|----------|---------|--------|--------|
 |Pontos Planejados  |     24   |    10  |   29    |   34   |   8   |
 |Dívida Técnica Acumulada|     0    |    13    |   13    |   0    |   8    |
-|Pontos Executados  |     11    |    10    |   42    |   26    |    16    |
+|Pontos Executados  |     11    |    10    |   42    |   26    |    8    |
 
 ## Gráfico de Burndown
 
@@ -31,8 +31,8 @@
 |                   | Sprint 0 | Sprint 1 | Sprint 2|Sprint 3|Sprint 4|
 |-------------------|----------|----------|---------|--------|--------|
 |Pontos Planejados  |     24     |     10     |    29     |   34     |    8    |
-|Pontos Executados  |     11     |     10     |     42    |    26    |    16    |
-|Velocity           |     11     |     10,5     |     21    |    22,25    |    21    |
+|Pontos Executados  |     11     |     10     |     42    |    26    |    8    |
+|Velocity           |     11     |     10,5     |     21    |    22,25    |    19,4    |
 
 ## Gráfico de Velocity
 
