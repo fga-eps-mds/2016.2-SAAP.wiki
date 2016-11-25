@@ -40,9 +40,7 @@
 
 Cada membro da Equipe decide quais Atividades irão trabalhar durante o dia, dentro do escopo definido para cada Sprint. Os membros decidem também como farão o Pareamento, nessa semana decidimos por adotar com alguns membros um pareamento fixo, mas não significa que eles não podem parear com outros membros da equipe. 
 
-###Pareamento Fixo
-
-##Quadro de Pareamento  
+###Quadro de Pareamento  
  
 |     | Gabriela | Mateus | Vinícius | Lucas | Anna     | Gustavo| Renata   | André |
 |-------|-------|------|-----|----|----|-----|----|---|
