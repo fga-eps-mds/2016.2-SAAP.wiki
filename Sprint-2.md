@@ -47,9 +47,13 @@ A partir desta Sprint, foi adotada um divisão de 2 times dentro da equipe, com 
 |Renata|![Imgur](http://i.imgur.com/NJEfx5Bs.jpg)|
 |Halê|![Imgur](http://i.imgur.com/OvYAUCws.jpg)|
 
+---
+
 ##Pareamento
 
 Cada membro da Equipe decide quais Atividades irão trabalhar durante o dia, dentro do escopo definido para cada Sprint. Os membros decidem também como farão o Pareamento, nessa semana decidimos por não termos mais o pareamento fixo, deixando a equipe trabalhar mais auto-organizável.  
+
+---
 
 ##Métricas do Time
 
