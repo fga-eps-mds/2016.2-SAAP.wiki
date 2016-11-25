@@ -16,7 +16,7 @@
 ---
 
 ##Papéis
-Abaixo apresentamos a função de cada integrante da equipe nessa sprint.
+<p align = "justify" >Abaixo, apresentamos a função de cada integrante da equipe nessa sprint.
 
 |![Imgur](http://i.imgur.com/wxGWNX5s.jpg)|![Imgur](http://i.imgur.com/vrZxlods.jpg) |
 |------------------|-------------|
@@ -38,7 +38,7 @@ Abaixo apresentamos a função de cada integrante da equipe nessa sprint.
 
 ##Pareamento
 
-Cada membro da Equipe ficou responsável por decidir em quais Atividades irão trabalhar durante o dia, dentro do escopo definido para cada Sprint. Os membros decidem também como farão o Pareamento, sendo decidido que durante essa semana haveria um pareamento fixo entre os membros, mas não de forma única e exclusiva. 
+<p align = "justify" >Cada membro da Equipe ficou responsável por decidir em quais Atividades irão trabalhar durante o dia, dentro do escopo definido para cada Sprint. Os membros decidem também como farão o Pareamento, sendo decidido que durante essa semana haveria um pareamento fixo entre os membros, mas não de forma única e exclusiva. 
 
 ###Quadro de Pareamento
 
