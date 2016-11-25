@@ -38,5 +38,8 @@ Não usávamos Milestones, e sim labels para definir as histórias, mas percebem
 
 # Agile EVM
 
+EVM pode ser visualizado no link abaixo:
+https://docs.google.com/spreadsheets/d/1_m04gSMIfzYbV98TpkfS7dqTFd-cLTic3f59OFdDu9k/edit?usp=sharing
+
 ## Tabelas de cálculo
 
