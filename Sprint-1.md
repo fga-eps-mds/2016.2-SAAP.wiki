@@ -41,13 +41,9 @@ Abaixo apresentamos a função de cada integrante da equipe nessa sprint.
 
 Cada membro da Equipe ficou responsável por decidir em quais Atividades irão trabalhar durante o dia, dentro do escopo definido para cada Sprint. Os membros decidem também como farão o Pareamento, sendo decidido que durante essa semana haveria um pareamento fixo entre os membros, mas não de forma única e exclusiva. 
 
-###Pareamento Fixo
+###Quadro de Pareamento
 
-| Membro 1 | Membro 2 |
-|------------------|-------------|
-| Mateus | Andre |
-| Renata | Gabriela |
-| Halê | Vinicius |
+![Imgur](http://i.imgur.com/ksl4rXKh.png)
 
 ---
 
