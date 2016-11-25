@@ -8,6 +8,14 @@
 
 **Pontos Executados**: 10
 
+---
+##Backlog da Sprint
+* **HU** -   
+* **HU** -    
+* **HU** -    
+
+---
+
 ##Papéis
 Abaixo apresentamos a função de cada integrante da equipe nessa sprint.
 
@@ -27,6 +35,7 @@ Abaixo apresentamos a função de cada integrante da equipe nessa sprint.
 |Renata|![Imgur](http://i.imgur.com/NJEfx5Bs.jpg)|
 |Halê|![Imgur](http://i.imgur.com/OvYAUCws.jpg)|
 
+---
 
 ##Pareamento
 
@@ -39,6 +48,8 @@ Cada membro da Equipe ficou responsável por decidir em quais Atividades irão t
 | Mateus | Andre |
 | Renata | Gabriela |
 | Halê | Vinicius |
+
+---
 
 ##Métricas do Time
 
