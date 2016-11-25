@@ -5,7 +5,7 @@
 
 ### 2. Pontos Positivos
 
-* <p align = "justify" >Os pontos que será identificados a baixo foram o que nos rendeu um resultado positivo no projeto SAAP.
+<p align = "justify" >Os pontos que serão identificados a baixo foram o que nos rendeu um resultado positivo no projeto SAAP.
 * <p align = "justify" >**Relacionamento com a equipe:** O bom relacionamento da equipe e a confiança entre os integrantes.
 * <p align = "justify" >**Colaboração:** A colaboração dos integrantes foi de extrema importância para o sucesso.
 * <p align = "justify" >**Decisões:** Decisões coletivas sendo mais aceitas que as decisões individuais.
