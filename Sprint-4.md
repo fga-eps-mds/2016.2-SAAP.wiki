@@ -10,9 +10,8 @@
 
 ---
 ##Backlog da Sprint
-* **HU** - 
-* **HU** -   
-* **HU** - 
+* **HU13** - Criar Administrador do Sistema 
+* **HU10** - Enviar Mala direta
 
 ----
 
