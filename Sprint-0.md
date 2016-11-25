@@ -18,6 +18,7 @@ Abaixo apresentamos a função de cada integrante da equipe nessa sprint.
 | Desenvolvimento  | Gabriela |
 | Desenvolvimento  | Mateus |
 | Desenvolvimento  | Lucas |
+| Desenvolvimento  | Anna  |
 
 ##Pareamento
 
@@ -29,7 +30,8 @@ Cada membro da Equipe decide quais Atividades irão trabalhar durante o dia, den
 |------------------|-------------|
 | Gabriela | Mateus |
 | Vinícius | Lucas |
-| Renata | André |
+| Anna     | Gustavo|
+| Renata   | André |
 
 ##Métricas do Time
 
