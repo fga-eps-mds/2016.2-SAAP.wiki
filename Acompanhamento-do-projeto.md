@@ -36,7 +36,7 @@
 
 ## Gráfico de Velocity
 
-![Imgur](http://i.imgur.com/Hectcrn.jpg)
+![Imgur](http://i.imgur.com/VELdujU.jpg)
 
 # Agile EVM
 
