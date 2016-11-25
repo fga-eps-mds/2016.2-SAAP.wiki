@@ -11,9 +11,9 @@
 ---
 
 ##Backlog da Sprint
-* **HU1** - Deletar Ticket 
-* **HU2** - Publicar Ticket na página do vereador  
-* **HU3** - Página do vereador  
+* **HU1** - Deletar Ticket [HU1](https://github.com/Treinamento-MDS/Sistema-de-Apoio-Atividade-Parlamentar/milestone/1?closed=1)
+* **HU2** - Publicar Ticket na página do vereador [HU2](https://github.com/Treinamento-MDS/Sistema-de-Apoio-Atividade-Parlamentar/milestone/2?closed=1) 
+* **HU3** - Página do vereador  [HU3](https://github.com/Treinamento-MDS/Sistema-de-Apoio-Atividade-Parlamentar/milestone/3?closed=1)
 
 ---
 ##Papéis   
