@@ -21,7 +21,7 @@
 * <p align = "justify" >**Dívidas técnicas:** Nas sprints iniciais, tivemos que lidar com as dívidas técnicas já existentes. Além disso, durante algumas iterações, novas foram geradas devido à complexidade da história
 * <p align = "justify" >**Dificuldade de Pareamento:** Em alguns momentos houve dificuldade de se reunir com a dupla definida para parear, por isso houveram adaptações, como a flexibilização do par.
 * <p align = "justify" >**Pareamento não ideal:** Alguns pares tinham os dois integrantes com nível de conhecimento bem parecido. Porém, isso foi tratado com flexibilização dos pares.
-* <p align = "justify" >*Aprendizado não homogêneo:** Nem todos do time ficaram com mesmo grau de conhecimento. 
+* <p align = "justify" >**Aprendizado não homogêneo:** Nem todos do time ficaram com mesmo grau de conhecimento. 
 
 ### 4. O que a equipe aprendeu com o projeto
 
