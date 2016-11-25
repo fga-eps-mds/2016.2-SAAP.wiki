@@ -55,5 +55,6 @@ Cada membro da Equipe decide quais Atividades irão trabalhar durante o dia, den
 
 
 ###Velocity
+![Velocity 0](http://imgur.com/hLoY0ch)
 
 
