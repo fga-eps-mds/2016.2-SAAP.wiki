@@ -18,7 +18,7 @@
 
 ##Papéis
 
-A partir desta Sprint, foi adotada um divisão de 2 times dentro da equipe, com o objetivo de diminuir a dispersão da comunicação entre o grupo, e criar um ambiente de competitividade entre os dois, para que aumentasse as produtividade. As duas equipes contaram com um Scrum Master para cada e seus respectivos desenvolvedores. Foi também designado um integrante da equipe para atuar no papel de PMO(_Project Manager and Owner_), que terá a função de ser PO para ambos os times e coletar as releases das sprints de cada equipe e dirigir o ART. 
+<p align = "justify" >A partir desta Sprint, foi adotada um divisão de 2 times dentro da equipe, com o objetivo de diminuir a dispersão da comunicação entre o grupo, e criar um ambiente de competitividade entre os dois, para que aumentasse as produtividade. As duas equipes contaram com um Scrum Master para cada e seus respectivos desenvolvedores. Foi também designado um integrante da equipe para atuar no papel de PMO(_Project Manager and Owner_), que terá a função de ser PO para ambos os times e coletar as releases das sprints de cada equipe e dirigir o ART. 
 
 ### Equipe 1  
 
@@ -52,7 +52,7 @@ A partir desta Sprint, foi adotada um divisão de 2 times dentro da equipe, com 
 
 ##Pareamento
 
-Cada membro da Equipe decide quais Atividades irão trabalhar durante o dia, dentro do escopo definido para cada Sprint. Os membros decidem também como farão o Pareamento, nessa semana decidimos por não termos mais o pareamento fixo, deixando a equipe trabalhar mais auto-organizável.  
+<p align = "justify" >Cada membro da Equipe decide quais Atividades irão trabalhar durante o dia, dentro do escopo definido para cada Sprint. Os membros decidem também como farão o Pareamento, nessa semana decidimos por não termos mais o pareamento fixo, deixando a equipe trabalhar mais auto-organizável.  
 
 ---
 
