@@ -12,7 +12,7 @@
 
 <p align = "justify" >Não usávamos Milestones, e sim labels para definir as histórias, mas percebemos que não era efetivo.
 
-
+---
 
 # Burndown
 
@@ -26,6 +26,8 @@
 
 ## Explicação das tarefas atrasadas e movimentação de pontos (replanejamentos)
 
+---
+
 # Velocity
 
 |                   | Sprint 0 | Sprint 1 | Sprint 2|Sprint 3|Sprint 4|
@@ -38,11 +40,15 @@
 
 ![Imgur](http://i.imgur.com/VELdujU.jpg)
 
+---
+
 # Agile EVM
 
 EVM pode ser visualizado no link abaixo:
 
 [EVM](https://docs.google.com/spreadsheets/d/1_m04gSMIfzYbV98TpkfS7dqTFd-cLTic3f59OFdDu9k/edit?usp=sharing)
+
+----
 
 # Quadro de confiança
 
