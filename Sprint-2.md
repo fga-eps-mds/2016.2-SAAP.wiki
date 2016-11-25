@@ -51,5 +51,4 @@ Cada membro da Equipe decide quais Atividades irão trabalhar durante o dia, den
 
 
 ###Velocity
-
-###EVM
+![Velocity 2](http://i.imgur.com/IaAFgIK.jpg)
