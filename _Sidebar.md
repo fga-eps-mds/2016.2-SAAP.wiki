@@ -11,6 +11,7 @@
     * [[Papéis]]
     * [[Gerenciamento de Requisitos]]
     * [[Controle de Qualidade]]
+    * [[Cobertura]]
     * **Sprints**
        * [[Sprint 0]]
        * [[Sprint 1]]
