@@ -1,6 +1,6 @@
 # Planejamento
 
-Assim como as métricas de qualidade, o planejamento para o controle e monitoramento da cobertura foi definido no Plano de Qualidade da Release 1.
+Assim como as métricas de qualidade, o planejamento para o controle e monitoramento da cobertura foi definido no [Plano de Qualidade](https://github.com/fga-gpp-mds/2016.2-SAAP/wiki/Plano-de-Gerenciamento-de-Qualidade) da Release 1.
 
 # Monitoramento
 
