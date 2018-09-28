@@ -198,7 +198,7 @@
 **Pós-Condição:**
 *O sistema deve realizar as funções CRUD de acordo com o fluxo selecionado pelo usuário
 
-##2. Cadastrar Contato Com Campos em Branco
+## 2. Cadastrar Contato Com Campos em Branco
 
 **Descrição:**
 * O sistema deverá retornar uma mensagem de erro notificando a existência de um campo em branco ao efetuar o cadastro.
